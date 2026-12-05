@@ -67,8 +67,11 @@ def validate(themes, root=ROOT):
         assert re.fullmatch('[0-9a-fA-F]{8}',config['term_background'])
         for key in ['term_palette','term_palette_bright']:
             assert re.fullmatch('[0-9a-fA-F]{6}(;[0-9a-fA-F]{6}){7}',config[key])
-        # Explicit owner preference: no terminal tint, including on bright art.
-        assert config['term_background'][:2].lower()=='ff',f'{slug}: terminal tint must remain disabled'
+        tinted={'gas_station','bmw','motorcycle','bmw_gtr','yorha'}
+        if slug in tinted:
+            assert config['term_background'].lower()=='d9000000',f'{slug}: expected owner-requested subtle black tint'
+        else:
+            assert config['term_background'][:2].lower()=='ff',f'{slug}: unexpected terminal tint'
         bg=config['term_background'][2:]
         palette=config['term_palette'].split(';')
         for key in ['interface_help_colour','interface_branding_colour']:
@@ -105,7 +108,7 @@ if __name__=='__main__':
     try:
         count=validate(json.loads((ROOT/'themes.json').read_text()))
         subprocess.run(['node',str(ROOT/'tools/generate-catalog.mjs'),'--check'],check=True)
-        print(f'VERDICT: PASS — {count} packages; assets, tint-free configuration, selection contrast, metrics, notices and catalog')
+        print(f'VERDICT: PASS — {count} packages; assets, configured tint policy, selection contrast, metrics, notices and catalog')
     except (AssertionError,KeyError,ValueError,subprocess.CalledProcessError) as error:
         print(f'VERDICT: FAIL — {error}',file=sys.stderr)
         sys.exit(1)

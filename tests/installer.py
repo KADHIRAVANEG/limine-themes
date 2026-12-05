@@ -46,6 +46,19 @@ class InstallerTests(unittest.TestCase):
         self.assertEqual(self.backup.read_bytes(),self.original)
         self.assertEqual(installer.unmanage(self.config.read_text()).encode(),self.original)
 
+    def test_original_art_with_subtle_tint_switch_and_restore(self):
+        self.run_install('gas_station')
+        installed=self.config.read_text()
+        self.assertIn('term_background: d9000000',installed)
+        self.assertIn('/background.png',installed)
+        wallpapers=list(self.assets.glob('gas_station-*/background.png'))
+        self.assertEqual(len(wallpapers),1)
+        self.assertEqual(wallpapers[0].read_bytes(),(ROOT/'themes/gas_station/background.png').read_bytes())
+        self.run_install('ben')
+        self.assertNotIn('term_background: d9000000',self.config.read_text())
+        self.run_install('--restore')
+        self.assertEqual(self.config.read_bytes(),self.original)
+
     def test_uninstall_preserves_later_entry_edits(self):
         self.run_install('miku')
         with self.config.open('a') as stream:

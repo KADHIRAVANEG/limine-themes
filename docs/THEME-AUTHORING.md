@@ -24,13 +24,12 @@ The full-HD native source includes interface_resolution: 1920x1080. The
 generated compact.conf changes only font scale and requested resolution. Native
 entries reserve three prefix cells and two padding cells; no icon slot. Rows
 available to the scrolling menu are terminal rows minus eight. Validation checks
-sample label metrics and configured reverse-selection contrast. All terminal
-backgrounds must start with `ff` (fully transparent), matching the owner's explicit
-no-tint preference. Run `python3 tools/contrast-report.py` to measure unselected
-text/help regions over the actual artwork. Outside the three explicitly owner-deferred superhero artworks, every sampled
-menu/help/branding region must meet 4.5:1 in both presets. Unexpected regressions
-fail the contrast check. Low values on deferred artworks remain recorded; no
-global tint hides them. Blueprint reserves a
+sample label metrics and configured reverse-selection contrast. The five owner-selected original-art themes use `d9000000` subtle black tint;
+other terminal backgrounds must start with `ff` (fully transparent).
+Run `python3 tools/contrast-report.py` to measure text/help regions after native
+blending. Low contrast remains recorded for the five restored originals and
+three previously deferred superhero artworks. Other regressions fail the check.
+Blueprint reserves a
 five-entry CPU socket. Longer lists need their own composition review.
 
 Changing font/scale/margins requires updating the renderer, validator, installer

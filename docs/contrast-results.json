@@ -2,10 +2,15 @@
   "deferredOverlapThemes": [
     "batman_city",
     "batman_signal",
-    "spider"
+    "bmw",
+    "bmw_gtr",
+    "gas_station",
+    "motorcycle",
+    "spider",
+    "yorha"
   ],
-  "meaning": "Conservative checks over entire sample text rectangles, including pixels between glyphs. These are not glyph-by-glyph native readability certification. No tint is applied; low values require visual review/composition adjustments, not an automatic wash.",
-  "ownerPreference": "Fully transparent terminal on every theme, matching Blueprint.",
+  "meaning": "Conservative checks over entire sample text rectangles, including pixels between glyphs. These are not glyph-by-glyph native readability certification. Configured native tint is included in the sample calculation. Low values are warnings requiring visual review; subtle tint is not a readability guarantee.",
+  "ownerPreference": "Five unchanged originals use approximately 15% native black tint; all other themes remain transparent. Original artwork can retain low-contrast areas.",
   "runs": [
     {
       "slug": "miku",
@@ -88,12 +93,12 @@
     {
       "slug": "nimbus",
       "resolution": "1024x768",
-      "wallpaperSha256": "2cb8020655308471c5c2833871017678cd502594c30ff7dbb2eeb9c1a2f4ea7f",
+      "wallpaperSha256": "c0b81d3d6f26a801eddd73641047703f115a31bfe866c521ee7289c63cff3745",
       "configSha256": "29662cb5ddb63f00bc563f1a01d75105c692a21f3a80d04aaff526f86ed8e238",
       "minimumSampleRegionContrast": {
-        "menu": 18.6,
-        "help": 18.6,
-        "branding": 18.62
+        "menu": 18.84,
+        "help": 18.8,
+        "branding": 19.77
       },
       "regionsBelow4_5": [],
       "configuredReverseSelectionContrast": 21.0
@@ -101,12 +106,12 @@
     {
       "slug": "nimbus",
       "resolution": "1920x1080",
-      "wallpaperSha256": "2cb8020655308471c5c2833871017678cd502594c30ff7dbb2eeb9c1a2f4ea7f",
+      "wallpaperSha256": "c0b81d3d6f26a801eddd73641047703f115a31bfe866c521ee7289c63cff3745",
       "configSha256": "2cf21ac09be64035653904725b9be856d29fca7e1e3e08d71ce06c9201d98ec2",
       "minimumSampleRegionContrast": {
-        "menu": 18.6,
-        "help": 18.6,
-        "branding": 18.6
+        "menu": 18.76,
+        "help": 18.73,
+        "branding": 19.25
       },
       "regionsBelow4_5": [],
       "configuredReverseSelectionContrast": 21.0
@@ -114,12 +119,12 @@
     {
       "slug": "street",
       "resolution": "1024x768",
-      "wallpaperSha256": "c441e40687711d2d0036cce415e47da7f128748d6fcf22112b723049a8e54a2d",
+      "wallpaperSha256": "26138c1d8dbdfbaec41e2dbadeccceada42fc328129e1c81c7d3b937f79feb61",
       "configSha256": "190da757e8062be7ef19d66bbe1d447abbb2a8bd3feae3650389649805f0d450",
       "minimumSampleRegionContrast": {
-        "menu": 17.9,
-        "help": 18.07,
-        "branding": 18.07
+        "menu": 12.36,
+        "help": 16.98,
+        "branding": 17.59
       },
       "regionsBelow4_5": [],
       "configuredReverseSelectionContrast": 21.0
@@ -127,12 +132,12 @@
     {
       "slug": "street",
       "resolution": "1920x1080",
-      "wallpaperSha256": "c441e40687711d2d0036cce415e47da7f128748d6fcf22112b723049a8e54a2d",
+      "wallpaperSha256": "26138c1d8dbdfbaec41e2dbadeccceada42fc328129e1c81c7d3b937f79feb61",
       "configSha256": "7c346f5224cc96ff245a27c6ce265efe2073c0bd6e196b38c1effb42d6d51c28",
       "minimumSampleRegionContrast": {
-        "menu": 17.9,
-        "help": 18.07,
-        "branding": 18.07
+        "menu": 11.34,
+        "help": 7.14,
+        "branding": 17.46
       },
       "regionsBelow4_5": [],
       "configuredReverseSelectionContrast": 21.0
@@ -140,53 +145,67 @@
     {
       "slug": "gas_station",
       "resolution": "1024x768",
-      "wallpaperSha256": "6fe58ddf1d6b3e0d4f55dbad4b0f0d260c3598aa879ab36580253a103c8f55f9",
-      "configSha256": "5ba43c7d4934e07c3960439a5b9c8e2ba8c027b0e763068c335ad211137a9bf3",
+      "wallpaperSha256": "3602ec9ad2e5333c8b78b67c7cde18cd620293e525419d78d421c2a70c5ec402",
+      "configSha256": "9fc7c863c9ae81fa778f47a43ed4712e6dcc5a22ab6a909a22142275a750b904",
       "minimumSampleRegionContrast": {
-        "menu": 18.82,
-        "help": 18.82,
-        "branding": 18.82
+        "menu": 1.5,
+        "help": 3.16,
+        "branding": 18.78
       },
-      "regionsBelow4_5": [],
+      "regionsBelow4_5": [
+        "menu",
+        "help"
+      ],
       "configuredReverseSelectionContrast": 21.0
     },
     {
       "slug": "gas_station",
       "resolution": "1920x1080",
-      "wallpaperSha256": "6fe58ddf1d6b3e0d4f55dbad4b0f0d260c3598aa879ab36580253a103c8f55f9",
-      "configSha256": "6e12ab000ecde2c98db2465c2d691532df64570084f0421b9755a18e5baefc69",
+      "wallpaperSha256": "3602ec9ad2e5333c8b78b67c7cde18cd620293e525419d78d421c2a70c5ec402",
+      "configSha256": "6678d8f1d1f6becb96d6ffc7bb32a16161a72e2712ae3994c90293828ef97b09",
       "minimumSampleRegionContrast": {
-        "menu": 18.82,
-        "help": 18.82,
-        "branding": 18.82
+        "menu": 1.45,
+        "help": 2.89,
+        "branding": 18.26
       },
-      "regionsBelow4_5": [],
+      "regionsBelow4_5": [
+        "menu",
+        "help"
+      ],
       "configuredReverseSelectionContrast": 21.0
     },
     {
       "slug": "bmw",
       "resolution": "1024x768",
-      "wallpaperSha256": "aeadb0158722ec64f4dc0737bdec84b9a9e1f8f73e0050c6af6085a0c6c98e18",
-      "configSha256": "2531fe8b0d7bd07292b285244fba01d9efb9d1a0f09334f10177607c23bc41b9",
+      "wallpaperSha256": "f188f36d649f751f5315d402614a7405e20e8f8668aa2ba237904bf2b7f3fa29",
+      "configSha256": "1278fca30b8ba2d7abdcb2854993303b6f24f2098bd630230654c2ce16374e05",
       "minimumSampleRegionContrast": {
-        "menu": 20.87,
-        "help": 20.87,
-        "branding": 20.87
+        "menu": 1.41,
+        "help": 1.48,
+        "branding": 1.49
       },
-      "regionsBelow4_5": [],
+      "regionsBelow4_5": [
+        "menu",
+        "help",
+        "branding"
+      ],
       "configuredReverseSelectionContrast": 21.0
     },
     {
       "slug": "bmw",
       "resolution": "1920x1080",
-      "wallpaperSha256": "aeadb0158722ec64f4dc0737bdec84b9a9e1f8f73e0050c6af6085a0c6c98e18",
-      "configSha256": "683321a0cbcd310a2ea633cc68ccb1cf443163f5228e07ef74915ea87babcf90",
+      "wallpaperSha256": "f188f36d649f751f5315d402614a7405e20e8f8668aa2ba237904bf2b7f3fa29",
+      "configSha256": "440d6e24e25833c240cdfff4e3c9bfc8eef944bd71b6a66bca342ce3bf591c9a",
       "minimumSampleRegionContrast": {
-        "menu": 20.87,
-        "help": 20.87,
-        "branding": 20.87
+        "menu": 1.41,
+        "help": 1.49,
+        "branding": 1.46
       },
-      "regionsBelow4_5": [],
+      "regionsBelow4_5": [
+        "menu",
+        "help",
+        "branding"
+      ],
       "configuredReverseSelectionContrast": 21.0
     },
     {
@@ -270,27 +289,35 @@
     {
       "slug": "motorcycle",
       "resolution": "1024x768",
-      "wallpaperSha256": "369413a0e9ed287531d73cd4717a02cfe76ef47871d0f569244c35b8d673b466",
-      "configSha256": "efaa967bee6b15c81d554f04543ffdcda81415aaaf7f6ca1e57c070c1aa1285f",
+      "wallpaperSha256": "aff4f8c25549c9a4fbf52646ed5fa0fbb2c4fd5e4ba50d1ba1383184436e18a5",
+      "configSha256": "b9b43da039f3b53334abe91b8b09f359fc896c7f17ff826a8075ee4e8311655d",
       "minimumSampleRegionContrast": {
-        "menu": 19.28,
-        "help": 19.32,
-        "branding": 19.41
+        "menu": 1.41,
+        "help": 2.42,
+        "branding": 1.92
       },
-      "regionsBelow4_5": [],
+      "regionsBelow4_5": [
+        "menu",
+        "help",
+        "branding"
+      ],
       "configuredReverseSelectionContrast": 21.0
     },
     {
       "slug": "motorcycle",
       "resolution": "1920x1080",
-      "wallpaperSha256": "369413a0e9ed287531d73cd4717a02cfe76ef47871d0f569244c35b8d673b466",
-      "configSha256": "2fce409fcf3def73e8a755174320f9c444b5dd0344e17fe7d6ba2df0efeac601",
+      "wallpaperSha256": "aff4f8c25549c9a4fbf52646ed5fa0fbb2c4fd5e4ba50d1ba1383184436e18a5",
+      "configSha256": "2835ac77eef14e76ef712f10886c7790f3ee56fa209e9403fef537c5f07ec0e4",
       "minimumSampleRegionContrast": {
-        "menu": 19.28,
-        "help": 19.32,
-        "branding": 19.36
+        "menu": 1.41,
+        "help": 2.67,
+        "branding": 1.42
       },
-      "regionsBelow4_5": [],
+      "regionsBelow4_5": [
+        "menu",
+        "help",
+        "branding"
+      ],
       "configuredReverseSelectionContrast": 21.0
     },
     {
@@ -354,27 +381,33 @@
     {
       "slug": "bmw_gtr",
       "resolution": "1024x768",
-      "wallpaperSha256": "94f4140f020c0e8904d5ce63a88694092ae606111e1ec0d9ab60f25eccf38552",
-      "configSha256": "47f7fd8f95b574d9cfc7f86af9bab78b3d59a94c4eec22a724c5bbba9ba0f115",
+      "wallpaperSha256": "f6ecec1ee27428f32e1c99f5b17f411a05674ea8383e843dd68ea20221745e98",
+      "configSha256": "bcde024bdbb5e8b381d987dc183f956d6ae1c512d665f8f700422f5632312fac",
       "minimumSampleRegionContrast": {
-        "menu": 19.55,
-        "help": 19.57,
-        "branding": 19.57
+        "menu": 1.41,
+        "help": 1.46,
+        "branding": 12.84
       },
-      "regionsBelow4_5": [],
+      "regionsBelow4_5": [
+        "menu",
+        "help"
+      ],
       "configuredReverseSelectionContrast": 21.0
     },
     {
       "slug": "bmw_gtr",
       "resolution": "1920x1080",
-      "wallpaperSha256": "94f4140f020c0e8904d5ce63a88694092ae606111e1ec0d9ab60f25eccf38552",
-      "configSha256": "4d8cf6ed8a048e5679c37823c27b194a308b4d204cc0ca63089047c7dbfc24e0",
+      "wallpaperSha256": "f6ecec1ee27428f32e1c99f5b17f411a05674ea8383e843dd68ea20221745e98",
+      "configSha256": "241805889064933e0d5e48e4d58d61d5afd59f1469c52a9d940e2e1e12bc139c",
       "minimumSampleRegionContrast": {
-        "menu": 19.55,
-        "help": 19.53,
-        "branding": 19.57
+        "menu": 1.41,
+        "help": 1.41,
+        "branding": 9.14
       },
-      "regionsBelow4_5": [],
+      "regionsBelow4_5": [
+        "menu",
+        "help"
+      ],
       "configuredReverseSelectionContrast": 21.0
     },
     {
@@ -406,28 +439,36 @@
     {
       "slug": "yorha",
       "resolution": "1024x768",
-      "wallpaperSha256": "3335c7087d3365216d08ec726061fc868d2c19d0fe95b21172254c12b23025bf",
-      "configSha256": "d88f870bc094a70cac809f4cbc739183d5e9d8b7cd7516a5b3cf5064048793d4",
+      "wallpaperSha256": "3dd587ad18d8e90f45c68b398f4ac3d87ca2f924c083bd9df4fdec59478fbaf7",
+      "configSha256": "77121d09c4a39b8329b72f37e658a1c5c70157d96b3002f8e1c548f1fcd889ae",
       "minimumSampleRegionContrast": {
-        "menu": 14.69,
-        "help": 14.69,
-        "branding": 14.69
+        "menu": 1.41,
+        "help": 1.41,
+        "branding": 1.41
       },
-      "regionsBelow4_5": [],
-      "configuredReverseSelectionContrast": 19.03
+      "regionsBelow4_5": [
+        "menu",
+        "help",
+        "branding"
+      ],
+      "configuredReverseSelectionContrast": 21.0
     },
     {
       "slug": "yorha",
       "resolution": "1920x1080",
-      "wallpaperSha256": "3335c7087d3365216d08ec726061fc868d2c19d0fe95b21172254c12b23025bf",
-      "configSha256": "7673ad7b2cfb03f9e2e20da5afc2038fc35048389d85291e8a94dac78d146da0",
+      "wallpaperSha256": "3dd587ad18d8e90f45c68b398f4ac3d87ca2f924c083bd9df4fdec59478fbaf7",
+      "configSha256": "82e04fd17810dd8b31202b368f8dc59bfc5a7c7cb1873b7768cb3d32deb0a471",
       "minimumSampleRegionContrast": {
-        "menu": 14.69,
-        "help": 14.69,
-        "branding": 14.69
+        "menu": 1.41,
+        "help": 1.41,
+        "branding": 1.41
       },
-      "regionsBelow4_5": [],
-      "configuredReverseSelectionContrast": 19.03
+      "regionsBelow4_5": [
+        "menu",
+        "help",
+        "branding"
+      ],
+      "configuredReverseSelectionContrast": 21.0
     },
     {
       "slug": "batman_signal",

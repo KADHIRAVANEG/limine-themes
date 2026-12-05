@@ -1,48 +1,34 @@
 # Local verification — 2026-12-05
 
-VERDICT: PASS — functional checks, with the three deferred artwork issues below.
+VERDICT: PASS — functional checks; original-art readability limitations remain.
 
-- `npm test`: 21 packages and both native presets validated; compact preset and
-  catalog freshness checked; two manifest tests (11 rejected mutations) and
-  23 isolated installer tests passed. Preset switching/restoration is covered.
-- Browser: 113 assertions passed using Playwright 1.58.2 with installed Brave,
-  against file:// and the staged site over HTTP. Native 32px/16px source presets,
-  matching install commands, no tint, navigation, fullscreen, slideshow, mode
-  persistence, unchanged artwork pixels and responsive layouts are checked.
-- QEMU: 88 framebuffer/changed-selection pairs passed with exact dimensions:
-  84 collection pairs plus four 70-entry scrolling pairs. Limine 10.8.5,
-  QEMU 11.1.4, BIOS/UEFI, TCG/std VGA, no host disks or networking.
-- `theme.conf` requests 1920×1080 with 2×2 scaling (32px); generated compact.conf
-  requests 1024×768 with 1×1 (16px). Each native capture records its preset path
-  and config hash; the large preset is not silently claimed to fit 1024×768.
-- All four contact sheets reviewed as overviews. Full-size Celebrate and Miku
-  BIOS 1920×1080 captures inspected: larger menus, clear center and header,
-  Celebrate bottles/caption below the menu, Miku silhouette on the left.
-  Captured evidence and visual findings are separated in qemu-results.json and
-  visual-review.json. Interactive Celebrate QEMU uses GTK zoom-to-fit to keep
-  window chrome from clipping the guest image.
-- 42 complete browser menu PNGs exported at the exact two native dimensions,
-  including text, selection, artwork and help. Local artifacts/snapshots contains
-  the files; they are not labeled pixel-identical QEMU output.
-- Contrast: all menu/help/branding sample regions pass 4.5:1 on 18 themes at both
-  resolutions. Six combinations on three owner-deferred original artworks remain
-  flagged. Unexpected regressions outside those three fail the report check.
-  This conservative rectangle sampling is not glyph-level OS-boot certification.
-- All retained original background bitmaps compared byte-for-byte with the local
-  read-only grub-themes reference. The Spider-Man and two Batman originals also
-  match their prior Git versions. Sixteen new subject-placement adaptations are
-  separate native-wallpaper.png files; Blueprint's prior adaptation remains.
-- Static site build passed. ShellCheck, Bash/Node syntax, Python compilation and
-  git diff whitespace checks passed. VM media, caches and test artifacts stay
-  ignored. No real installer operation, host bootloader write, push or publication.
+- `npm test`: 21 themes, both native presets, manifest mutation checks and 24
+  isolated installer tests passed, including original-art tint installation,
+  switching back to an untinted theme and exact restoration.
+- Browser: 113 assertions passed against file://. Five native previews use the
+  configured approximately 15% black tint; all others remain transparent.
+- QEMU: 88 exact-resolution framebuffer/changed-selection pairs verified using
+  Limine 10.8.5, BIOS/UEFI and both 1920×1080 / 1024×768 presets. The five restored
+  original-art themes were recaptured after their last changes. Evidence now
+  includes wallpaper hashes as well as configuration hashes.
+- Full-size BIOS 1080p screenshots reviewed for all five restored originals and
+  the retained Street/Nimbus scenes. Original scenes overlap some text; subtle
+  tint does not guarantee readability. Native captures are not OS boot proof.
+  Current contact sheets are retained but not marked as newly visually reviewed.
+- Contrast sampling includes configured tint. Sixteen theme/resolution
+  combinations remain below 4.5:1 in at least one sample rectangle: the five
+  original-art themes and three previously owner-deferred superhero themes.
+  These are recorded warnings, not readability passes. All other samples pass.
+- Original artwork matches the read-only local grub-themes reference byte for
+  byte. Gas Station, BMW, Road King, BMW GTR and YoRHa select original bitmaps;
+  their generated replacements were removed. Street/Nimbus retain their full
+  scenes. Omnitrix, Celebrate and Blueprint remain unchanged.
+- Complete browser snapshots were refreshed at both exact resolutions for all
+  affected themes. Browser rendering remains approximate.
+- Static site build and Git whitespace checks passed. No host bootloader writes,
+  real installation, push, merge or publication took place.
 
-Known limits: Spider-Man (spider), Gotham Signal (batman_signal), and Dark City
-(batman_city) were kept unchanged by the owner's explicit choice after the image
-tool rejected their repositioning edits. Their overlap/contrast warnings remain.
-Long or nested real entry lists need composition review; Celebrate's bottom
-artwork is arranged for the five sample entries. If firmware falls back below
-1080p, font scale will not adapt automatically: install the compact preset.
-Real installed OS boot, physical hardware display and hosted CI are untested.
-
-Website: http://127.0.0.1:8000/ (local only). Full prompt records for the built-in
-imagegen adaptations are in native-artwork-prompts.json; originals remain intact.
+Website: http://127.0.0.1:8000/ (local only).
+Native screenshots, logs and contact sheets remain in artifacts/qemu.
+Built-in imagegen prompt records for retained adaptations are in
+native-artwork-prompts.json; active five restored originals have no AI edits.

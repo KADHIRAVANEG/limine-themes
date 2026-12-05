@@ -34,11 +34,12 @@ is identified separately and does not inherit an invented standard artwork licen
 Gas Station, Street and Omnitrix now select clean original artwork; previous UI
 variants are preserved unchanged for provenance.
 
-Sixteen additional native subject-placement variants were generated with the
-built-in imagegen tool for the owner-requested left/right/bottom compositions.
-Every original background remains unchanged alongside native-wallpaper.png.
-Exact prompts, output paths and positions are in native-artwork-prompts.json.
-These AI-assisted adaptations are separately identified in each package's
-CREDITS.txt and themes.json; no standard artwork license is invented.
-The Spider-Man and two Batman edits were rejected by the image tool, and the
-owner chose to retain those three originals unchanged rather than use a script.
+Native composition variants were generated with the built-in imagegen tool.
+Street and Nimbus keep their connected full-scene revisions; exact prompts and
+paths are in native-artwork-prompts.json. Five rejected variants (Gas Station,
+BMW, Road King, BMW GTR and YoRHa) were removed from the distributed packages;
+those themes now select unchanged original images, with a native subtle black
+tint. Omnitrix and Celebrate remain unchanged. All source backgrounds remain
+byte-for-byte preserved. AI-assisted assets are separately identified; no standard
+artwork license is invented. Spider-Man and the two Batman originals remain
+unchanged at the owner's request.

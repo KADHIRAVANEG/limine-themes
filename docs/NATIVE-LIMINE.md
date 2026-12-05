@@ -26,9 +26,9 @@ unchanged in those packages for provenance. Blueprint has a separate centered
 native adaptation with no GRUB labels or off-center fake menu; its original
 background.png remains unchanged alongside native-wallpaper.png.
 
-All 21 themes now set the terminal transparency byte to `ff`: **no black tint,
-white wash, or other terminal overlay**. Wallpaper colors remain unchanged.
-The browser parses the same native option; no CSS tint substitutes for it.
+Five original-art themes use `term_background: d9000000` (approximately 15%
+black opacity). All others retain `ff` transparency. Wallpaper files themselves
+remain unchanged. The browser parses the same native option.
 Website light/dark mode never changes the wallpaper or terminal colors.
 
 With fully transparent unselected text, contrast depends on the artwork beneath
@@ -37,8 +37,8 @@ regions at both resolutions and records low-contrast regions separately in
 contrast-results.json. It does not claim all raw artwork meets 4.5:1 or restore a
 wash automatically. Selection's configured color contrast is checked separately.
 Bright or detailed images need visual review with the actual machine's entry
-names; the owner's explicit no-tint preference takes precedence over the former
-uniform-wash contrast rule. Blueprint deliberately reserves a clear CPU socket
+names; subtle tint on the five restored originals is an owner-selected compromise,
+not a global contrast guarantee. Blueprint deliberately reserves a clear CPU socket
 for five sample entries; longer lists can cross the board illustration.
 
 Limine's custom font format is a raw **CP437 set of 256 glyph bitmaps**, 8 bits
@@ -68,15 +68,18 @@ and restores that global resolution option as an appearance setting. Firmware
 fallback does not automatically change font scale: select the compact preset
 when 1080p is unavailable. Both presets are exercised in native QEMU.
 
-Sixteen theme-specific subject-placement variants keep the central menu and
-header clear without adding tint. Celebrate places its bottles below the menu;
-Miku uses the left side, Penguin the right, with other placements chosen for the
-artwork. Blueprint's centered motherboard and Comic Spider's existing right-side
-artwork also provide clear sample text areas. The three original Spider-Man /
-Batman artworks were explicitly retained by the owner after their generated
-composition edits were rejected; their measured overlap/contrast warnings remain.
-Large fonts alone do not fix artwork overlap. Long entry lists, nested menus or
-extra-long labels require their own review, especially Celebrate's bottom art.
+Street and Nimbus retain connected full-screen environments with a central
+window reserved for the menu. At the owner's request, Gas Station, BMW,
+Road King, BMW GTR and YoRHa instead use their unchanged original backgrounds.
+Those five use `term_background: d9000000`: approximately 15% black opacity,
+with white menu text. This is a native terminal setting, not a modified image.
+It covers the terminal interior; the 32px margin remains outside it. A subtle
+tint cannot guarantee contrast over every detail in these original artworks.
+Their contrast warnings are recorded rather than hidden or treated as passes.
+Omnitrix, Celebrate and Blueprint remain unchanged. Other native subject-placement
+variants retain their existing compositions. The three original Spider-Man /
+Batman artworks also remain unchanged by the owner's earlier request.
+Long lists and extra-long labels require separate composition review.
 
 Up/Down wrap, Home/End select the first/last entry; Enter, Space or Right activate
 an entry; number keys 1–9 select and activate directly. Native directories expand

@@ -125,6 +125,9 @@ def capture(slug, resolution, firmware, entries=5, interactive=False):
                             assert difference.getbbox(), f'{key}: no selection change'
                             changed.save(output / f'{key}-selected.png')
                 result = {'slug':slug,'firmware':firmware,'resolution':resolution,'entries':entries,'status':'captured','visualReview':False,'configFile':f'themes/{slug}/{preset}','configSha256':hashlib.sha256(config_file.read_bytes()).hexdigest(),'screenshot':f'artifacts/qemu/{key}.png','sha256':hashlib.sha256((output/f'{key}.png').read_bytes()).hexdigest()}
+                manifest = json.loads((ROOT / 'themes.json').read_text())
+                wallpaper = next(theme['background'] for theme in manifest if theme['slug'] == slug)
+                result['wallpaperSha256'] = hashlib.sha256((ROOT / wallpaper).read_bytes()).hexdigest()
                 print(key, 'captured', flush=True)
                 return result
             finally:

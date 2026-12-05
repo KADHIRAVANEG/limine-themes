@@ -26,23 +26,27 @@ for theme in themes:
                  'branding':[(width//2-len(config['interface_branding'])*cw//2,margin+ch,width//2+(len(config['interface_branding'])*cw+1)//2,margin+2*ch)]}
         with Image.open(ROOT/theme['background']) as original:
             image=original.convert('RGB').resize((width,height))
+        transparency=int(config['term_background'][:2],16)/255
+        background=tuple(int(config['term_background'][i:i+2],16) for i in (2,4,6))
         minima={}
         for name,boxes in regions.items():
             minimum=21.0
             for box in boxes:
                 colors=image.crop(box).getcolors(width*height)
                 for _,rgb in colors:
-                    minimum=min(minimum,contrast(foreground,''.join(f'{c:02x}' for c in rgb)))
+                    blended=tuple(round(c*transparency+b*(1-transparency)) for c,b in zip(rgb,background))
+                    minimum=min(minimum,contrast(foreground,''.join(f'{c:02x}' for c in blended)))
             minima[name]=round(minimum,2)
         runs.append({'slug':theme['slug'],'resolution':f'{width}x{height}','wallpaperSha256':hashlib.sha256((ROOT/theme['background']).read_bytes()).hexdigest(),
                      'configSha256':hashlib.sha256(source.encode()).hexdigest(),'minimumSampleRegionContrast':minima,
                      'regionsBelow4_5':[name for name,ratio in minima.items() if ratio<4.5],
                      'configuredReverseSelectionContrast':round(contrast(foreground,config['term_background'][2:]),2)})
-deferred=set(json.loads((ROOT/'docs/collection-selection.json').read_text()).get('unchangedArtworkByOwnerRequest',[]))
+selection=json.loads((ROOT/'docs/collection-selection.json').read_text())
+deferred=set(selection.get('unchangedArtworkByOwnerRequest',[]))|set(selection.get('originalArtworkWithMinimalTint',[]))
 unexpected=[r for r in runs if r['regionsBelow4_5'] and r['slug'] not in deferred]
 assert not unexpected,'Unexpected contrast regressions outside owner-deferred artwork: '+str([(r['slug'],r['resolution']) for r in unexpected])
-report={'deferredOverlapThemes':sorted(deferred),'meaning':'Conservative checks over entire sample text rectangles, including pixels between glyphs. These are not glyph-by-glyph native readability certification. No tint is applied; low values require visual review/composition adjustments, not an automatic wash.',
-        'ownerPreference':'Fully transparent terminal on every theme, matching Blueprint.', 'runs':runs}
+report={'deferredOverlapThemes':sorted(deferred),'meaning':'Conservative checks over entire sample text rectangles, including pixels between glyphs. These are not glyph-by-glyph native readability certification. Configured native tint is included in the sample calculation. Low values are warnings requiring visual review; subtle tint is not a readability guarantee.',
+        'ownerPreference':'Five unchanged originals use approximately 15% native black tint; all other themes remain transparent. Original artwork can retain low-contrast areas.', 'runs':runs}
 output=json.dumps(report,indent=2)+'\n'
 if '--check' in sys.argv:
     assert (ROOT/'docs/contrast-results.json').read_text()==output,'Contrast report stale; run python3 tools/contrast-report.py'

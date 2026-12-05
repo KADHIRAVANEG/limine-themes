@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "summary": "Native large/compact presets and per-image side/bottom compositions reviewed. Celebrate bottles sit below the clear menu. Eighteen themes pass sampled menu/help/branding contrast at both sizes. Original Spider-Man and Batman artworks retain owner-deferred overlap warnings.",
+  "summary": "Street and Nimbus keep full-scene compositions. Five themes restore untouched originals with approximately 15% native black tint. Original scenes overlap some text; 16 theme/resolution combinations retain measured low-contrast regions, including the three previously deferred superhero artworks. Capture success does not certify readability.",
   "fullSize": [
     {
       "screenshot": "artifacts/qemu/celebrate-bios-1920x1080.png",
@@ -11,28 +11,42 @@
       "screenshot": "artifacts/qemu/miku-bios-1920x1080.png",
       "sha256": "dfc5caa3243d5c5e09439e9d4657b26452e02771a36718cd1b839ff6c2767d29",
       "finding": "White silhouette moved left, leaving large native menu/help unobstructed on black; no tint."
+    },
+    {
+      "screenshot": "artifacts/qemu/gas_station-bios-1920x1080.png",
+      "sha256": "53df212a4693bc187efd9f2107f1adbbbf7a3c60ac690df40edeac2ae39afec8",
+      "finding": "Unchanged original artwork with approximately 15% native black tint. Artwork remains full frame; bright/detail overlap and low contrast persist. This is not a readability pass."
+    },
+    {
+      "screenshot": "artifacts/qemu/bmw-bios-1920x1080.png",
+      "sha256": "c025f3650ecb721b4efa7cb536454302367be4a8e9175e82c6717279dcd0ff99",
+      "finding": "Unchanged original artwork with approximately 15% native black tint. Artwork remains full frame; bright/detail overlap and low contrast persist. This is not a readability pass."
+    },
+    {
+      "screenshot": "artifacts/qemu/motorcycle-bios-1920x1080.png",
+      "sha256": "6f71d2a4c8ea3d624905a528a03139903a5ac176a3120571856f599cd1f93a17",
+      "finding": "Unchanged original artwork with approximately 15% native black tint. Artwork remains full frame; bright/detail overlap and low contrast persist. This is not a readability pass."
+    },
+    {
+      "screenshot": "artifacts/qemu/bmw_gtr-bios-1920x1080.png",
+      "sha256": "c57581335dc7cd697fc49636234a8873adfe00dfc00f53bc58ca10a94bfb38ed",
+      "finding": "Unchanged original artwork with approximately 15% native black tint. Artwork remains full frame; bright/detail overlap and low contrast persist. This is not a readability pass."
+    },
+    {
+      "screenshot": "artifacts/qemu/yorha-bios-1920x1080.png",
+      "sha256": "f9209acfaf074963e2c5e2bb346ec308f38082ef2201e8a51be6cb1f33fa3a2a",
+      "finding": "Unchanged original artwork with approximately 15% native black tint. Artwork remains full frame; bright/detail overlap and low contrast persist. This is not a readability pass."
+    },
+    {
+      "screenshot": "artifacts/qemu/street-bios-1920x1080.png",
+      "sha256": "8aeb002f845af206687f86c79fb838314ae362c821a77d0bcd422b2becd21e3b",
+      "finding": "Connected full-scene composition retained by owner; native sample menu sits in central dark window, no tint."
+    },
+    {
+      "screenshot": "artifacts/qemu/nimbus-bios-1920x1080.png",
+      "sha256": "8dc22c4fd4373cb9ee4885782ed98e26d30d23147cfcf6ca5e19539d358b347e",
+      "finding": "Connected full-scene composition retained by owner; native sample menu sits in central dark window, no tint."
     }
   ],
-  "contactSheets": [
-    {
-      "path": "artifacts/qemu/contact-bios-1024x768.jpg",
-      "sha256": "2ab5005a3789cfb39840888e88e2317ebaaf6e7150db8a319d69fafeef3c311a",
-      "scope": "All 21 at this firmware/resolution reviewed as an overview. Left/right/bottom placements clear 18 sample menus; three original superhero compositions remain deferred. Not a full-size audit of every glyph."
-    },
-    {
-      "path": "artifacts/qemu/contact-bios-1920x1080.jpg",
-      "sha256": "d45f4234ec51f05ea3720d80664d5238ff4c25e8f26ba19b07e6d2d7a001577b",
-      "scope": "All 21 at this firmware/resolution reviewed as an overview. Left/right/bottom placements clear 18 sample menus; three original superhero compositions remain deferred. Not a full-size audit of every glyph."
-    },
-    {
-      "path": "artifacts/qemu/contact-uefi-1024x768.jpg",
-      "sha256": "82c2026b5959f3343cc933dc2c0c1bdba1aa3f3d476d8e4f622df2a319860459",
-      "scope": "All 21 at this firmware/resolution reviewed as an overview. Left/right/bottom placements clear 18 sample menus; three original superhero compositions remain deferred. Not a full-size audit of every glyph."
-    },
-    {
-      "path": "artifacts/qemu/contact-uefi-1920x1080.jpg",
-      "sha256": "4445834ddc9b9b96c40bd42cb47a0d987a7c96f764f564a367f1394369e153d4",
-      "scope": "All 21 at this firmware/resolution reviewed as an overview. Left/right/bottom placements clear 18 sample menus; three original superhero compositions remain deferred. Not a full-size audit of every glyph."
-    }
-  ]
+  "contactSheets": []
 }

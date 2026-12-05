@@ -73,17 +73,17 @@ are attached. Boot activation intentionally fails on the sample missing kernel;
 this is a boot menu test. Interactive runs do not inject keys or claim automated
 capture evidence. GTK display support and a desktop session are required.
 
-All themes now have fully transparent terminal backgrounds. The measured
-unselected-text/help contrast over raw artwork is recorded separately by
+Five owner-selected original-art themes use approximately 15% black tint; others
+remain fully transparent. The measured unselected-text/help contrast after native blending is recorded separately by
 `python3 tools/contrast-report.py`; entire sample rectangles include pixels
 between glyphs, so low minima identify review regions, not certified glyph-level
-failures. Static validation enforces the no-tint preference and checks configured
+failures. Static validation enforces the per-theme tint preference and checks configured
 reverse-selection colors; it no longer claims global 4.5:1 over arbitrary art.
 
 ## Large-text and composition revision
 
 The 1080p capture uses theme.conf (2×2 native font scale, 32px text); 1024×768
-uses compact.conf (1×1, 16px text). Each capture records configFile and its hash,
+uses compact.conf (1×1, 16px text). Each capture records configFile, its hash and the active wallpaper hash,
 so a compact capture cannot be presented as evidence of the large preset.
 `generate-presets.py --check` gates freshness; installer tests exercise both
 presets, switching and restoration of the original configuration. GTK previews

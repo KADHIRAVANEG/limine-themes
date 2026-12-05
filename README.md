@@ -2,7 +2,7 @@
 
 21 native themes for **Limine 10.8.5**, with a lightweight gallery, interactive
 browser approximations, transactional appearance installer, and isolated QEMU
-evidence. Original artwork by **KADHIRAVANEG**, preserved unchanged. Separate native adaptations position subjects left, right, or below the menu.
+evidence. Original artwork by **KADHIRAVANEG**, preserved unchanged. Street and Nimbus keep their full-scene native adaptations. Gas Station, BMW, Road King, BMW GTR and YoRHa use the unchanged original images with approximately 15% native black tint. Other themes retain their existing compositions.
 
 **For reference, look at [grub-themes](https://github.com/KADHIRAVANEG/grub-themes).**
 This collection retains 21 themes from its local main checkout, including
@@ -29,7 +29,7 @@ autoplay initially. The monitor always opens its currently displayed theme.
 
 Light/dark mode follows the system initially and remembers explicit choices when
 storage is available. Dark mode uses neutral `#242424`, `#2e2e2e`, and `#383838`.
-All themes use fully transparent terminal backgrounds: no tint or wash.
+Five original-art themes use approximately 15% black terminal tint; all other themes remain fully transparent.
 Site mode does not change theme artwork or preview colors.
 
 The preview receives keyboard focus immediately. Up/Down, Home/End, Enter/Space/
