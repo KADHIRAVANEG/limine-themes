@@ -8,7 +8,8 @@ Read the package configuration before running code with root privileges.
 
 ```sh
 ./install.sh --list
-sudo ./install.sh miku
+sudo ./install.sh miku                  # full-HD large text
+sudo ./install.sh --resolution 1024x768 miku # compact text
 sudo ./install.sh --config /boot/limine/limine.conf miku
 sudo ./install.sh --uninstall
 sudo ./install.sh --restore
@@ -39,6 +40,12 @@ Next to the selected `limine.conf`, the installer creates:
 - `.limine-themes/recovery-…/`: config before/after and transaction information
   while an operation is in progress; retained if rollback fails.
 - `limine-themes/<slug>-<content-hash>/`: immutable package assets and notices.
+
+The default full-HD preset requests 1920×1080 with 32-pixel native text.
+`--resolution 1024x768` selects generated compact.conf with 16-pixel text.
+The interface_resolution option is managed and restored with the appearance
+block. Select compact when firmware cannot supply 1080p; fallback resolutions
+do not automatically reduce font scale.
 
 Appearance options in the existing config become reversible
 `# limine-themes saved: …` lines. A single marked native appearance block is

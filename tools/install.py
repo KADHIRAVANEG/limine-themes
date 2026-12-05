@@ -16,7 +16,7 @@ REPO = Path(__file__).resolve().parents[1]
 BEGIN = '# BEGIN limine-themes\n'
 END = '# END limine-themes\n'
 SAVED = '# limine-themes saved: '
-KEYS = {'wallpaper', 'wallpaper_style', 'backdrop', 'interface_branding',
+KEYS = {'interface_resolution', 'wallpaper', 'wallpaper_style', 'backdrop', 'interface_branding',
         'interface_branding_colour', 'interface_branding_color', 'interface_help_colour',
         'interface_help_color', 'interface_help_hidden', 'term_font', 'term_font_size',
         'term_font_scale', 'term_font_spacing', 'term_palette', 'term_palette_bright',
@@ -84,7 +84,7 @@ def validate_fragment(text):
     for key in ['interface_help_colour','interface_branding_colour']:
         if not re.fullmatch('[0-7]',values.get(key,'')):
             raise ValueError('Invalid interface color')
-    if values.get('term_font_scale')!='1x1' or values.get('term_font_spacing')!='1':
+    if (values.get('interface_resolution'),values.get('term_font_scale')) not in [('1920x1080','2x2'),('1024x768','1x1')] or values.get('term_font_spacing')!='1':
         raise ValueError('Unverified font metrics; validate and update installer first')
     if values.get('term_margin')!='32' or values.get('term_margin_gradient')!='0':
         raise ValueError('Unverified terminal margins')
@@ -115,6 +115,7 @@ def atomic_write(path, data, mode=0o644):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('theme', nargs='?')
+    parser.add_argument('--resolution',choices=['1920x1080','1024x768'],default='1920x1080',help='Full-HD large text or compact preset')
     parser.add_argument('--root', type=Path, help='Disposable test root; all target paths isolated here')
     parser.add_argument('--config', help='Absolute path within target root, e.g. /boot/limine/limine.conf')
     parser.add_argument('--boot-root', help='Filesystem mount containing config; absolute path within target root')
@@ -204,7 +205,8 @@ def main():
             files = sorted(source.rglob('*'))
             if any(p.is_symlink() or not (p.is_file() or p.is_dir()) for p in files):
                 raise ValueError('Theme assets must be regular files')
-            data = (source / 'theme.conf').read_text()
+            preset='compact.conf' if args.resolution=='1024x768' else 'theme.conf'
+            data = (source / preset).read_text()
             validate_fragment(data)
             match = re.search(r'^wallpaper: boot\(\):/limine-themes/'+re.escape(args.theme)+r'/([a-zA-Z0-9_.-]+)$',data,re.M)
             if not match or not (source / match[1]).is_file():

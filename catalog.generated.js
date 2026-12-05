@@ -10,8 +10,8 @@ window.LIMINE_THEME_CATALOG = [
       "illustration"
     ],
     "layoutLabel": "Native centered terminal",
-    "background": "themes/miku/background.png",
-    "backgroundSha256": "e03eb3bc26f963f43f6da7fa3d207178194ae3c9f44d5aa2b5c7e36673afc33d",
+    "background": "themes/miku/native-wallpaper.png",
+    "backgroundSha256": "d5550e564790609036f50a1d0c5dec149e07a233ea853c6a9b7823e190dfddc5",
     "menu": {
       "entries": [
         "Arch Linux",
@@ -32,6 +32,13 @@ window.LIMINE_THEME_CATALOG = [
       "font": {
         "family": "Limine built-in 8x16",
         "notice": "themes/miku/LIMINE-LICENSE"
+      },
+      "adaptation": {
+        "status": "AI-assisted composition",
+        "tool": "built-in imagegen",
+        "date": "2026-12-05",
+        "originalPreserved": true,
+        "promptRecord": "docs/native-artwork-prompts.json"
       }
     },
     "testing": {
@@ -42,13 +49,16 @@ window.LIMINE_THEME_CATALOG = [
           "resolution": "1920x1080",
           "entries": 5,
           "status": "captured",
-          "visualReview": false,
-          "configSha256": "0c430597126ad99cf7c1eacb893e0b1d65387eb1137aeb7def17f8032147bb1e",
+          "visualReview": true,
+          "configFile": "themes/miku/theme.conf",
+          "configSha256": "dd0f428de7d7b16f3449d477848997ef922d00616c6d913752e4693e92d22506",
           "screenshot": "artifacts/qemu/miku-bios-1920x1080.png",
-          "sha256": "cec2e69f8684db7daee3ed58c87cbf2c821bcbbe225358fcdb1a8419ed8e2b45",
-          "selectedSha256": "d67a4b0e7d097a1d98197683733a7eacf21326b71046d472c086162d6c6fbaae",
-          "visualFindings": [],
-          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+          "sha256": "dfc5caa3243d5c5e09439e9d4657b26452e02771a36718cd1b839ff6c2767d29",
+          "selectedSha256": "5b6c40b504a8cc0008e9f0454e54332bc098d202cd1b05220a4237fd8ac85b5d",
+          "visualFindings": [
+            "White silhouette moved left, leaving large native menu/help unobstructed on black; no tint."
+          ],
+          "reviewScope": "full-size screenshot"
         },
         {
           "slug": "miku",
@@ -57,10 +67,11 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "0c430597126ad99cf7c1eacb893e0b1d65387eb1137aeb7def17f8032147bb1e",
+          "configFile": "themes/miku/theme.conf",
+          "configSha256": "dd0f428de7d7b16f3449d477848997ef922d00616c6d913752e4693e92d22506",
           "screenshot": "artifacts/qemu/miku-uefi-1920x1080.png",
-          "sha256": "1d1d8d7bb4ff1f0dcd6341da4958fcce3ec3c4dca363c428793f9f2f0632b2be",
-          "selectedSha256": "c10f647c8f645a3d1afc135804328f55f6e05b8ca68e66ef2940433571999575",
+          "sha256": "840e6109ccf63bd2dcda2b1a89955f40e87657d8b746f694d66eb3ba6872cdf2",
+          "selectedSha256": "36cc08b05ad3044af249834520afa2404ee7371492187b953ca1d691473dd17e",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
@@ -70,15 +81,14 @@ window.LIMINE_THEME_CATALOG = [
           "resolution": "1024x768",
           "entries": 5,
           "status": "captured",
-          "visualReview": true,
-          "configSha256": "0c430597126ad99cf7c1eacb893e0b1d65387eb1137aeb7def17f8032147bb1e",
+          "visualReview": false,
+          "configFile": "themes/miku/compact.conf",
+          "configSha256": "ed297f85f12750de5e7afcc740171606b794e7bc17e8adf793ab3d58295848cf",
           "screenshot": "artifacts/qemu/miku-bios-1024x768.png",
-          "sha256": "26ff18b2b6dc03a724a3cf2746cccb7f6750a23d4cb088a144e1a71070798068",
-          "selectedSha256": "0da444116c951132dad2dfc87b3967f92deb632465253a5bfc8f3a7ef93bb705",
-          "visualFindings": [
-            "Readability failure: white menu/help glyphs disappear over the white silhouette. No tint was reintroduced, per owner preference."
-          ],
-          "reviewScope": "full-size screenshot"
+          "sha256": "e3cb5e31719c0736b89dc3430abbfdf2150f0dbdc81d25b26ee7297a83986fd4",
+          "selectedSha256": "c41b69ccceab738bf9b2415a2725f85e9025eb7a0e041f26b5cc77562f31ff03",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
         {
           "slug": "miku",
@@ -87,16 +97,22 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "0c430597126ad99cf7c1eacb893e0b1d65387eb1137aeb7def17f8032147bb1e",
+          "configFile": "themes/miku/compact.conf",
+          "configSha256": "ed297f85f12750de5e7afcc740171606b794e7bc17e8adf793ab3d58295848cf",
           "screenshot": "artifacts/qemu/miku-uefi-1024x768.png",
-          "sha256": "8c38455a89e3b100425ea0fe748fd50f2274ec05c8346ecca1f73d3c7b082d72",
-          "selectedSha256": "03e7c4730c1685e846d20e417202abfca3f4196c5ce3d3d13784bbca14881662",
+          "sha256": "a5b882d9ccc3e179428557d6191a133a981677680f3ad58a622a231ff5f2dd3a",
+          "selectedSha256": "89e3ec10f32cd9e99789f1a7f5115da2aeb7511fad9d6e90d43cb2291d691918",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         }
       ]
     },
-    "configText": "# Limine 10.8.5 native global appearance options only.\nwallpaper: boot():/limine-themes/miku/background.png\nwallpaper_style: stretched\ninterface_branding: Miku / Limine\ninterface_branding_colour: 6\ninterface_help_colour: 6\nterm_foreground: ffffff\nterm_background: ff000000\nterm_foreground_bright: ffffff\nterm_background_bright: 000000\nterm_palette: 181818;ff8080;86f6ff;ffe090;86f6ff;d6a0ff;ffffff;eeeeee\nterm_palette_bright: 808080;ffaaaa;aaffcc;ffffaa;aaccff;eeaaff;aaffff;ffffff\nterm_font_scale: 1x1\nterm_font_spacing: 1\nterm_margin: 32\nterm_margin_gradient: 0\n"
+    "originalBackground": "themes/miku/background.png",
+    "originalBackgroundSha256": "e03eb3bc26f963f43f6da7fa3d207178194ae3c9f44d5aa2b5c7e36673afc33d",
+    "backgroundSource": "AI-assisted native subject-placement adaptation; original retained unchanged.",
+    "subjectPlacement": "left",
+    "configText": "# Limine 10.8.5 native global appearance options only.\nwallpaper: boot():/limine-themes/miku/native-wallpaper.png\nwallpaper_style: stretched\ninterface_branding: Miku / Limine\ninterface_branding_colour: 6\ninterface_help_colour: 6\nterm_foreground: ffffff\nterm_background: ff000000\nterm_foreground_bright: ffffff\nterm_background_bright: 000000\nterm_palette: 181818;ff8080;86f6ff;ffe090;86f6ff;d6a0ff;ffffff;eeeeee\nterm_palette_bright: 808080;ffaaaa;aaffcc;ffffaa;aaccff;eeaaff;aaffff;ffffff\nterm_font_scale: 2x2\nterm_font_spacing: 1\nterm_margin: 32\nterm_margin_gradient: 0\ninterface_resolution: 1920x1080\n",
+    "compactConfigText": "# Limine 10.8.5 native global appearance options only.\nwallpaper: boot():/limine-themes/miku/native-wallpaper.png\nwallpaper_style: stretched\ninterface_branding: Miku / Limine\ninterface_branding_colour: 6\ninterface_help_colour: 6\nterm_foreground: ffffff\nterm_background: ff000000\nterm_foreground_bright: ffffff\nterm_background_bright: 000000\nterm_palette: 181818;ff8080;86f6ff;ffe090;86f6ff;d6a0ff;ffffff;eeeeee\nterm_palette_bright: 808080;ffaaaa;aaffcc;ffffaa;aaccff;eeaaff;aaffff;ffffff\nterm_font_scale: 1x1\nterm_font_spacing: 1\nterm_margin: 32\nterm_margin_gradient: 0\ninterface_resolution: 1024x768\n"
   },
   {
     "slug": "penguin",
@@ -108,8 +124,8 @@ window.LIMINE_THEME_CATALOG = [
       "terminal"
     ],
     "layoutLabel": "Native centered terminal",
-    "background": "themes/penguin/background.png",
-    "backgroundSha256": "7f779de07df1901ca20fb7da0c6018dca36546c869702bc092c5fc3cd4ca49ee",
+    "background": "themes/penguin/native-wallpaper.png",
+    "backgroundSha256": "5d4ff73383837855fbea6eb288b675d615e59cf7372d7299ed2d222f86456ae6",
     "menu": {
       "entries": [
         "Arch Linux",
@@ -130,6 +146,13 @@ window.LIMINE_THEME_CATALOG = [
       "font": {
         "family": "Limine built-in 8x16",
         "notice": "themes/penguin/LIMINE-LICENSE"
+      },
+      "adaptation": {
+        "status": "AI-assisted composition",
+        "tool": "built-in imagegen",
+        "date": "2026-12-05",
+        "originalPreserved": true,
+        "promptRecord": "docs/native-artwork-prompts.json"
       }
     },
     "testing": {
@@ -141,10 +164,11 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "4598374ee25a40fc6266fc5431d1c243cf7a691aa734ba0ffedfb4fd9c217c9c",
+          "configFile": "themes/penguin/theme.conf",
+          "configSha256": "29ea6ddb012424aef3cd0bb3098c2b4bc074dc2f2eaeefb2d552816d86dcd6ec",
           "screenshot": "artifacts/qemu/penguin-bios-1920x1080.png",
-          "sha256": "d2b096d6b1e7d3e592f63469286abfc9a1dd50bd549c373004962ad918045de1",
-          "selectedSha256": "d3c37b2dbdc4ed1abff76b59d294d9a027cd86a0db6c27153802956448d732ff",
+          "sha256": "f326179528b5b6ba0312717f129aebfaa31a69d32fb4680a5421a0965b8e3a78",
+          "selectedSha256": "10639dfaec4a301bd9971c81554fd0893254d1acc2b19278d63222d2def900d0",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
@@ -155,10 +179,11 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "4598374ee25a40fc6266fc5431d1c243cf7a691aa734ba0ffedfb4fd9c217c9c",
+          "configFile": "themes/penguin/theme.conf",
+          "configSha256": "29ea6ddb012424aef3cd0bb3098c2b4bc074dc2f2eaeefb2d552816d86dcd6ec",
           "screenshot": "artifacts/qemu/penguin-uefi-1920x1080.png",
-          "sha256": "ce682d43079d090501dbec3e0dcdb9bb346cada19fae71f4abc35e34a9e4973b",
-          "selectedSha256": "e22ba4edea816981943ef159d6a8a1a2be8ba82407d826e88b4dfec16215c26b",
+          "sha256": "121302ea4afc484f20794c9affb434680b80d33b0948ab580a20be55d96493c9",
+          "selectedSha256": "7e243bab1aacface1b070be3b63e9b10aff6a2a4fc74443355faec6d258e0046",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
@@ -169,10 +194,11 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "4598374ee25a40fc6266fc5431d1c243cf7a691aa734ba0ffedfb4fd9c217c9c",
+          "configFile": "themes/penguin/compact.conf",
+          "configSha256": "d2e0ac2486102f126151590df837ebd95aa1e0f108eecd5b2ec5f59a29abb44c",
           "screenshot": "artifacts/qemu/penguin-bios-1024x768.png",
-          "sha256": "1989752ad8c548502f9d32dcb307eece8fc7ed962c30ccc809fb7c82c70ff9b5",
-          "selectedSha256": "4174d8123f7b3226532dd23e746359011d46d6028587667cafc95777a82b6162",
+          "sha256": "b2d6fc98e4aef6a23e31eccb13d2f0918b1f154c86208a3927838dcf98ffb6dc",
+          "selectedSha256": "d6a9c8011fb126262dc07cf62d9f5e47632154c926f68659e51d770a600ccbf5",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
@@ -183,16 +209,22 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "4598374ee25a40fc6266fc5431d1c243cf7a691aa734ba0ffedfb4fd9c217c9c",
+          "configFile": "themes/penguin/compact.conf",
+          "configSha256": "d2e0ac2486102f126151590df837ebd95aa1e0f108eecd5b2ec5f59a29abb44c",
           "screenshot": "artifacts/qemu/penguin-uefi-1024x768.png",
-          "sha256": "d751b4bb04e7b5131374d96d235a6be5eee009f5140408551910c0eada21fa5b",
-          "selectedSha256": "bfd74effaa2e4b2d0bef0319c50eb0f964dd3e8664959166f9257ac292392d80",
+          "sha256": "6638dee1fc8a72101b88a1ba415ebc5a97aeca76be42e2825954baa96e5e3997",
+          "selectedSha256": "a83664da2e2e99da75a18f3a611e8d521c12698a78b117c9da6af8946ff0daa4",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         }
       ]
     },
-    "configText": "# Limine 10.8.5 native global appearance options only.\nwallpaper: boot():/limine-themes/penguin/background.png\nwallpaper_style: stretched\ninterface_branding: Penguin / Limine\ninterface_branding_colour: 6\ninterface_help_colour: 6\nterm_foreground: ffffff\nterm_background: ff000000\nterm_foreground_bright: ffffff\nterm_background_bright: 000000\nterm_palette: 181818;ff8080;ffb86b;ffe090;ffb86b;d6a0ff;ffffff;eeeeee\nterm_palette_bright: 808080;ffaaaa;aaffcc;ffffaa;aaccff;eeaaff;aaffff;ffffff\nterm_font_scale: 1x1\nterm_font_spacing: 1\nterm_margin: 32\nterm_margin_gradient: 0\n"
+    "originalBackground": "themes/penguin/background.png",
+    "originalBackgroundSha256": "7f779de07df1901ca20fb7da0c6018dca36546c869702bc092c5fc3cd4ca49ee",
+    "backgroundSource": "AI-assisted native subject-placement adaptation; original retained unchanged.",
+    "subjectPlacement": "right",
+    "configText": "# Limine 10.8.5 native global appearance options only.\nwallpaper: boot():/limine-themes/penguin/native-wallpaper.png\nwallpaper_style: stretched\ninterface_branding: Penguin / Limine\ninterface_branding_colour: 6\ninterface_help_colour: 6\nterm_foreground: ffffff\nterm_background: ff000000\nterm_foreground_bright: ffffff\nterm_background_bright: 000000\nterm_palette: 181818;ff8080;ffb86b;ffe090;ffb86b;d6a0ff;ffffff;eeeeee\nterm_palette_bright: 808080;ffaaaa;aaffcc;ffffaa;aaccff;eeaaff;aaffff;ffffff\nterm_font_scale: 2x2\nterm_font_spacing: 1\nterm_margin: 32\nterm_margin_gradient: 0\ninterface_resolution: 1920x1080\n",
+    "compactConfigText": "# Limine 10.8.5 native global appearance options only.\nwallpaper: boot():/limine-themes/penguin/native-wallpaper.png\nwallpaper_style: stretched\ninterface_branding: Penguin / Limine\ninterface_branding_colour: 6\ninterface_help_colour: 6\nterm_foreground: ffffff\nterm_background: ff000000\nterm_foreground_bright: ffffff\nterm_background_bright: 000000\nterm_palette: 181818;ff8080;ffb86b;ffe090;ffb86b;d6a0ff;ffffff;eeeeee\nterm_palette_bright: 808080;ffaaaa;aaffcc;ffffaa;aaccff;eeaaff;aaffff;ffffff\nterm_font_scale: 1x1\nterm_font_spacing: 1\nterm_margin: 32\nterm_margin_gradient: 0\ninterface_resolution: 1024x768\n"
   },
   {
     "slug": "nes",
@@ -205,8 +237,8 @@ window.LIMINE_THEME_CATALOG = [
       "gaming"
     ],
     "layoutLabel": "Native centered terminal",
-    "background": "themes/nes/background.jpg",
-    "backgroundSha256": "d2ea5b2f5ac8a50d0f9bff2eb33e0a5321348b2ed641fe291d07ea99463f4afd",
+    "background": "themes/nes/native-wallpaper.png",
+    "backgroundSha256": "56ce518f83e8821003c07b24dbc0229a7be3b1ce5fd4c9db60625cd6bb6bfa30",
     "menu": {
       "entries": [
         "Arch Linux",
@@ -227,6 +259,13 @@ window.LIMINE_THEME_CATALOG = [
       "font": {
         "family": "Limine built-in 8x16",
         "notice": "themes/nes/LIMINE-LICENSE"
+      },
+      "adaptation": {
+        "status": "AI-assisted composition",
+        "tool": "built-in imagegen",
+        "date": "2026-12-05",
+        "originalPreserved": true,
+        "promptRecord": "docs/native-artwork-prompts.json"
       }
     },
     "testing": {
@@ -238,10 +277,11 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "80911f1ff9759dc403bc1e1424bb225318ad557e9803a8ade09f417ea6c54d22",
+          "configFile": "themes/nes/theme.conf",
+          "configSha256": "485b7037be6ec7af820e3481651c755ab8eadbb549afc58b84c2b1aa36e15e7f",
           "screenshot": "artifacts/qemu/nes-bios-1920x1080.png",
-          "sha256": "3d0e46b903bf70713e954b8c6e65852b4e456972406850eb5da98d3817d0201c",
-          "selectedSha256": "f7c881d2bb43702d7ce5d3a7f58ca99b3fe6cdcda8ff19a03616f3c08984e8ca",
+          "sha256": "e1fb4ef1d34bb026842bd1bc33db6ee0cad135a21a61f03557094df148d66f07",
+          "selectedSha256": "5252a2c3774d15c451e2392b0b01f36fb21b9faf0d90422dee28fe3bd6240354",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
@@ -252,10 +292,11 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "80911f1ff9759dc403bc1e1424bb225318ad557e9803a8ade09f417ea6c54d22",
+          "configFile": "themes/nes/theme.conf",
+          "configSha256": "485b7037be6ec7af820e3481651c755ab8eadbb549afc58b84c2b1aa36e15e7f",
           "screenshot": "artifacts/qemu/nes-uefi-1920x1080.png",
-          "sha256": "cefde0804dd31579c7bf4186516a310bd54b6fb5a07bd038680d582b849354b9",
-          "selectedSha256": "12f7effbb156144285138ead3a573eefca117347a701c567485149f4ee284185",
+          "sha256": "601753b800f698cc156405187409cef26d0ccccd588a72ddcf1cc8579dbae411",
+          "selectedSha256": "a6d2251737ea3adf17a59953ce8bba723e32bd70413ed77dac0b6ae79b6a795c",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
@@ -266,10 +307,11 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "80911f1ff9759dc403bc1e1424bb225318ad557e9803a8ade09f417ea6c54d22",
+          "configFile": "themes/nes/compact.conf",
+          "configSha256": "15ac86f3e6634a31eeda4eb8ca9e854726ec77d65934f65ef594919c1a2f3105",
           "screenshot": "artifacts/qemu/nes-bios-1024x768.png",
-          "sha256": "8b6418e07f8244272a2d9b9d88c0772be89c90354a32d8b0ffd6096bb2241557",
-          "selectedSha256": "74677955b31975b1aeea1fad4a813e1968c09286f0bca408027a9e578a177c57",
+          "sha256": "ffb8c1aaeec707c001480161ffcc0f4347f02343195e2787027fbded754a0cb0",
+          "selectedSha256": "ccbaaf6dbaf3dc36c9d269d72d196669171702d582dd11996ab150b924047ae6",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
@@ -280,16 +322,22 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "80911f1ff9759dc403bc1e1424bb225318ad557e9803a8ade09f417ea6c54d22",
+          "configFile": "themes/nes/compact.conf",
+          "configSha256": "15ac86f3e6634a31eeda4eb8ca9e854726ec77d65934f65ef594919c1a2f3105",
           "screenshot": "artifacts/qemu/nes-uefi-1024x768.png",
-          "sha256": "9e3eea8d015cef60713e9b41901380eaa42e9ddd93d272bd511e793f941fa639",
-          "selectedSha256": "01fab45034b742b86244cd1d5cc768f546aef7003daaee82dab01c16b033f840",
+          "sha256": "9f4c95826c4cae0bd08a80a6e8609d0f0c0c221c79ec2903d1b583e750804be1",
+          "selectedSha256": "8879ca018b4e1dd26e2774b1d2682f3bdbdd3d30e0bcf5f995bb16d239beac7b",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         }
       ]
     },
-    "configText": "# Limine 10.8.5 native global appearance options only.\nwallpaper: boot():/limine-themes/nes/background.jpg\nwallpaper_style: stretched\ninterface_branding: NES / Limine\ninterface_branding_colour: 6\ninterface_help_colour: 6\nterm_foreground: ffffff\nterm_background: ff000000\nterm_foreground_bright: ffffff\nterm_background_bright: 000000\nterm_palette: 181818;ff8080;fff200;ffe090;fff200;d6a0ff;ffffff;eeeeee\nterm_palette_bright: 808080;ffaaaa;aaffcc;ffffaa;aaccff;eeaaff;aaffff;ffffff\nterm_font_scale: 1x1\nterm_font_spacing: 1\nterm_margin: 32\nterm_margin_gradient: 0\n"
+    "originalBackground": "themes/nes/background.jpg",
+    "originalBackgroundSha256": "d2ea5b2f5ac8a50d0f9bff2eb33e0a5321348b2ed641fe291d07ea99463f4afd",
+    "subjectPlacement": "right",
+    "backgroundSource": "AI-assisted native subject-placement adaptation; original retained unchanged.",
+    "configText": "# Limine 10.8.5 native global appearance options only.\nwallpaper: boot():/limine-themes/nes/native-wallpaper.png\nwallpaper_style: stretched\ninterface_branding: NES / Limine\ninterface_branding_colour: 6\ninterface_help_colour: 6\nterm_foreground: 101010\nterm_background: ffffffff\nterm_foreground_bright: 101010\nterm_background_bright: ffffff\nterm_palette: 181818;ff8080;fff200;ffe090;fff200;d6a0ff;101010;eeeeee\nterm_palette_bright: 808080;ffaaaa;aaffcc;ffffaa;aaccff;eeaaff;aaffff;ffffff\nterm_font_scale: 2x2\nterm_font_spacing: 1\nterm_margin: 32\nterm_margin_gradient: 0\ninterface_resolution: 1920x1080\n",
+    "compactConfigText": "# Limine 10.8.5 native global appearance options only.\nwallpaper: boot():/limine-themes/nes/native-wallpaper.png\nwallpaper_style: stretched\ninterface_branding: NES / Limine\ninterface_branding_colour: 6\ninterface_help_colour: 6\nterm_foreground: 101010\nterm_background: ffffffff\nterm_foreground_bright: 101010\nterm_background_bright: ffffff\nterm_palette: 181818;ff8080;fff200;ffe090;fff200;d6a0ff;101010;eeeeee\nterm_palette_bright: 808080;ffaaaa;aaffcc;ffffaa;aaccff;eeaaff;aaffff;ffffff\nterm_font_scale: 1x1\nterm_font_spacing: 1\nterm_margin: 32\nterm_margin_gradient: 0\ninterface_resolution: 1024x768\n"
   },
   {
     "slug": "nimbus",
@@ -301,8 +349,8 @@ window.LIMINE_THEME_CATALOG = [
       "minimal"
     ],
     "layoutLabel": "Native centered terminal",
-    "background": "themes/nimbus/background.png",
-    "backgroundSha256": "8723c9fa8ad5a730a8bf0a5a7933a4f3a9eebab94ba9801258d3bd1dc1a68f6d",
+    "background": "themes/nimbus/native-wallpaper.png",
+    "backgroundSha256": "2cb8020655308471c5c2833871017678cd502594c30ff7dbb2eeb9c1a2f4ea7f",
     "menu": {
       "entries": [
         "Arch Linux",
@@ -323,6 +371,13 @@ window.LIMINE_THEME_CATALOG = [
       "font": {
         "family": "Limine built-in 8x16",
         "notice": "themes/nimbus/LIMINE-LICENSE"
+      },
+      "adaptation": {
+        "status": "AI-assisted composition",
+        "tool": "built-in imagegen",
+        "date": "2026-12-05",
+        "originalPreserved": true,
+        "promptRecord": "docs/native-artwork-prompts.json"
       }
     },
     "testing": {
@@ -334,10 +389,11 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "bcb410b5510d27ba9459d84ec9c21aad8f1d281127f944c779a2a409bb76224d",
+          "configFile": "themes/nimbus/theme.conf",
+          "configSha256": "2cf21ac09be64035653904725b9be856d29fca7e1e3e08d71ce06c9201d98ec2",
           "screenshot": "artifacts/qemu/nimbus-bios-1920x1080.png",
-          "sha256": "800236d031b6ce6c68c728109f7af35f55dcccfdeeb8e88ee253d4b5301624e1",
-          "selectedSha256": "73dd67f81940c108ec7619d2aede8cdb5afd01effa23bfe5712ddb891a28d115",
+          "sha256": "f6bf8262a6eeef8de0ee58153f0349ca9bcb8fe969a00ac5b8164ed1a86f2e3c",
+          "selectedSha256": "680fde71b2cafd9c4cc748f7cee78756c0b3883643f75d532247dcabb9aea9c2",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
@@ -348,10 +404,11 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "bcb410b5510d27ba9459d84ec9c21aad8f1d281127f944c779a2a409bb76224d",
+          "configFile": "themes/nimbus/theme.conf",
+          "configSha256": "2cf21ac09be64035653904725b9be856d29fca7e1e3e08d71ce06c9201d98ec2",
           "screenshot": "artifacts/qemu/nimbus-uefi-1920x1080.png",
-          "sha256": "3ed329f3148fd754c3509081d7c64dc838a72df4feb03d27b17975156829d5bd",
-          "selectedSha256": "98de76f90cc4fd126f3162a62f4f6cfe2aeb8d22b322e2667b581b7cc8d6da21",
+          "sha256": "c51a0e80da6fea9c9c9a948d9317723b4a64314a8da3db3b3040e0cd70ac611c",
+          "selectedSha256": "6996bcf07cdf3c17b0881f68467f131ae0a6fd9fdcb19accd18a1dad74fcf9b9",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
@@ -362,10 +419,11 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "bcb410b5510d27ba9459d84ec9c21aad8f1d281127f944c779a2a409bb76224d",
+          "configFile": "themes/nimbus/compact.conf",
+          "configSha256": "29662cb5ddb63f00bc563f1a01d75105c692a21f3a80d04aaff526f86ed8e238",
           "screenshot": "artifacts/qemu/nimbus-bios-1024x768.png",
-          "sha256": "4ec89aeb428867ddcbc78f50e33037f8b9e64bf2a92b859f8e187809e4ead19e",
-          "selectedSha256": "0f53274eaeb48032aa6805599bf2e81dc95e640d4b7663a2d8f76b35b40ee569",
+          "sha256": "abd3eed60a0b9a69c6aa70b1ffefdc02fc6899937f78ef412be536e0b8864305",
+          "selectedSha256": "2cb5cee53972578e298a327225866ed1a5e442d1edeab55adeea4717c90d4bdf",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
@@ -376,16 +434,22 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "bcb410b5510d27ba9459d84ec9c21aad8f1d281127f944c779a2a409bb76224d",
+          "configFile": "themes/nimbus/compact.conf",
+          "configSha256": "29662cb5ddb63f00bc563f1a01d75105c692a21f3a80d04aaff526f86ed8e238",
           "screenshot": "artifacts/qemu/nimbus-uefi-1024x768.png",
-          "sha256": "05909708a8ca8fe27d2fc558f6d81bf2e1def30dfa0257eb89da28273a89a9f8",
-          "selectedSha256": "9d2071d784e0d1c767cbe1fd7a1557bff5f03a5b2a3e63f199453c51a0599f64",
+          "sha256": "76f58a0179a3bbead5e8b0c52eaa8e2520fdea29646d858e653316804a346563",
+          "selectedSha256": "c357895eba28eb6817eb713254aeb6889b2316ba5904f6018ae47f9139f710c8",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         }
       ]
     },
-    "configText": "# Limine 10.8.5 native global appearance options only.\nwallpaper: boot():/limine-themes/nimbus/background.png\nwallpaper_style: stretched\ninterface_branding: Nimbus / Limine\ninterface_branding_colour: 6\ninterface_help_colour: 6\nterm_foreground: ffffff\nterm_background: ff000000\nterm_foreground_bright: ffffff\nterm_background_bright: 000000\nterm_palette: 181818;ff8080;cfe1ff;ffe090;cfe1ff;d6a0ff;ffffff;eeeeee\nterm_palette_bright: 808080;ffaaaa;aaffcc;ffffaa;aaccff;eeaaff;aaffff;ffffff\nterm_font_scale: 1x1\nterm_font_spacing: 1\nterm_margin: 32\nterm_margin_gradient: 0\n"
+    "originalBackground": "themes/nimbus/background.png",
+    "originalBackgroundSha256": "8723c9fa8ad5a730a8bf0a5a7933a4f3a9eebab94ba9801258d3bd1dc1a68f6d",
+    "subjectPlacement": "right",
+    "backgroundSource": "AI-assisted native subject-placement adaptation; original retained unchanged.",
+    "configText": "# Limine 10.8.5 native global appearance options only.\nwallpaper: boot():/limine-themes/nimbus/native-wallpaper.png\nwallpaper_style: stretched\ninterface_branding: Nimbus / Limine\ninterface_branding_colour: 6\ninterface_help_colour: 6\nterm_foreground: ffffff\nterm_background: ff000000\nterm_foreground_bright: ffffff\nterm_background_bright: 000000\nterm_palette: 181818;ff8080;cfe1ff;ffe090;cfe1ff;d6a0ff;ffffff;eeeeee\nterm_palette_bright: 808080;ffaaaa;aaffcc;ffffaa;aaccff;eeaaff;aaffff;ffffff\nterm_font_scale: 2x2\nterm_font_spacing: 1\nterm_margin: 32\nterm_margin_gradient: 0\ninterface_resolution: 1920x1080\n",
+    "compactConfigText": "# Limine 10.8.5 native global appearance options only.\nwallpaper: boot():/limine-themes/nimbus/native-wallpaper.png\nwallpaper_style: stretched\ninterface_branding: Nimbus / Limine\ninterface_branding_colour: 6\ninterface_help_colour: 6\nterm_foreground: ffffff\nterm_background: ff000000\nterm_foreground_bright: ffffff\nterm_background_bright: 000000\nterm_palette: 181818;ff8080;cfe1ff;ffe090;cfe1ff;d6a0ff;ffffff;eeeeee\nterm_palette_bright: 808080;ffaaaa;aaffcc;ffffaa;aaccff;eeaaff;aaffff;ffffff\nterm_font_scale: 1x1\nterm_font_spacing: 1\nterm_margin: 32\nterm_margin_gradient: 0\ninterface_resolution: 1024x768\n"
   },
   {
     "slug": "street",
@@ -397,8 +461,8 @@ window.LIMINE_THEME_CATALOG = [
       "lofi"
     ],
     "layoutLabel": "Native centered terminal",
-    "background": "themes/street/background.png",
-    "backgroundSha256": "927807e1c37ea40eae87e539b31a868c27a9d3991bb1bc3b634d275fbcc82581",
+    "background": "themes/street/native-wallpaper.png",
+    "backgroundSha256": "c441e40687711d2d0036cce415e47da7f128748d6fcf22112b723049a8e54a2d",
     "menu": {
       "entries": [
         "Arch Linux",
@@ -419,6 +483,13 @@ window.LIMINE_THEME_CATALOG = [
       "font": {
         "family": "Limine built-in 8x16",
         "notice": "themes/street/LIMINE-LICENSE"
+      },
+      "adaptation": {
+        "status": "AI-assisted composition",
+        "tool": "built-in imagegen",
+        "date": "2026-12-05",
+        "originalPreserved": true,
+        "promptRecord": "docs/native-artwork-prompts.json"
       }
     },
     "testing": {
@@ -430,10 +501,11 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "a375cad9a21ed2e237849a3ecdf4d5bd26212c9eef27e5fbf3e893b2904543cc",
+          "configFile": "themes/street/theme.conf",
+          "configSha256": "7c346f5224cc96ff245a27c6ce265efe2073c0bd6e196b38c1effb42d6d51c28",
           "screenshot": "artifacts/qemu/street-bios-1920x1080.png",
-          "sha256": "0e31817704fc83f731507548398efb2e23e7db6a8e9bbcb10ec3f896f39d4d56",
-          "selectedSha256": "e67f716ee68182f96eea954777c72341f50898715d284d3807c0f62f867e7397",
+          "sha256": "a67c6e6ac1851d255080c80009bd4b3c1f3d18716c55a4a491a4cbabf1053856",
+          "selectedSha256": "6481835738ee1cb41c9bb07e6d4989a785c825234e741731eac169b36730fb4e",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
@@ -444,10 +516,11 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "a375cad9a21ed2e237849a3ecdf4d5bd26212c9eef27e5fbf3e893b2904543cc",
+          "configFile": "themes/street/theme.conf",
+          "configSha256": "7c346f5224cc96ff245a27c6ce265efe2073c0bd6e196b38c1effb42d6d51c28",
           "screenshot": "artifacts/qemu/street-uefi-1920x1080.png",
-          "sha256": "35b41cd979d6d3472e377d28eed137e710f1d99560a08f6c5cc6d15d8a7d40e1",
-          "selectedSha256": "ed1fd1b74bfde37043f79ce6f5d3ec7c75f40f608b499bb2512867bba7e87286",
+          "sha256": "ba5e751bd220ca1f125a8d84cc4febde3baf4cd9a1e133550d5b5c51ab7c93f5",
+          "selectedSha256": "931bde4715996e711afb2c947accb27b5671e317e3efe7815601fe29ebca4e2d",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
@@ -458,10 +531,11 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "a375cad9a21ed2e237849a3ecdf4d5bd26212c9eef27e5fbf3e893b2904543cc",
+          "configFile": "themes/street/compact.conf",
+          "configSha256": "190da757e8062be7ef19d66bbe1d447abbb2a8bd3feae3650389649805f0d450",
           "screenshot": "artifacts/qemu/street-bios-1024x768.png",
-          "sha256": "27c27fb5205bcce0ac68f54d5591f767b10d2397e614be918d2ef9aac791413a",
-          "selectedSha256": "5c8130925203aacc34abba12901c80018339802ac97446f9d3c55132699c3cd3",
+          "sha256": "506574074a936b675cecdd88e49429448bbeea590e13902347d5db85cca62dce",
+          "selectedSha256": "6902b3e1be742a5f184a65d269ff903e36f774e09fa51741869afaa06f04c0c2",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
@@ -472,10 +546,11 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "a375cad9a21ed2e237849a3ecdf4d5bd26212c9eef27e5fbf3e893b2904543cc",
+          "configFile": "themes/street/compact.conf",
+          "configSha256": "190da757e8062be7ef19d66bbe1d447abbb2a8bd3feae3650389649805f0d450",
           "screenshot": "artifacts/qemu/street-uefi-1024x768.png",
-          "sha256": "fdb152b7c0c3bbd1889f0507629248f57a3782b2c72f42043496c82484a8477b",
-          "selectedSha256": "a03ece12cd6e24565aa648b396ec6c01395f4766d8ceead9ce6d84fb4fac464e",
+          "sha256": "053deb053bde2558e5b172dd6f464a49d56a49514113d17cadba71084325ae3a",
+          "selectedSha256": "85ea15a5060310376f9782dd6359b179989191005e4ec22a44b86add7197d75a",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         }
@@ -483,8 +558,10 @@ window.LIMINE_THEME_CATALOG = [
     },
     "originalBackground": "themes/street/background_ui.png",
     "originalBackgroundSha256": "5027e8c5298c0edf1f1ce887fc68b72da65618638248460e0b2fdc86d953dcac",
-    "backgroundSource": "grub-themes/street/background.png (clean original; no GRUB UI overlay)",
-    "configText": "# Limine 10.8.5 native global appearance options only.\nwallpaper: boot():/limine-themes/street/background.png\nwallpaper_style: stretched\ninterface_branding: Street / Limine\ninterface_branding_colour: 6\ninterface_help_colour: 6\nterm_foreground: ffffff\nterm_background: ff000000\nterm_foreground_bright: ffffff\nterm_background_bright: 000000\nterm_palette: 181818;ff8080;00ffd5;ffe090;00ffd5;d6a0ff;ffffff;eeeeee\nterm_palette_bright: 808080;ffaaaa;aaffcc;ffffaa;aaccff;eeaaff;aaffff;ffffff\nterm_font_scale: 1x1\nterm_font_spacing: 1\nterm_margin: 32\nterm_margin_gradient: 0\n"
+    "backgroundSource": "AI-assisted native subject-placement adaptation; original retained unchanged.",
+    "subjectPlacement": "left",
+    "configText": "# Limine 10.8.5 native global appearance options only.\nwallpaper: boot():/limine-themes/street/native-wallpaper.png\nwallpaper_style: stretched\ninterface_branding: Street / Limine\ninterface_branding_colour: 6\ninterface_help_colour: 6\nterm_foreground: ffffff\nterm_background: ff000000\nterm_foreground_bright: ffffff\nterm_background_bright: 000000\nterm_palette: 181818;ff8080;00ffd5;ffe090;00ffd5;d6a0ff;ffffff;eeeeee\nterm_palette_bright: 808080;ffaaaa;aaffcc;ffffaa;aaccff;eeaaff;aaffff;ffffff\nterm_font_scale: 2x2\nterm_font_spacing: 1\nterm_margin: 32\nterm_margin_gradient: 0\ninterface_resolution: 1920x1080\n",
+    "compactConfigText": "# Limine 10.8.5 native global appearance options only.\nwallpaper: boot():/limine-themes/street/native-wallpaper.png\nwallpaper_style: stretched\ninterface_branding: Street / Limine\ninterface_branding_colour: 6\ninterface_help_colour: 6\nterm_foreground: ffffff\nterm_background: ff000000\nterm_foreground_bright: ffffff\nterm_background_bright: 000000\nterm_palette: 181818;ff8080;00ffd5;ffe090;00ffd5;d6a0ff;ffffff;eeeeee\nterm_palette_bright: 808080;ffaaaa;aaffcc;ffffaa;aaccff;eeaaff;aaffff;ffffff\nterm_font_scale: 1x1\nterm_font_spacing: 1\nterm_margin: 32\nterm_margin_gradient: 0\ninterface_resolution: 1024x768\n"
   },
   {
     "slug": "gas_station",
@@ -496,8 +573,8 @@ window.LIMINE_THEME_CATALOG = [
       "cozy"
     ],
     "layoutLabel": "Native centered terminal",
-    "background": "themes/gas_station/background.png",
-    "backgroundSha256": "3602ec9ad2e5333c8b78b67c7cde18cd620293e525419d78d421c2a70c5ec402",
+    "background": "themes/gas_station/native-wallpaper.png",
+    "backgroundSha256": "6fe58ddf1d6b3e0d4f55dbad4b0f0d260c3598aa879ab36580253a103c8f55f9",
     "menu": {
       "entries": [
         "Arch Linux",
@@ -518,6 +595,13 @@ window.LIMINE_THEME_CATALOG = [
       "font": {
         "family": "Limine built-in 8x16",
         "notice": "themes/gas_station/LIMINE-LICENSE"
+      },
+      "adaptation": {
+        "status": "AI-assisted composition",
+        "tool": "built-in imagegen",
+        "date": "2026-12-05",
+        "originalPreserved": true,
+        "promptRecord": "docs/native-artwork-prompts.json"
       }
     },
     "testing": {
@@ -529,10 +613,11 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "442175809edc3f25e17274d5f30c6badf146c71322322a36729884bcdab19af2",
+          "configFile": "themes/gas_station/theme.conf",
+          "configSha256": "6e12ab000ecde2c98db2465c2d691532df64570084f0421b9755a18e5baefc69",
           "screenshot": "artifacts/qemu/gas_station-bios-1920x1080.png",
-          "sha256": "7cf86670a2557f826119a48d68de27cc8e57ccf6bc112291edcfff85c5a3efae",
-          "selectedSha256": "f28b02b8c3a97414b60cb752a06d3c6ae34f162381bec63bee6f95c324279aaf",
+          "sha256": "9c520b3e18194a5526ac902a0598b3f30ae9f0b33d7d455f9ef383f9202fcc35",
+          "selectedSha256": "1393d150b86e3bc4546f8b1dd41ba4e9a3791c0c55215189a4bc1e57aa2fc791",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
@@ -543,10 +628,11 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "442175809edc3f25e17274d5f30c6badf146c71322322a36729884bcdab19af2",
+          "configFile": "themes/gas_station/theme.conf",
+          "configSha256": "6e12ab000ecde2c98db2465c2d691532df64570084f0421b9755a18e5baefc69",
           "screenshot": "artifacts/qemu/gas_station-uefi-1920x1080.png",
-          "sha256": "26c51cb6a645e524339f144fc5c0a33d90b300f859695366ca10356596fd29d6",
-          "selectedSha256": "651e422781e315cd65246f04f5ef1e332c94be56c4871e58f5ef3dc7b9746da1",
+          "sha256": "bbd5367a598ef2c11f34883c92d2a812fc29034896985e853e6cc31f29952cb2",
+          "selectedSha256": "7ab7ceabfcfbcef51a277524b9975c43a701d7a8b00b2a2066e5cd402480d504",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
@@ -557,10 +643,11 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "442175809edc3f25e17274d5f30c6badf146c71322322a36729884bcdab19af2",
+          "configFile": "themes/gas_station/compact.conf",
+          "configSha256": "5ba43c7d4934e07c3960439a5b9c8e2ba8c027b0e763068c335ad211137a9bf3",
           "screenshot": "artifacts/qemu/gas_station-bios-1024x768.png",
-          "sha256": "c1f5c05cbc6612542a64d0b86e1588dfdcab443127f6af13aad60040ff292d0d",
-          "selectedSha256": "209a1d383167f2e9cf27c6f4601b2894467f22cb9332985dc33003663dc8ec00",
+          "sha256": "b57d92ff88f061eaa381e4cc2b4a26dac0707b4204dffe7672e5654ba1afcb6d",
+          "selectedSha256": "509d14cadecad312c781b1dd3aaf5d876a98f079e760bc5ebed459cb3ff050df",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
@@ -571,10 +658,11 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "442175809edc3f25e17274d5f30c6badf146c71322322a36729884bcdab19af2",
+          "configFile": "themes/gas_station/compact.conf",
+          "configSha256": "5ba43c7d4934e07c3960439a5b9c8e2ba8c027b0e763068c335ad211137a9bf3",
           "screenshot": "artifacts/qemu/gas_station-uefi-1024x768.png",
-          "sha256": "07b966ad0c649309334375b3a158f928165e1ac5b62c2947daa0614a2e0b733b",
-          "selectedSha256": "0fb531c53a7973dc3271f033b2f07445080d7b7befb2aefb9f0123b224f4df9a",
+          "sha256": "d9cd15a40e054cd0f43e011c5dc27517fa09302932a940f57c7a3ce297f7a433",
+          "selectedSha256": "14665955b1456a4cd53f7bd17b8ffb0f8da35fbbbccac5c4fefc09421a03a545",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         }
@@ -582,8 +670,10 @@ window.LIMINE_THEME_CATALOG = [
     },
     "originalBackground": "themes/gas_station/background_ui.png",
     "originalBackgroundSha256": "3af8e79376b9c6192ad9b741c2cd9d01a1d3eba0fd76554f9bf5da5dd021f62c",
-    "backgroundSource": "grub-themes/gas_station/background.png (clean original; no GRUB UI overlay)",
-    "configText": "# Limine 10.8.5 native global appearance options only.\nwallpaper: boot():/limine-themes/gas_station/background.png\nwallpaper_style: stretched\ninterface_branding: Gas Station / Limine\ninterface_branding_colour: 6\ninterface_help_colour: 6\nterm_foreground: ffffff\nterm_background: ff000000\nterm_foreground_bright: ffffff\nterm_background_bright: 000000\nterm_palette: 181818;ff8080;ffb86b;ffe090;ffb86b;d6a0ff;ffffff;eeeeee\nterm_palette_bright: 808080;ffaaaa;aaffcc;ffffaa;aaccff;eeaaff;aaffff;ffffff\nterm_font_scale: 1x1\nterm_font_spacing: 1\nterm_margin: 32\nterm_margin_gradient: 0\n"
+    "backgroundSource": "AI-assisted native subject-placement adaptation; original retained unchanged.",
+    "subjectPlacement": "right",
+    "configText": "# Limine 10.8.5 native global appearance options only.\nwallpaper: boot():/limine-themes/gas_station/native-wallpaper.png\nwallpaper_style: stretched\ninterface_branding: Gas Station / Limine\ninterface_branding_colour: 6\ninterface_help_colour: 6\nterm_foreground: ffffff\nterm_background: ff000000\nterm_foreground_bright: ffffff\nterm_background_bright: 000000\nterm_palette: 181818;ff8080;ffb86b;ffe090;ffb86b;d6a0ff;ffffff;eeeeee\nterm_palette_bright: 808080;ffaaaa;aaffcc;ffffaa;aaccff;eeaaff;aaffff;ffffff\nterm_font_scale: 2x2\nterm_font_spacing: 1\nterm_margin: 32\nterm_margin_gradient: 0\ninterface_resolution: 1920x1080\n",
+    "compactConfigText": "# Limine 10.8.5 native global appearance options only.\nwallpaper: boot():/limine-themes/gas_station/native-wallpaper.png\nwallpaper_style: stretched\ninterface_branding: Gas Station / Limine\ninterface_branding_colour: 6\ninterface_help_colour: 6\nterm_foreground: ffffff\nterm_background: ff000000\nterm_foreground_bright: ffffff\nterm_background_bright: 000000\nterm_palette: 181818;ff8080;ffb86b;ffe090;ffb86b;d6a0ff;ffffff;eeeeee\nterm_palette_bright: 808080;ffaaaa;aaffcc;ffffaa;aaccff;eeaaff;aaffff;ffffff\nterm_font_scale: 1x1\nterm_font_spacing: 1\nterm_margin: 32\nterm_margin_gradient: 0\ninterface_resolution: 1024x768\n"
   },
   {
     "slug": "bmw",
@@ -595,8 +685,8 @@ window.LIMINE_THEME_CATALOG = [
       "hud"
     ],
     "layoutLabel": "Native centered terminal",
-    "background": "themes/bmw/background.jpg",
-    "backgroundSha256": "f188f36d649f751f5315d402614a7405e20e8f8668aa2ba237904bf2b7f3fa29",
+    "background": "themes/bmw/native-wallpaper.png",
+    "backgroundSha256": "aeadb0158722ec64f4dc0737bdec84b9a9e1f8f73e0050c6af6085a0c6c98e18",
     "menu": {
       "entries": [
         "Arch Linux",
@@ -617,6 +707,13 @@ window.LIMINE_THEME_CATALOG = [
       "font": {
         "family": "Limine built-in 8x16",
         "notice": "themes/bmw/LIMINE-LICENSE"
+      },
+      "adaptation": {
+        "status": "AI-assisted composition",
+        "tool": "built-in imagegen",
+        "date": "2026-12-05",
+        "originalPreserved": true,
+        "promptRecord": "docs/native-artwork-prompts.json"
       }
     },
     "testing": {
@@ -628,10 +725,11 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "e7cdee47fcb45fe9cd21fc8975fcf9426367101b384413ff3adaf2c711d1a9c0",
+          "configFile": "themes/bmw/theme.conf",
+          "configSha256": "683321a0cbcd310a2ea633cc68ccb1cf443163f5228e07ef74915ea87babcf90",
           "screenshot": "artifacts/qemu/bmw-bios-1920x1080.png",
-          "sha256": "c6f9272889f67f6159ce1adb6fdad87942cc427f964bd5c419fc4e45cfd00e17",
-          "selectedSha256": "55dc45861d5e9449270225d411e03b2da6a6eae5197bae1897f9bbad337907ad",
+          "sha256": "dfe76ad5a06fbb323bac4cc2583ea873a978a9ff111e3455d3e787399d69fed8",
+          "selectedSha256": "44d332eaf9f4218a2da5e07b35cb9ca964cb400c5301119930bb9f9788e11d16",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
@@ -642,10 +740,11 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "e7cdee47fcb45fe9cd21fc8975fcf9426367101b384413ff3adaf2c711d1a9c0",
+          "configFile": "themes/bmw/theme.conf",
+          "configSha256": "683321a0cbcd310a2ea633cc68ccb1cf443163f5228e07ef74915ea87babcf90",
           "screenshot": "artifacts/qemu/bmw-uefi-1920x1080.png",
-          "sha256": "bd8110bf452e5a2d837dafa53c3a38012c78e58f0ab42d96d235f996affb44b4",
-          "selectedSha256": "59ad55980173d3bcc826eb202b15caf43cd08029b388e84bf65516a12e8fd072",
+          "sha256": "ff35427d9d8a29ccd76459cb0127e2f44ece8e77e98f7c11e1770e079ec9857e",
+          "selectedSha256": "beab2e388e00637a8d8d421f034c47c88ea3f30fdb827519d91aab5de6c9aff0",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
@@ -656,10 +755,11 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "e7cdee47fcb45fe9cd21fc8975fcf9426367101b384413ff3adaf2c711d1a9c0",
+          "configFile": "themes/bmw/compact.conf",
+          "configSha256": "2531fe8b0d7bd07292b285244fba01d9efb9d1a0f09334f10177607c23bc41b9",
           "screenshot": "artifacts/qemu/bmw-bios-1024x768.png",
-          "sha256": "4dd0525c0270d181d5fa0b1f2eae27a651f81d15f01501a8f8eb046ece6a3dcd",
-          "selectedSha256": "7641f04ab0fb2ce2479a13c2648a2bb2cde0d2fd9113f3d87c574ace53208645",
+          "sha256": "ceb91a5d7e568e549248c72b4e451400fefcdc6c54aeac68f4e88555247bae2f",
+          "selectedSha256": "f76d99c6565cd0003bf7634bb2b558b4c6c7d5a34ae6506c4e0482c3ac51607f",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
@@ -670,16 +770,22 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "e7cdee47fcb45fe9cd21fc8975fcf9426367101b384413ff3adaf2c711d1a9c0",
+          "configFile": "themes/bmw/compact.conf",
+          "configSha256": "2531fe8b0d7bd07292b285244fba01d9efb9d1a0f09334f10177607c23bc41b9",
           "screenshot": "artifacts/qemu/bmw-uefi-1024x768.png",
-          "sha256": "ed855ce9ab6141da4448ee8a3c29a437a102fc32961d7ab7a228af14e456f0d0",
-          "selectedSha256": "1126ac93892c2e179f010a5c9c66db1d8ca17cd492c7b4ce5a254e5c12c6adf9",
+          "sha256": "347e712883186601c94d132975b113b843e9b97bbf30b29f6e54b1f19ea1223e",
+          "selectedSha256": "81e23cf2df5727f575939c06438d12538153eddd5510c9eb43df29bc58292889",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         }
       ]
     },
-    "configText": "# Limine 10.8.5 native global appearance options only.\nwallpaper: boot():/limine-themes/bmw/background.jpg\nwallpaper_style: stretched\ninterface_branding: BMW / Limine\ninterface_branding_colour: 6\ninterface_help_colour: 6\nterm_foreground: ffffff\nterm_background: ff000000\nterm_foreground_bright: ffffff\nterm_background_bright: 000000\nterm_palette: 181818;ff8080;ffffff;ffe090;ffffff;d6a0ff;ffffff;eeeeee\nterm_palette_bright: 808080;ffaaaa;aaffcc;ffffaa;aaccff;eeaaff;aaffff;ffffff\nterm_font_scale: 1x1\nterm_font_spacing: 1\nterm_margin: 32\nterm_margin_gradient: 0\n"
+    "originalBackground": "themes/bmw/background.jpg",
+    "originalBackgroundSha256": "f188f36d649f751f5315d402614a7405e20e8f8668aa2ba237904bf2b7f3fa29",
+    "subjectPlacement": "left",
+    "backgroundSource": "AI-assisted native subject-placement adaptation; original retained unchanged.",
+    "configText": "# Limine 10.8.5 native global appearance options only.\nwallpaper: boot():/limine-themes/bmw/native-wallpaper.png\nwallpaper_style: stretched\ninterface_branding: BMW / Limine\ninterface_branding_colour: 6\ninterface_help_colour: 6\nterm_foreground: ffffff\nterm_background: ff000000\nterm_foreground_bright: ffffff\nterm_background_bright: 000000\nterm_palette: 181818;ff8080;ffffff;ffe090;ffffff;d6a0ff;ffffff;eeeeee\nterm_palette_bright: 808080;ffaaaa;aaffcc;ffffaa;aaccff;eeaaff;aaffff;ffffff\nterm_font_scale: 2x2\nterm_font_spacing: 1\nterm_margin: 32\nterm_margin_gradient: 0\ninterface_resolution: 1920x1080\n",
+    "compactConfigText": "# Limine 10.8.5 native global appearance options only.\nwallpaper: boot():/limine-themes/bmw/native-wallpaper.png\nwallpaper_style: stretched\ninterface_branding: BMW / Limine\ninterface_branding_colour: 6\ninterface_help_colour: 6\nterm_foreground: ffffff\nterm_background: ff000000\nterm_foreground_bright: ffffff\nterm_background_bright: 000000\nterm_palette: 181818;ff8080;ffffff;ffe090;ffffff;d6a0ff;ffffff;eeeeee\nterm_palette_bright: 808080;ffaaaa;aaffcc;ffffaa;aaccff;eeaaff;aaffff;ffffff\nterm_font_scale: 1x1\nterm_font_spacing: 1\nterm_margin: 32\nterm_margin_gradient: 0\ninterface_resolution: 1024x768\n"
   },
   {
     "slug": "celebrate",
@@ -692,8 +798,8 @@ window.LIMINE_THEME_CATALOG = [
       "light"
     ],
     "layoutLabel": "Native centered terminal",
-    "background": "themes/celebrate/background.jpg",
-    "backgroundSha256": "58c1c8f10102e0360b3594e45734ecf4590ff250e3882596b875afa679b7695d",
+    "background": "themes/celebrate/native-wallpaper.png",
+    "backgroundSha256": "5d0753a7a641a2d0accdf8e160fc168cee488ae7133031aacac07988f4136976",
     "menu": {
       "entries": [
         "Arch Linux",
@@ -714,6 +820,13 @@ window.LIMINE_THEME_CATALOG = [
       "font": {
         "family": "Limine built-in 8x16",
         "notice": "themes/celebrate/LIMINE-LICENSE"
+      },
+      "adaptation": {
+        "status": "AI-assisted composition",
+        "tool": "built-in imagegen",
+        "date": "2026-12-05",
+        "originalPreserved": true,
+        "promptRecord": "docs/native-artwork-prompts.json"
       }
     },
     "testing": {
@@ -724,13 +837,16 @@ window.LIMINE_THEME_CATALOG = [
           "resolution": "1920x1080",
           "entries": 5,
           "status": "captured",
-          "visualReview": false,
-          "configSha256": "b3f29503f6750273fddb4f868d832956306f18cdd8dad41b1649b0a6ffdd4a3b",
+          "visualReview": true,
+          "configFile": "themes/celebrate/theme.conf",
+          "configSha256": "6cc674c41f9a57a72838a32c287e96b94ccdaf4d03891d096d24ccc4887e827b",
           "screenshot": "artifacts/qemu/celebrate-bios-1920x1080.png",
-          "sha256": "1cb33e90a1efa5777e4c347c9b3cdba0288240bb081cd3e39a42e0fac011e0dc",
-          "selectedSha256": "8d92e4ed407182b8c6f551af39c6bcacf6205f538e3c42341414b30b8c4ac03b",
-          "visualFindings": [],
-          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+          "sha256": "bc0e4942d6bf117a92e72c1fd89fc5a2c6cc13613aba85bbf6cd4645196ab38b",
+          "selectedSha256": "6d9cda980883dc2e51ed3d7487d4b6bcc0bd672959e02e3514aa9bb9a3ea8ab1",
+          "visualFindings": [
+            "32-pixel native menu is clear; bottles and caption below it with a gap; no tint."
+          ],
+          "reviewScope": "full-size screenshot"
         },
         {
           "slug": "celebrate",
@@ -739,10 +855,11 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "b3f29503f6750273fddb4f868d832956306f18cdd8dad41b1649b0a6ffdd4a3b",
+          "configFile": "themes/celebrate/theme.conf",
+          "configSha256": "6cc674c41f9a57a72838a32c287e96b94ccdaf4d03891d096d24ccc4887e827b",
           "screenshot": "artifacts/qemu/celebrate-uefi-1920x1080.png",
-          "sha256": "4f7e5a72c789f580a788bae56aba1055cba24999dcb799a760b8ae4c86b086ef",
-          "selectedSha256": "f521f5504bbd192f962c1519d3fc8b8dccbdceb466151ed619fc32691f3faadb",
+          "sha256": "bff13de005bb332fa47e530ed557eb66821a84f411b4cd116830836b01e88458",
+          "selectedSha256": "721146272796a96b80e653b8e19ffbb490791bda18736b1ddb12445b542581aa",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
@@ -753,10 +870,11 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "b3f29503f6750273fddb4f868d832956306f18cdd8dad41b1649b0a6ffdd4a3b",
+          "configFile": "themes/celebrate/compact.conf",
+          "configSha256": "365fb16d08212a10e90056e9717cd8375ed8cd0688b45fd894cf37e11f41b949",
           "screenshot": "artifacts/qemu/celebrate-bios-1024x768.png",
-          "sha256": "43aeed8c901243f0cad618992aa6457c403975dfb2e01d79ac3887a16bddc694",
-          "selectedSha256": "06b4414cf2e5781bf006f96bddf5120f442c23f2f6ff39de12f60f4a0b9b45ea",
+          "sha256": "e38af5164c9720797fee90396bf80bd45cda5255d7dda74b2f52aea11b9ad989",
+          "selectedSha256": "79fbf66aa26ed0bab29a02f401e34071abad51363908fa1b9e27097df22ce332",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
@@ -767,16 +885,22 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "b3f29503f6750273fddb4f868d832956306f18cdd8dad41b1649b0a6ffdd4a3b",
+          "configFile": "themes/celebrate/compact.conf",
+          "configSha256": "365fb16d08212a10e90056e9717cd8375ed8cd0688b45fd894cf37e11f41b949",
           "screenshot": "artifacts/qemu/celebrate-uefi-1024x768.png",
-          "sha256": "8a9501627fdf1e4062c03aecb264863df5634dc76f346870ba734ee7b02319ab",
-          "selectedSha256": "f88ce83ad4a347b345ea5afce21a35f9867e219e70b6a28ce6f19bfe731d91a9",
+          "sha256": "64c198c325bbb41acf6424afa2285b0fac18d8312158fbd0cd9c611960ab5aa0",
+          "selectedSha256": "c33a2ecfd65c1b90bcb2556aa8b7f7103b062e075d420e34f2e4749ccd066de4",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         }
       ]
     },
-    "configText": "# Limine 10.8.5 native global appearance options only.\nwallpaper: boot():/limine-themes/celebrate/background.jpg\nwallpaper_style: stretched\ninterface_branding: Celebrate / Limine\ninterface_branding_colour: 6\ninterface_help_colour: 6\nterm_foreground: 101010\nterm_background: ffffffff\nterm_foreground_bright: 101010\nterm_background_bright: ffffff\nterm_palette: 181818;ff8080;eeeeee;ffe090;eeeeee;d6a0ff;101010;eeeeee\nterm_palette_bright: 808080;ffaaaa;aaffcc;ffffaa;aaccff;eeaaff;aaffff;ffffff\nterm_font_scale: 1x1\nterm_font_spacing: 1\nterm_margin: 32\nterm_margin_gradient: 0\n"
+    "originalBackground": "themes/celebrate/background.jpg",
+    "originalBackgroundSha256": "58c1c8f10102e0360b3594e45734ecf4590ff250e3882596b875afa679b7695d",
+    "backgroundSource": "AI-assisted native subject-placement adaptation; original retained unchanged.",
+    "subjectPlacement": "bottom",
+    "configText": "# Limine 10.8.5 native global appearance options only.\nwallpaper: boot():/limine-themes/celebrate/native-wallpaper.png\nwallpaper_style: stretched\ninterface_branding: Celebrate / Limine\ninterface_branding_colour: 6\ninterface_help_colour: 6\nterm_foreground: 101010\nterm_background: ffffffff\nterm_foreground_bright: 101010\nterm_background_bright: ffffff\nterm_palette: 181818;ff8080;eeeeee;ffe090;eeeeee;d6a0ff;101010;eeeeee\nterm_palette_bright: 808080;ffaaaa;aaffcc;ffffaa;aaccff;eeaaff;aaffff;ffffff\nterm_font_scale: 2x2\nterm_font_spacing: 1\nterm_margin: 32\nterm_margin_gradient: 0\ninterface_resolution: 1920x1080\n",
+    "compactConfigText": "# Limine 10.8.5 native global appearance options only.\nwallpaper: boot():/limine-themes/celebrate/native-wallpaper.png\nwallpaper_style: stretched\ninterface_branding: Celebrate / Limine\ninterface_branding_colour: 6\ninterface_help_colour: 6\nterm_foreground: 101010\nterm_background: ffffffff\nterm_foreground_bright: 101010\nterm_background_bright: ffffff\nterm_palette: 181818;ff8080;eeeeee;ffe090;eeeeee;d6a0ff;101010;eeeeee\nterm_palette_bright: 808080;ffaaaa;aaffcc;ffffaa;aaccff;eeaaff;aaffff;ffffff\nterm_font_scale: 1x1\nterm_font_spacing: 1\nterm_margin: 32\nterm_margin_gradient: 0\ninterface_resolution: 1024x768\n"
   },
   {
     "slug": "ben",
@@ -789,8 +913,8 @@ window.LIMINE_THEME_CATALOG = [
       "circular"
     ],
     "layoutLabel": "Native centered terminal",
-    "background": "themes/ben/background.jpg",
-    "backgroundSha256": "3582a1f0961890e3a8917348b409617dabb34df6e8514f4b9fbc57e5740136f5",
+    "background": "themes/ben/native-wallpaper.png",
+    "backgroundSha256": "6954a9c282f87fdab4923003a1bbe0cd3e4a7b365323d8abdd29f9680668eb0a",
     "menu": {
       "entries": [
         "Arch Linux",
@@ -811,6 +935,13 @@ window.LIMINE_THEME_CATALOG = [
       "font": {
         "family": "Limine built-in 8x16",
         "notice": "themes/ben/LIMINE-LICENSE"
+      },
+      "adaptation": {
+        "status": "AI-assisted composition",
+        "tool": "built-in imagegen",
+        "date": "2026-12-05",
+        "originalPreserved": true,
+        "promptRecord": "docs/native-artwork-prompts.json"
       }
     },
     "testing": {
@@ -822,10 +953,11 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "16dfa9203d0da3a54ce959cc64e6c026a22b85ebfb1f2bebae701f0ba6b8a765",
+          "configFile": "themes/ben/theme.conf",
+          "configSha256": "cb174b9bb79aa7bd1500ed11e4b799588d8003eb461e7a93d3e82fddd68a82a0",
           "screenshot": "artifacts/qemu/ben-bios-1920x1080.png",
-          "sha256": "ef32e401d4a4b09867efcd92360fafafe1835ebc55a38c6b3404b0f48c1be99d",
-          "selectedSha256": "0f049166a5d70da56d8bf45a919b36b83ef404240881205f713923a15a666c04",
+          "sha256": "45a9af46aed1cf31b15bffbb00263f39def8956024487692776da863602f0538",
+          "selectedSha256": "e98d03df393215e8437cbfb285c2ceb65a5b4be8335f8e40a02e475bab3a4874",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
@@ -836,10 +968,11 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "16dfa9203d0da3a54ce959cc64e6c026a22b85ebfb1f2bebae701f0ba6b8a765",
+          "configFile": "themes/ben/theme.conf",
+          "configSha256": "cb174b9bb79aa7bd1500ed11e4b799588d8003eb461e7a93d3e82fddd68a82a0",
           "screenshot": "artifacts/qemu/ben-uefi-1920x1080.png",
-          "sha256": "a8db0882e0e1e43b9ca3cc1a0f2fc236b73c6fb3c2f55ffd3c28eaa948ca9164",
-          "selectedSha256": "899bc538674b7bc4a74da5efb720c18783f481ebc2e476e1753761983d623fe4",
+          "sha256": "daf123035e9a075e093fddc30c45b5a4ebbb18a2c5ffb0a21a0e6652096fe4bd",
+          "selectedSha256": "0cfa28a54c38aeaa1ad9e6de91a2a230978e292a47b4de86e4ad785f0557b378",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
@@ -850,10 +983,11 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "16dfa9203d0da3a54ce959cc64e6c026a22b85ebfb1f2bebae701f0ba6b8a765",
+          "configFile": "themes/ben/compact.conf",
+          "configSha256": "4939693787bbc72bda8f55594cc4b82a13bad6c068b86a8d9bead0b8fad302d4",
           "screenshot": "artifacts/qemu/ben-bios-1024x768.png",
-          "sha256": "0fc99ba708e50f5d2a37148466713bb249876d6b3bf724486a35deb885b618f8",
-          "selectedSha256": "b0a074b26c2ecdf7546f273ee2326086d76e8878d3837ccb672c8ef42456bae2",
+          "sha256": "66ce86d57f885f9ab353ad8fba28840a44119e877da7f0995ccf41e60a83b342",
+          "selectedSha256": "60f7f7f8c35a4fecec987ac2b92775d5f6ba17fb773b4e6e2605d9de61327360",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
@@ -864,10 +998,11 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "16dfa9203d0da3a54ce959cc64e6c026a22b85ebfb1f2bebae701f0ba6b8a765",
+          "configFile": "themes/ben/compact.conf",
+          "configSha256": "4939693787bbc72bda8f55594cc4b82a13bad6c068b86a8d9bead0b8fad302d4",
           "screenshot": "artifacts/qemu/ben-uefi-1024x768.png",
-          "sha256": "570b5b5210d3fef0fb0c4e4a6e58bd6ed405325bb81ce34c83cc23c7c6444d72",
-          "selectedSha256": "da8806a3dcf68955c573a359ed6002f71318d641af2f339af33f87377a20295f",
+          "sha256": "e03d90cd775c3006e384308b9226776b4a35b0c17f288b7e0f2916e79ff66be3",
+          "selectedSha256": "9f8665913101ef71232c35ddff48ea6cfd58a03fcb0e9d24537fe702f8dcf497",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         }
@@ -875,8 +1010,10 @@ window.LIMINE_THEME_CATALOG = [
     },
     "originalBackground": "themes/ben/background_ui.png",
     "originalBackgroundSha256": "aeeebfe0cba34b088a5720ab1533409ee522d4b56327e074cb1201fb055486eb",
-    "backgroundSource": "grub-themes/ben/background.jpg (clean original; no GRUB UI overlay)",
-    "configText": "# Limine 10.8.5 native global appearance options only.\nwallpaper: boot():/limine-themes/ben/background.jpg\nwallpaper_style: stretched\ninterface_branding: Omnitrix / Limine\ninterface_branding_colour: 6\ninterface_help_colour: 6\nterm_foreground: ffffff\nterm_background: ff000000\nterm_foreground_bright: ffffff\nterm_background_bright: 000000\nterm_palette: 181818;ff8080;7cff3a;ffe090;7cff3a;d6a0ff;ffffff;eeeeee\nterm_palette_bright: 808080;ffaaaa;aaffcc;ffffaa;aaccff;eeaaff;aaffff;ffffff\nterm_font_scale: 1x1\nterm_font_spacing: 1\nterm_margin: 32\nterm_margin_gradient: 0\n"
+    "backgroundSource": "AI-assisted native subject-placement adaptation; original retained unchanged.",
+    "subjectPlacement": "left",
+    "configText": "# Limine 10.8.5 native global appearance options only.\nwallpaper: boot():/limine-themes/ben/native-wallpaper.png\nwallpaper_style: stretched\ninterface_branding: Omnitrix / Limine\ninterface_branding_colour: 6\ninterface_help_colour: 6\nterm_foreground: 101010\nterm_background: ffffffff\nterm_foreground_bright: 101010\nterm_background_bright: ffffff\nterm_palette: 181818;ff8080;7cff3a;ffe090;7cff3a;d6a0ff;101010;eeeeee\nterm_palette_bright: 808080;ffaaaa;aaffcc;ffffaa;aaccff;eeaaff;aaffff;ffffff\nterm_font_scale: 2x2\nterm_font_spacing: 1\nterm_margin: 32\nterm_margin_gradient: 0\ninterface_resolution: 1920x1080\n",
+    "compactConfigText": "# Limine 10.8.5 native global appearance options only.\nwallpaper: boot():/limine-themes/ben/native-wallpaper.png\nwallpaper_style: stretched\ninterface_branding: Omnitrix / Limine\ninterface_branding_colour: 6\ninterface_help_colour: 6\nterm_foreground: 101010\nterm_background: ffffffff\nterm_foreground_bright: 101010\nterm_background_bright: ffffff\nterm_palette: 181818;ff8080;7cff3a;ffe090;7cff3a;d6a0ff;101010;eeeeee\nterm_palette_bright: 808080;ffaaaa;aaffcc;ffffaa;aaccff;eeaaff;aaffff;ffffff\nterm_font_scale: 1x1\nterm_font_spacing: 1\nterm_margin: 32\nterm_margin_gradient: 0\ninterface_resolution: 1024x768\n"
   },
   {
     "slug": "noir",
@@ -889,8 +1026,8 @@ window.LIMINE_THEME_CATALOG = [
       "editorial"
     ],
     "layoutLabel": "Native centered terminal",
-    "background": "themes/noir/background.jpg",
-    "backgroundSha256": "d2f1a458b869066cb0af9182bb8eb65072c89c764728e96129f7de9e0822c937",
+    "background": "themes/noir/native-wallpaper.png",
+    "backgroundSha256": "442ae81d417e5d6140593649a5c8a90631a398ebd4273b1d79254eca5aff4822",
     "menu": {
       "entries": [
         "Arch Linux",
@@ -911,6 +1048,13 @@ window.LIMINE_THEME_CATALOG = [
       "font": {
         "family": "Limine built-in 8x16",
         "notice": "themes/noir/LIMINE-LICENSE"
+      },
+      "adaptation": {
+        "status": "AI-assisted composition",
+        "tool": "built-in imagegen",
+        "date": "2026-12-05",
+        "originalPreserved": true,
+        "promptRecord": "docs/native-artwork-prompts.json"
       }
     },
     "testing": {
@@ -922,10 +1066,11 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "d21df0f1fbb2a11e0d263778fb11592cf99fba5fb7f364b367d331312e7a7e07",
+          "configFile": "themes/noir/theme.conf",
+          "configSha256": "a630b01f65adf0d18bfa330bcdc48dc6fa097cf0ae88ae4d670fd0ce0b697d26",
           "screenshot": "artifacts/qemu/noir-bios-1920x1080.png",
-          "sha256": "e4531d258fd1ce26c1a67f7468ec2d350ffd09f9e67fd242cd29d1bf2ff99471",
-          "selectedSha256": "c82c2eae2af56ca06aa59ab656c390468ab8fe79224499c41558bb8feec480d8",
+          "sha256": "550e84e6953d25d70f5600617cf94258c2e8bd6ac1591397a7a97e823f4b64a0",
+          "selectedSha256": "6192ac26f14b3866d6a45ed2fab7ffe4addeeec49c2d5d773002be45b0ec2be8",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
@@ -936,10 +1081,11 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "d21df0f1fbb2a11e0d263778fb11592cf99fba5fb7f364b367d331312e7a7e07",
+          "configFile": "themes/noir/theme.conf",
+          "configSha256": "a630b01f65adf0d18bfa330bcdc48dc6fa097cf0ae88ae4d670fd0ce0b697d26",
           "screenshot": "artifacts/qemu/noir-uefi-1920x1080.png",
-          "sha256": "fdb9268cc074a07d44e1264d91e62e6d6b1dec44c03da50a34018c86604641c4",
-          "selectedSha256": "948dfd2658bdc20f0fb58e67ce6dcb83638066313f40a8f48ebf616b032d3702",
+          "sha256": "5d4f3aa56ff1b26c7afb9a80aeed87edcc26b2378cff73cec9cab73135c2dffd",
+          "selectedSha256": "7648045311621dd75fe5e9b570c478c9b47a791260b64350912f766f6d3bad59",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
@@ -950,10 +1096,11 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "d21df0f1fbb2a11e0d263778fb11592cf99fba5fb7f364b367d331312e7a7e07",
+          "configFile": "themes/noir/compact.conf",
+          "configSha256": "63547c5155268029c26ca5ae0adf50c87046ca546c78b2b63093426490ff34f0",
           "screenshot": "artifacts/qemu/noir-bios-1024x768.png",
-          "sha256": "e594b9bc32b6a3d20eb137553e71e50d491fb828ac5fee221ef614654be9b0c8",
-          "selectedSha256": "c36442c314007451806ac4364c043f8722d25f5213cee1a3d0f7dbd98f534413",
+          "sha256": "81bd96346b2dc080b03dfb84d41077e58322de68acb399d756da48427f7f7ffe",
+          "selectedSha256": "30951d75f72d22d701d4e177a070d016fdd3643c58a7556c15b6f3a7ababb520",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
@@ -964,16 +1111,22 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "d21df0f1fbb2a11e0d263778fb11592cf99fba5fb7f364b367d331312e7a7e07",
+          "configFile": "themes/noir/compact.conf",
+          "configSha256": "63547c5155268029c26ca5ae0adf50c87046ca546c78b2b63093426490ff34f0",
           "screenshot": "artifacts/qemu/noir-uefi-1024x768.png",
-          "sha256": "90922f94ac4542d68af647d155e42dfe978665961db1606c056ff1ea637f4647",
-          "selectedSha256": "3443061394bb08754f1e88b40f985b643ef9f1be355f4d615336f46eb081f52d",
+          "sha256": "c65cec03a34f29da072f9bb22a57e9304b304e1a0f5d6db7c6c93f39b3de27f4",
+          "selectedSha256": "2d1cd7349f4eacc15349d17d81ba4f7a75de4281a8023aa632680df2cd7df585",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         }
       ]
     },
-    "configText": "# Limine 10.8.5 native global appearance options only.\nwallpaper: boot():/limine-themes/noir/background.jpg\nwallpaper_style: stretched\ninterface_branding: Noir / Limine\ninterface_branding_colour: 6\ninterface_help_colour: 6\nterm_foreground: ffffff\nterm_background: ff000000\nterm_foreground_bright: ffffff\nterm_background_bright: 000000\nterm_palette: 181818;ff8080;ffffff;ffe090;ffffff;d6a0ff;ffffff;eeeeee\nterm_palette_bright: 808080;ffaaaa;aaffcc;ffffaa;aaccff;eeaaff;aaffff;ffffff\nterm_font_scale: 1x1\nterm_font_spacing: 1\nterm_margin: 32\nterm_margin_gradient: 0\n"
+    "originalBackground": "themes/noir/background.jpg",
+    "originalBackgroundSha256": "d2f1a458b869066cb0af9182bb8eb65072c89c764728e96129f7de9e0822c937",
+    "subjectPlacement": "left",
+    "backgroundSource": "AI-assisted native subject-placement adaptation; original retained unchanged.",
+    "configText": "# Limine 10.8.5 native global appearance options only.\nwallpaper: boot():/limine-themes/noir/native-wallpaper.png\nwallpaper_style: stretched\ninterface_branding: Noir / Limine\ninterface_branding_colour: 6\ninterface_help_colour: 6\nterm_foreground: ffffff\nterm_background: ff000000\nterm_foreground_bright: ffffff\nterm_background_bright: 000000\nterm_palette: 181818;ff8080;ffffff;ffe090;ffffff;d6a0ff;ffffff;eeeeee\nterm_palette_bright: 808080;ffaaaa;aaffcc;ffffaa;aaccff;eeaaff;aaffff;ffffff\nterm_font_scale: 2x2\nterm_font_spacing: 1\nterm_margin: 32\nterm_margin_gradient: 0\ninterface_resolution: 1920x1080\n",
+    "compactConfigText": "# Limine 10.8.5 native global appearance options only.\nwallpaper: boot():/limine-themes/noir/native-wallpaper.png\nwallpaper_style: stretched\ninterface_branding: Noir / Limine\ninterface_branding_colour: 6\ninterface_help_colour: 6\nterm_foreground: ffffff\nterm_background: ff000000\nterm_foreground_bright: ffffff\nterm_background_bright: 000000\nterm_palette: 181818;ff8080;ffffff;ffe090;ffffff;d6a0ff;ffffff;eeeeee\nterm_palette_bright: 808080;ffaaaa;aaffcc;ffffaa;aaccff;eeaaff;aaffff;ffffff\nterm_font_scale: 1x1\nterm_font_spacing: 1\nterm_margin: 32\nterm_margin_gradient: 0\ninterface_resolution: 1024x768\n"
   },
   {
     "slug": "motorcycle",
@@ -985,8 +1138,8 @@ window.LIMINE_THEME_CATALOG = [
       "photography"
     ],
     "layoutLabel": "Native centered terminal",
-    "background": "themes/motorcycle/background.jpg",
-    "backgroundSha256": "aff4f8c25549c9a4fbf52646ed5fa0fbb2c4fd5e4ba50d1ba1383184436e18a5",
+    "background": "themes/motorcycle/native-wallpaper.png",
+    "backgroundSha256": "369413a0e9ed287531d73cd4717a02cfe76ef47871d0f569244c35b8d673b466",
     "menu": {
       "entries": [
         "Arch Linux",
@@ -1007,6 +1160,13 @@ window.LIMINE_THEME_CATALOG = [
       "font": {
         "family": "Limine built-in 8x16",
         "notice": "themes/motorcycle/LIMINE-LICENSE"
+      },
+      "adaptation": {
+        "status": "AI-assisted composition",
+        "tool": "built-in imagegen",
+        "date": "2026-12-05",
+        "originalPreserved": true,
+        "promptRecord": "docs/native-artwork-prompts.json"
       }
     },
     "testing": {
@@ -1018,10 +1178,11 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "b5f29aecbf834c3ba4e0f39f33d7d41f566ec7d743884db3b43a23026c3aebfc",
+          "configFile": "themes/motorcycle/theme.conf",
+          "configSha256": "2fce409fcf3def73e8a755174320f9c444b5dd0344e17fe7d6ba2df0efeac601",
           "screenshot": "artifacts/qemu/motorcycle-bios-1920x1080.png",
-          "sha256": "dcb2f76a07ffd237d64939dd55145f1d1b8ad0c4ea3390c3a898618834e14dbe",
-          "selectedSha256": "d378e42569fb59326ccc2b710e59863bb67be687f7a5b7782bab31d9411bae49",
+          "sha256": "c275856e7fb3a353ce22c52809dd8c0f06eb58c105a829b07d721665f429e2b8",
+          "selectedSha256": "fadfec8987169fbaee7d25abfcea1cf74608560e310ced23988675bed10341d8",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
@@ -1032,10 +1193,11 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "b5f29aecbf834c3ba4e0f39f33d7d41f566ec7d743884db3b43a23026c3aebfc",
+          "configFile": "themes/motorcycle/theme.conf",
+          "configSha256": "2fce409fcf3def73e8a755174320f9c444b5dd0344e17fe7d6ba2df0efeac601",
           "screenshot": "artifacts/qemu/motorcycle-uefi-1920x1080.png",
-          "sha256": "e9c7ed1cc6b24556d20f1a14d5746c63fe2a2cb2d29bea46635581efbf6bdc4d",
-          "selectedSha256": "7c2ad2b213240ef61c13583597598637a3910973f54d25a2737a5004972a032a",
+          "sha256": "2989528df5841d6358803d687a8d8b79a7c7617a9284be38a42046fe90470e52",
+          "selectedSha256": "69f147cca67821d7b247445afeb8358035626336ccb3ea89ebeac47a66391012",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
@@ -1046,10 +1208,11 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "b5f29aecbf834c3ba4e0f39f33d7d41f566ec7d743884db3b43a23026c3aebfc",
+          "configFile": "themes/motorcycle/compact.conf",
+          "configSha256": "efaa967bee6b15c81d554f04543ffdcda81415aaaf7f6ca1e57c070c1aa1285f",
           "screenshot": "artifacts/qemu/motorcycle-bios-1024x768.png",
-          "sha256": "1e95c36c03cd020362f4a434f5e21b0fdfafb5e8b0c245cf3ee4ea7bda49926c",
-          "selectedSha256": "de380941d9aef59ee44059bd7683fc02d0fb39ab5e04018b1842927ecd03d7cc",
+          "sha256": "c606da229d9c7da636b358165ef19161a701213c608a1633ddf8baff8d74213a",
+          "selectedSha256": "dc2b122aba4984e746703bbabee75b82eb3bb0e537f228b740de226a184f8b63",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
@@ -1060,16 +1223,22 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "b5f29aecbf834c3ba4e0f39f33d7d41f566ec7d743884db3b43a23026c3aebfc",
+          "configFile": "themes/motorcycle/compact.conf",
+          "configSha256": "efaa967bee6b15c81d554f04543ffdcda81415aaaf7f6ca1e57c070c1aa1285f",
           "screenshot": "artifacts/qemu/motorcycle-uefi-1024x768.png",
-          "sha256": "26579a80cb4be4f6eeafb5e83f7dd569c5e53a95a17eda0fe1802c4840a4f4cc",
-          "selectedSha256": "c12939ec2b33967d8e63375b464bf7a2627c9063846210728dd855a5445eeae2",
+          "sha256": "fc3835d0d4f65a46eb3131a6001effacd64be75f38de39d8d8285872a03b9e63",
+          "selectedSha256": "705ebc52733d5b3f4d1b2555c6899fefb093e9a71b71b4205ecc753e5411f96c",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         }
       ]
     },
-    "configText": "# Limine 10.8.5 native global appearance options only.\nwallpaper: boot():/limine-themes/motorcycle/background.jpg\nwallpaper_style: stretched\ninterface_branding: Road King / Limine\ninterface_branding_colour: 6\ninterface_help_colour: 6\nterm_foreground: ffffff\nterm_background: ff000000\nterm_foreground_bright: ffffff\nterm_background_bright: 000000\nterm_palette: 181818;ff8080;ffffff;ffe090;ffffff;d6a0ff;ffffff;eeeeee\nterm_palette_bright: 808080;ffaaaa;aaffcc;ffffaa;aaccff;eeaaff;aaffff;ffffff\nterm_font_scale: 1x1\nterm_font_spacing: 1\nterm_margin: 32\nterm_margin_gradient: 0\n"
+    "originalBackground": "themes/motorcycle/background.jpg",
+    "originalBackgroundSha256": "aff4f8c25549c9a4fbf52646ed5fa0fbb2c4fd5e4ba50d1ba1383184436e18a5",
+    "subjectPlacement": "right",
+    "backgroundSource": "AI-assisted native subject-placement adaptation; original retained unchanged.",
+    "configText": "# Limine 10.8.5 native global appearance options only.\nwallpaper: boot():/limine-themes/motorcycle/native-wallpaper.png\nwallpaper_style: stretched\ninterface_branding: Road King / Limine\ninterface_branding_colour: 6\ninterface_help_colour: 6\nterm_foreground: ffffff\nterm_background: ff000000\nterm_foreground_bright: ffffff\nterm_background_bright: 000000\nterm_palette: 181818;ff8080;ffffff;ffe090;ffffff;d6a0ff;ffffff;eeeeee\nterm_palette_bright: 808080;ffaaaa;aaffcc;ffffaa;aaccff;eeaaff;aaffff;ffffff\nterm_font_scale: 2x2\nterm_font_spacing: 1\nterm_margin: 32\nterm_margin_gradient: 0\ninterface_resolution: 1920x1080\n",
+    "compactConfigText": "# Limine 10.8.5 native global appearance options only.\nwallpaper: boot():/limine-themes/motorcycle/native-wallpaper.png\nwallpaper_style: stretched\ninterface_branding: Road King / Limine\ninterface_branding_colour: 6\ninterface_help_colour: 6\nterm_foreground: ffffff\nterm_background: ff000000\nterm_foreground_bright: ffffff\nterm_background_bright: 000000\nterm_palette: 181818;ff8080;ffffff;ffe090;ffffff;d6a0ff;ffffff;eeeeee\nterm_palette_bright: 808080;ffaaaa;aaffcc;ffffaa;aaccff;eeaaff;aaffff;ffffff\nterm_font_scale: 1x1\nterm_font_spacing: 1\nterm_margin: 32\nterm_margin_gradient: 0\ninterface_resolution: 1024x768\n"
   },
   {
     "slug": "spider",
@@ -1114,10 +1283,11 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "0eb3dd8d907aba512fc8a05763bc554fdbfaafa5b71973f616dfaad61c73881b",
+          "configFile": "themes/spider/theme.conf",
+          "configSha256": "789d88fcf150dff700fa70fad7a03750d886f68af0e6d35beeba4075de98de79",
           "screenshot": "artifacts/qemu/spider-bios-1920x1080.png",
-          "sha256": "621c78e81ede2f765931ffdedfd5654db37c9dd456d7eb8e7ace0319b5cd3836",
-          "selectedSha256": "0ca3caf0382835aef1c519435465f4739f7f482448523727d75b2ae29c372fcb",
+          "sha256": "59a9902b5907d8345ceedc55cb753ecadba58e39644fa62e23d8198e17352449",
+          "selectedSha256": "e60e370aebc8585bd23365bdbc9c017725aa206a13ccbab4bbb6973670c1aade",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
@@ -1128,10 +1298,11 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "0eb3dd8d907aba512fc8a05763bc554fdbfaafa5b71973f616dfaad61c73881b",
+          "configFile": "themes/spider/theme.conf",
+          "configSha256": "789d88fcf150dff700fa70fad7a03750d886f68af0e6d35beeba4075de98de79",
           "screenshot": "artifacts/qemu/spider-uefi-1920x1080.png",
-          "sha256": "c631d150cac9325ee9a07a33a4417f1c91daec957f0d99188bddd464a67d2537",
-          "selectedSha256": "1fa101030a3266c86cfb1a5d1acd04f21576137300f6bf7d327d9a4be53a6df3",
+          "sha256": "5178032d574f4180e452272859972aadf3d6198ff8db705f8cd91425e6cdee8e",
+          "selectedSha256": "1525e8055de82c6fdc7fc2b877b64cc702afd453988189e564de4e12416c7d55",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
@@ -1142,7 +1313,8 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "0eb3dd8d907aba512fc8a05763bc554fdbfaafa5b71973f616dfaad61c73881b",
+          "configFile": "themes/spider/compact.conf",
+          "configSha256": "ef1ad13b075affad9be477177dda9cbee3e70063c874b3c859c1a135f9da0029",
           "screenshot": "artifacts/qemu/spider-bios-1024x768.png",
           "sha256": "82751c9c296db646320eac9edfdb653739c9209e78a9b4552e1b917232a0d6e8",
           "selectedSha256": "59af76d4583759c6f209be75d402ece5dcf09a2f832ee7b2c157d6c633ffcdec",
@@ -1156,7 +1328,8 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "0eb3dd8d907aba512fc8a05763bc554fdbfaafa5b71973f616dfaad61c73881b",
+          "configFile": "themes/spider/compact.conf",
+          "configSha256": "ef1ad13b075affad9be477177dda9cbee3e70063c874b3c859c1a135f9da0029",
           "screenshot": "artifacts/qemu/spider-uefi-1024x768.png",
           "sha256": "b0e457827f7708bf2e1df009133f0b192a33bdf21bb9e9878327032fbb7c0c80",
           "selectedSha256": "4f56d19a2207bf2f0b66a11aa2c2c5a232754a04a31d7f35ced0a76a63158fc7",
@@ -1165,7 +1338,8 @@ window.LIMINE_THEME_CATALOG = [
         }
       ]
     },
-    "configText": "# Limine 10.8.5 native global appearance options only.\nwallpaper: boot():/limine-themes/spider/background.jpg\nwallpaper_style: stretched\ninterface_branding: Spider / Limine\ninterface_branding_colour: 6\ninterface_help_colour: 6\nterm_foreground: ffffff\nterm_background: ff000000\nterm_foreground_bright: ffffff\nterm_background_bright: 000000\nterm_palette: 181818;ff8080;eeeeee;ffe090;eeeeee;d6a0ff;ffffff;eeeeee\nterm_palette_bright: 808080;ffaaaa;aaffcc;ffffaa;aaccff;eeaaff;aaffff;ffffff\nterm_font_scale: 1x1\nterm_font_spacing: 1\nterm_margin: 32\nterm_margin_gradient: 0\n"
+    "configText": "# Limine 10.8.5 native global appearance options only.\nwallpaper: boot():/limine-themes/spider/background.jpg\nwallpaper_style: stretched\ninterface_branding: Spider / Limine\ninterface_branding_colour: 6\ninterface_help_colour: 6\nterm_foreground: ffffff\nterm_background: ff000000\nterm_foreground_bright: ffffff\nterm_background_bright: 000000\nterm_palette: 181818;ff8080;eeeeee;ffe090;eeeeee;d6a0ff;ffffff;eeeeee\nterm_palette_bright: 808080;ffaaaa;aaffcc;ffffaa;aaccff;eeaaff;aaffff;ffffff\nterm_font_scale: 2x2\nterm_font_spacing: 1\nterm_margin: 32\nterm_margin_gradient: 0\ninterface_resolution: 1920x1080\n",
+    "compactConfigText": "# Limine 10.8.5 native global appearance options only.\nwallpaper: boot():/limine-themes/spider/background.jpg\nwallpaper_style: stretched\ninterface_branding: Spider / Limine\ninterface_branding_colour: 6\ninterface_help_colour: 6\nterm_foreground: ffffff\nterm_background: ff000000\nterm_foreground_bright: ffffff\nterm_background_bright: 000000\nterm_palette: 181818;ff8080;eeeeee;ffe090;eeeeee;d6a0ff;ffffff;eeeeee\nterm_palette_bright: 808080;ffaaaa;aaffcc;ffffaa;aaccff;eeaaff;aaffff;ffffff\nterm_font_scale: 1x1\nterm_font_spacing: 1\nterm_margin: 32\nterm_margin_gradient: 0\ninterface_resolution: 1024x768\n"
   },
   {
     "slug": "comic_spider",
@@ -1210,10 +1384,11 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "1a0f8d5648d85de5964122da0b7551c62fae3dd606d7d71c48b6fb1a413f9d85",
+          "configFile": "themes/comic_spider/theme.conf",
+          "configSha256": "e84fbc8182728c1baf155101b8a474dea0d6be028bb7fc8ebf1297a7ba110158",
           "screenshot": "artifacts/qemu/comic_spider-bios-1920x1080.png",
-          "sha256": "aad78b027a70515f455c725012486f8dc0c254074f1bb5a6e5e57c018d3e63fc",
-          "selectedSha256": "bba0081e169bb59f7ec6e930c29e31fac2423a95a8c1120bb8f50842b91697a5",
+          "sha256": "55bfee3fdbebb16d5586e7ae31cde66d267bd104b60d44124e5bb5d647eb5129",
+          "selectedSha256": "13cf5f0f792b563090699e0ba6b4beac39eee7115577b1026ce3f9e862e79b21",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
@@ -1224,10 +1399,11 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "1a0f8d5648d85de5964122da0b7551c62fae3dd606d7d71c48b6fb1a413f9d85",
+          "configFile": "themes/comic_spider/theme.conf",
+          "configSha256": "e84fbc8182728c1baf155101b8a474dea0d6be028bb7fc8ebf1297a7ba110158",
           "screenshot": "artifacts/qemu/comic_spider-uefi-1920x1080.png",
-          "sha256": "89a2c19ed8c6d04b82573ddc7e91ef23d14ae9d1ef099dcc2c77a8f0720e0005",
-          "selectedSha256": "19fbafa897c91a98d9ba3ee9511f4f0734ceaea3d3c6b0e5b9a3b071189b0390",
+          "sha256": "2789e7ca0d0c98866536d556ad679139457ae7448da15121acf7b0729280c706",
+          "selectedSha256": "07086cd479da0c5b18863383ff912fcda381b5f98b6ce07fda60f8b01be1e43a",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
@@ -1238,7 +1414,8 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "1a0f8d5648d85de5964122da0b7551c62fae3dd606d7d71c48b6fb1a413f9d85",
+          "configFile": "themes/comic_spider/compact.conf",
+          "configSha256": "81f4b99412cd4265d868d88733ea10d6d75421da030c169eef954cbcf4fb149e",
           "screenshot": "artifacts/qemu/comic_spider-bios-1024x768.png",
           "sha256": "9ac79c49819f35f24fcea500e83ffd49c73115f008baa61f7e56932891d4c937",
           "selectedSha256": "bb4aa2107fb8e991dd530fd63bfb979ae93b6bf9d04fe54a25386af473405f96",
@@ -1252,7 +1429,8 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "1a0f8d5648d85de5964122da0b7551c62fae3dd606d7d71c48b6fb1a413f9d85",
+          "configFile": "themes/comic_spider/compact.conf",
+          "configSha256": "81f4b99412cd4265d868d88733ea10d6d75421da030c169eef954cbcf4fb149e",
           "screenshot": "artifacts/qemu/comic_spider-uefi-1024x768.png",
           "sha256": "e159edf0f445c4b4e421c85941471883f820e6b5fb47a7b29fb6beda4d6bb6f5",
           "selectedSha256": "f295a8e393417e30e0ad38b33572367327a3e6c4faf90cf4a6a6cadc8d14b321",
@@ -1261,7 +1439,8 @@ window.LIMINE_THEME_CATALOG = [
         }
       ]
     },
-    "configText": "# Limine 10.8.5 native global appearance options only.\nwallpaper: boot():/limine-themes/comic_spider/background.jpg\nwallpaper_style: stretched\ninterface_branding: Comic Spider / Limine\ninterface_branding_colour: 6\ninterface_help_colour: 6\nterm_foreground: ffffff\nterm_background: ff000000\nterm_foreground_bright: ffffff\nterm_background_bright: 000000\nterm_palette: 181818;ff8080;ffffff;ffe090;ffffff;d6a0ff;ffffff;eeeeee\nterm_palette_bright: 808080;ffaaaa;aaffcc;ffffaa;aaccff;eeaaff;aaffff;ffffff\nterm_font_scale: 1x1\nterm_font_spacing: 1\nterm_margin: 32\nterm_margin_gradient: 0\n"
+    "configText": "# Limine 10.8.5 native global appearance options only.\nwallpaper: boot():/limine-themes/comic_spider/background.jpg\nwallpaper_style: stretched\ninterface_branding: Comic Spider / Limine\ninterface_branding_colour: 6\ninterface_help_colour: 6\nterm_foreground: ffffff\nterm_background: ff000000\nterm_foreground_bright: ffffff\nterm_background_bright: 000000\nterm_palette: 181818;ff8080;ffffff;ffe090;ffffff;d6a0ff;ffffff;eeeeee\nterm_palette_bright: 808080;ffaaaa;aaffcc;ffffaa;aaccff;eeaaff;aaffff;ffffff\nterm_font_scale: 2x2\nterm_font_spacing: 1\nterm_margin: 32\nterm_margin_gradient: 0\ninterface_resolution: 1920x1080\n",
+    "compactConfigText": "# Limine 10.8.5 native global appearance options only.\nwallpaper: boot():/limine-themes/comic_spider/background.jpg\nwallpaper_style: stretched\ninterface_branding: Comic Spider / Limine\ninterface_branding_colour: 6\ninterface_help_colour: 6\nterm_foreground: ffffff\nterm_background: ff000000\nterm_foreground_bright: ffffff\nterm_background_bright: 000000\nterm_palette: 181818;ff8080;ffffff;ffe090;ffffff;d6a0ff;ffffff;eeeeee\nterm_palette_bright: 808080;ffaaaa;aaffcc;ffffaa;aaccff;eeaaff;aaffff;ffffff\nterm_font_scale: 1x1\nterm_font_spacing: 1\nterm_margin: 32\nterm_margin_gradient: 0\ninterface_resolution: 1024x768\n"
   },
   {
     "slug": "bmw_gtr",
@@ -1273,8 +1452,8 @@ window.LIMINE_THEME_CATALOG = [
       "photography"
     ],
     "layoutLabel": "Native centered terminal",
-    "background": "themes/bmw_gtr/background.jpg",
-    "backgroundSha256": "f6ecec1ee27428f32e1c99f5b17f411a05674ea8383e843dd68ea20221745e98",
+    "background": "themes/bmw_gtr/native-wallpaper.png",
+    "backgroundSha256": "94f4140f020c0e8904d5ce63a88694092ae606111e1ec0d9ab60f25eccf38552",
     "menu": {
       "entries": [
         "Arch Linux",
@@ -1295,6 +1474,13 @@ window.LIMINE_THEME_CATALOG = [
       "font": {
         "family": "Limine built-in 8x16",
         "notice": "themes/bmw_gtr/LIMINE-LICENSE"
+      },
+      "adaptation": {
+        "status": "AI-assisted composition",
+        "tool": "built-in imagegen",
+        "date": "2026-12-05",
+        "originalPreserved": true,
+        "promptRecord": "docs/native-artwork-prompts.json"
       }
     },
     "testing": {
@@ -1306,10 +1492,11 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "6af2321c3028c539d9775868233c233e92bec53160038da3b7d964bf8899d76c",
+          "configFile": "themes/bmw_gtr/theme.conf",
+          "configSha256": "4d8cf6ed8a048e5679c37823c27b194a308b4d204cc0ca63089047c7dbfc24e0",
           "screenshot": "artifacts/qemu/bmw_gtr-bios-1920x1080.png",
-          "sha256": "2d25c39a5f4668d4bb698ed58f0542b701dddfcb209a0e3aea35e16c120a79c5",
-          "selectedSha256": "52365dc97b72ffb15522d08008aeca15f33d8cf95a3bd13870f62894f66fd7cf",
+          "sha256": "c8f3141137435595b25cddbe507b8bdafd09370873ff670db33a560237f395bc",
+          "selectedSha256": "84f9ef4a9277addd360a4e83913ad84e984fa4f959a86db8e5f5ed2a4102d235",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
@@ -1320,10 +1507,11 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "6af2321c3028c539d9775868233c233e92bec53160038da3b7d964bf8899d76c",
+          "configFile": "themes/bmw_gtr/theme.conf",
+          "configSha256": "4d8cf6ed8a048e5679c37823c27b194a308b4d204cc0ca63089047c7dbfc24e0",
           "screenshot": "artifacts/qemu/bmw_gtr-uefi-1920x1080.png",
-          "sha256": "8732d25abb1c1fce7a9e731a1453324418da9017c6be327ebe0f7c9f7bf0dd3a",
-          "selectedSha256": "ce64dac8015ad84b89f32eb022dc857f57c26fe26ab2ad1aa109debcba063421",
+          "sha256": "9ab8faba5bc62b7142f1d2be8edecd0f36e49c0d1593fad176da3abf03c933a3",
+          "selectedSha256": "15a038a9200e3e9b8eee95b32f8e07d0d52e90550ca8a95f243090c2fec9654c",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
@@ -1334,10 +1522,11 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "6af2321c3028c539d9775868233c233e92bec53160038da3b7d964bf8899d76c",
+          "configFile": "themes/bmw_gtr/compact.conf",
+          "configSha256": "47f7fd8f95b574d9cfc7f86af9bab78b3d59a94c4eec22a724c5bbba9ba0f115",
           "screenshot": "artifacts/qemu/bmw_gtr-bios-1024x768.png",
-          "sha256": "9776be257013e7b541a37b2a6db9ab3fd1d4aeb5d65ee201d991d13384fc08b9",
-          "selectedSha256": "c3f4a7fde87e198380628d03b76a7e78e9a8d5764c923dde900fcfa04f3a8d6e",
+          "sha256": "7233c249766a2e9c06e178175aecaeda72216d0220f0805ac20751d6e1a4ce46",
+          "selectedSha256": "66070bcbad97ab099ef3b0f277537f2f23124871055668ae741de784bd7428c4",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
@@ -1348,16 +1537,22 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "6af2321c3028c539d9775868233c233e92bec53160038da3b7d964bf8899d76c",
+          "configFile": "themes/bmw_gtr/compact.conf",
+          "configSha256": "47f7fd8f95b574d9cfc7f86af9bab78b3d59a94c4eec22a724c5bbba9ba0f115",
           "screenshot": "artifacts/qemu/bmw_gtr-uefi-1024x768.png",
-          "sha256": "356d6892317e372fd37b5f5fb1444cb062efb4bec0e7d72561fd70d044c898fc",
-          "selectedSha256": "47ab461d9b5812e4d8cdcf28a48051d9d82fc0ceabb2995e46d90e00419ad674",
+          "sha256": "1eb1c81f8ad7b8e263dd74ede55f97a946953dc9c449657592bf67388bb91639",
+          "selectedSha256": "d849068a1e621c0ebef54b0551dd0b1de89227e4e69ea6094bf4683213cffc12",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         }
       ]
     },
-    "configText": "# Limine 10.8.5 native global appearance options only.\nwallpaper: boot():/limine-themes/bmw_gtr/background.jpg\nwallpaper_style: stretched\ninterface_branding: BMW GTR / Limine\ninterface_branding_colour: 6\ninterface_help_colour: 6\nterm_foreground: ffffff\nterm_background: ff000000\nterm_foreground_bright: ffffff\nterm_background_bright: 000000\nterm_palette: 181818;ff8080;3b9cff;ffe090;3b9cff;d6a0ff;ffffff;eeeeee\nterm_palette_bright: 808080;ffaaaa;aaffcc;ffffaa;aaccff;eeaaff;aaffff;ffffff\nterm_font_scale: 1x1\nterm_font_spacing: 1\nterm_margin: 32\nterm_margin_gradient: 0\n"
+    "originalBackground": "themes/bmw_gtr/background.jpg",
+    "originalBackgroundSha256": "f6ecec1ee27428f32e1c99f5b17f411a05674ea8383e843dd68ea20221745e98",
+    "subjectPlacement": "right",
+    "backgroundSource": "AI-assisted native subject-placement adaptation; original retained unchanged.",
+    "configText": "# Limine 10.8.5 native global appearance options only.\nwallpaper: boot():/limine-themes/bmw_gtr/native-wallpaper.png\nwallpaper_style: stretched\ninterface_branding: BMW GTR / Limine\ninterface_branding_colour: 6\ninterface_help_colour: 6\nterm_foreground: ffffff\nterm_background: ff000000\nterm_foreground_bright: ffffff\nterm_background_bright: 000000\nterm_palette: 181818;ff8080;3b9cff;ffe090;3b9cff;d6a0ff;ffffff;eeeeee\nterm_palette_bright: 808080;ffaaaa;aaffcc;ffffaa;aaccff;eeaaff;aaffff;ffffff\nterm_font_scale: 2x2\nterm_font_spacing: 1\nterm_margin: 32\nterm_margin_gradient: 0\ninterface_resolution: 1920x1080\n",
+    "compactConfigText": "# Limine 10.8.5 native global appearance options only.\nwallpaper: boot():/limine-themes/bmw_gtr/native-wallpaper.png\nwallpaper_style: stretched\ninterface_branding: BMW GTR / Limine\ninterface_branding_colour: 6\ninterface_help_colour: 6\nterm_foreground: ffffff\nterm_background: ff000000\nterm_foreground_bright: ffffff\nterm_background_bright: 000000\nterm_palette: 181818;ff8080;3b9cff;ffe090;3b9cff;d6a0ff;ffffff;eeeeee\nterm_palette_bright: 808080;ffaaaa;aaffcc;ffffaa;aaccff;eeaaff;aaffff;ffffff\nterm_font_scale: 1x1\nterm_font_spacing: 1\nterm_margin: 32\nterm_margin_gradient: 0\ninterface_resolution: 1024x768\n"
   },
   {
     "slug": "money",
@@ -1369,8 +1564,8 @@ window.LIMINE_THEME_CATALOG = [
       "dark"
     ],
     "layoutLabel": "Native centered terminal",
-    "background": "themes/money/background.jpg",
-    "backgroundSha256": "e2e0285133b56dfcaa9dd95877965fdd3bee8513c5c58d0736e8656202c7c799",
+    "background": "themes/money/native-wallpaper.png",
+    "backgroundSha256": "3d4baee76d9966d28096989158498f8a809d21485d8dc7affbecba009341ed9e",
     "menu": {
       "entries": [
         "Arch Linux",
@@ -1391,6 +1586,13 @@ window.LIMINE_THEME_CATALOG = [
       "font": {
         "family": "Limine built-in 8x16",
         "notice": "themes/money/LIMINE-LICENSE"
+      },
+      "adaptation": {
+        "status": "AI-assisted composition",
+        "tool": "built-in imagegen",
+        "date": "2026-12-05",
+        "originalPreserved": true,
+        "promptRecord": "docs/native-artwork-prompts.json"
       }
     },
     "testing": {
@@ -1402,10 +1604,11 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "dbc9427408dd7488645202208e482353c24c0cbefaf3f322bee1b0cca44f6a9c",
+          "configFile": "themes/money/theme.conf",
+          "configSha256": "e62043a364db26c122b20099420d6f272e1e61afffd5f1c46a0fb35ff3518e31",
           "screenshot": "artifacts/qemu/money-bios-1920x1080.png",
-          "sha256": "b299e1733157a43b251426cdddb44fa97281769eb03aef2a94cf132ce679f68a",
-          "selectedSha256": "c894e0a16e3d765a753070b26154f255a5c9eb239cb6dd868e577efb948768dd",
+          "sha256": "daf647c549690454374cac8ae1035bf31d688cffc4d14751ebab895a12a60134",
+          "selectedSha256": "07d18ceb92e2f34651025bbbc53fe61b706ae055edf21f9635df3f38342f9c36",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
@@ -1416,10 +1619,11 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "dbc9427408dd7488645202208e482353c24c0cbefaf3f322bee1b0cca44f6a9c",
+          "configFile": "themes/money/theme.conf",
+          "configSha256": "e62043a364db26c122b20099420d6f272e1e61afffd5f1c46a0fb35ff3518e31",
           "screenshot": "artifacts/qemu/money-uefi-1920x1080.png",
-          "sha256": "ab8c203a14ebc262aa03d09868391850ed68a4bf0a8348c3b5e334ffa49ba32e",
-          "selectedSha256": "9c7d41390f5b88619943dca4967cf260600029f55a660cc290fcd6c6ab55657d",
+          "sha256": "9998d375d238973b4f42b9c7671764c0fc3990cd563ffb449b5231f011963bd1",
+          "selectedSha256": "128640bd43ee72d4f4d74ca7924e3f6cde71d9ef9c501b2241c4e3d27da05824",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
@@ -1430,10 +1634,11 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "dbc9427408dd7488645202208e482353c24c0cbefaf3f322bee1b0cca44f6a9c",
+          "configFile": "themes/money/compact.conf",
+          "configSha256": "83604ba7368a5118f2cb9d74951ef6e161ab60af6e324977f269b1dbcad9dd32",
           "screenshot": "artifacts/qemu/money-bios-1024x768.png",
-          "sha256": "646ae152121eff03df008e6ef04a093fae0dfd3ac900b8aa1eee7d4f14e0c2a1",
-          "selectedSha256": "2f67bd9a393ffbc8a092ddd711c2df11245a2b841a5349c796fc09670a5f7ef2",
+          "sha256": "ca21532869ebb9cbf497d77139dc0170aba04ac801045ecd1f08c3c6e8d0073f",
+          "selectedSha256": "6803fba0ce345bc5c2575da980b9218c93151514af8ac14c7f1ebedbd369df6b",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
@@ -1444,16 +1649,22 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "dbc9427408dd7488645202208e482353c24c0cbefaf3f322bee1b0cca44f6a9c",
+          "configFile": "themes/money/compact.conf",
+          "configSha256": "83604ba7368a5118f2cb9d74951ef6e161ab60af6e324977f269b1dbcad9dd32",
           "screenshot": "artifacts/qemu/money-uefi-1024x768.png",
-          "sha256": "f8a9b64a4e96d397c0ea826544cb9f138d573fbc74c2313882dd461fadb9c7d6",
-          "selectedSha256": "8be3f2497622e0f1aca4db57cf9d4f1e1c23687c0f9115d02ad1ad02b7aaad56",
+          "sha256": "571ec8d0aff04661a061824da7aeaa2de1bdce0f8975fcc933be6a013d414c42",
+          "selectedSha256": "2523d82453db928c2b322dbb05f15aa2d6d094166f70d54ff423791a61f113d1",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         }
       ]
     },
-    "configText": "# Limine 10.8.5 native global appearance options only.\nwallpaper: boot():/limine-themes/money/background.jpg\nwallpaper_style: stretched\ninterface_branding: Fortune / Limine\ninterface_branding_colour: 6\ninterface_help_colour: 6\nterm_foreground: ffffff\nterm_background: ff000000\nterm_foreground_bright: ffffff\nterm_background_bright: 000000\nterm_palette: 181818;ff8080;d8be74;ffe090;d8be74;d6a0ff;ffffff;eeeeee\nterm_palette_bright: 808080;ffaaaa;aaffcc;ffffaa;aaccff;eeaaff;aaffff;ffffff\nterm_font_scale: 1x1\nterm_font_spacing: 1\nterm_margin: 32\nterm_margin_gradient: 0\n"
+    "originalBackground": "themes/money/background.jpg",
+    "originalBackgroundSha256": "e2e0285133b56dfcaa9dd95877965fdd3bee8513c5c58d0736e8656202c7c799",
+    "subjectPlacement": "right",
+    "backgroundSource": "AI-assisted native subject-placement adaptation; original retained unchanged.",
+    "configText": "# Limine 10.8.5 native global appearance options only.\nwallpaper: boot():/limine-themes/money/native-wallpaper.png\nwallpaper_style: stretched\ninterface_branding: Fortune / Limine\ninterface_branding_colour: 6\ninterface_help_colour: 6\nterm_foreground: ffffff\nterm_background: ff000000\nterm_foreground_bright: ffffff\nterm_background_bright: 000000\nterm_palette: 181818;ff8080;d8be74;ffe090;d8be74;d6a0ff;ffffff;eeeeee\nterm_palette_bright: 808080;ffaaaa;aaffcc;ffffaa;aaccff;eeaaff;aaffff;ffffff\nterm_font_scale: 2x2\nterm_font_spacing: 1\nterm_margin: 32\nterm_margin_gradient: 0\ninterface_resolution: 1920x1080\n",
+    "compactConfigText": "# Limine 10.8.5 native global appearance options only.\nwallpaper: boot():/limine-themes/money/native-wallpaper.png\nwallpaper_style: stretched\ninterface_branding: Fortune / Limine\ninterface_branding_colour: 6\ninterface_help_colour: 6\nterm_foreground: ffffff\nterm_background: ff000000\nterm_foreground_bright: ffffff\nterm_background_bright: 000000\nterm_palette: 181818;ff8080;d8be74;ffe090;d8be74;d6a0ff;ffffff;eeeeee\nterm_palette_bright: 808080;ffaaaa;aaffcc;ffffaa;aaccff;eeaaff;aaffff;ffffff\nterm_font_scale: 1x1\nterm_font_spacing: 1\nterm_margin: 32\nterm_margin_gradient: 0\ninterface_resolution: 1024x768\n"
   },
   {
     "slug": "yorha",
@@ -1465,8 +1676,8 @@ window.LIMINE_THEME_CATALOG = [
       "gaming"
     ],
     "layoutLabel": "Native centered terminal",
-    "background": "themes/yorha/background.jpg",
-    "backgroundSha256": "3dd587ad18d8e90f45c68b398f4ac3d87ca2f924c083bd9df4fdec59478fbaf7",
+    "background": "themes/yorha/native-wallpaper.png",
+    "backgroundSha256": "3335c7087d3365216d08ec726061fc868d2c19d0fe95b21172254c12b23025bf",
     "menu": {
       "entries": [
         "Arch Linux",
@@ -1487,6 +1698,13 @@ window.LIMINE_THEME_CATALOG = [
       "font": {
         "family": "Limine built-in 8x16",
         "notice": "themes/yorha/LIMINE-LICENSE"
+      },
+      "adaptation": {
+        "status": "AI-assisted composition",
+        "tool": "built-in imagegen",
+        "date": "2026-12-05",
+        "originalPreserved": true,
+        "promptRecord": "docs/native-artwork-prompts.json"
       }
     },
     "testing": {
@@ -1498,10 +1716,11 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "8c74a9d8c0af31dca6917d37ead158a4b8affe2021fe1a9501988e5e2dc59ba9",
+          "configFile": "themes/yorha/theme.conf",
+          "configSha256": "7673ad7b2cfb03f9e2e20da5afc2038fc35048389d85291e8a94dac78d146da0",
           "screenshot": "artifacts/qemu/yorha-bios-1920x1080.png",
-          "sha256": "394039a990c2403632ec3669d3e7538ec82a72f8d1fabbde0edd89435e645d00",
-          "selectedSha256": "503a727b74694fa073059df3e83971368b8ddd2088c6d986b6759dbc8799c4bb",
+          "sha256": "a9df20ab6b5ba15d7d79749e6374953fe9f77dcf299976827ee2913f9fab3cab",
+          "selectedSha256": "0b6e063d5acecde3fac6b02d6d056413b3aa2d3ac66eba42cb8819365c9adb14",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
@@ -1512,10 +1731,11 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "8c74a9d8c0af31dca6917d37ead158a4b8affe2021fe1a9501988e5e2dc59ba9",
+          "configFile": "themes/yorha/theme.conf",
+          "configSha256": "7673ad7b2cfb03f9e2e20da5afc2038fc35048389d85291e8a94dac78d146da0",
           "screenshot": "artifacts/qemu/yorha-uefi-1920x1080.png",
-          "sha256": "ccbbe784e8d51171cf84307bbe4f869e50be1d2768800c3660412c6f5e43db04",
-          "selectedSha256": "79c03e733341f65d243f2dfd3b961f72e21fb408ada01b9a60469ad57d092db0",
+          "sha256": "06fa6845df00ab8b2f3ab0340121efa42239b61ecc01b9064b011f04a7696a4b",
+          "selectedSha256": "acf76b61a479bc09a83d3b77c6aac47d1b02666bd59306f7850c8676b482624b",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
@@ -1526,10 +1746,11 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "8c74a9d8c0af31dca6917d37ead158a4b8affe2021fe1a9501988e5e2dc59ba9",
+          "configFile": "themes/yorha/compact.conf",
+          "configSha256": "d88f870bc094a70cac809f4cbc739183d5e9d8b7cd7516a5b3cf5064048793d4",
           "screenshot": "artifacts/qemu/yorha-bios-1024x768.png",
-          "sha256": "f5d0fb65fc1cf6958faa02f60fbe7ee98201a8b22e4476f81b56773a6ba0e653",
-          "selectedSha256": "13a2e546b9730df45cf22b151021f26dd5b38c09ab5b14d188ad17310cfb0c46",
+          "sha256": "fd7dc2ec0a5eaa39bcd4722767d80e3f5b44fc57d52f6486947d312742f76937",
+          "selectedSha256": "a3c18f1f4c747871cd0d3530858585f1e712b6b2b3de1080644ab5efe2ad9e5a",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
@@ -1540,16 +1761,22 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "8c74a9d8c0af31dca6917d37ead158a4b8affe2021fe1a9501988e5e2dc59ba9",
+          "configFile": "themes/yorha/compact.conf",
+          "configSha256": "d88f870bc094a70cac809f4cbc739183d5e9d8b7cd7516a5b3cf5064048793d4",
           "screenshot": "artifacts/qemu/yorha-uefi-1024x768.png",
-          "sha256": "08c01144820a496c6019029465375bb4f854c08636b2495046ba3cd36e830f2b",
-          "selectedSha256": "3a592c284ace11cfa79f5f89f19854098e9b2539f5df08e4be178b6528c0e8ae",
+          "sha256": "63e68a3f8365995e6957b43c954b5b8533b6559bf38b58dc923de30c93e9e38a",
+          "selectedSha256": "251b89df89642c9025cb52d0977d519313dd0d1d7db09abddbd1151d21223498",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         }
       ]
     },
-    "configText": "# Limine 10.8.5 native global appearance options only.\nwallpaper: boot():/limine-themes/yorha/background.jpg\nwallpaper_style: stretched\ninterface_branding: YoRHa / Limine\ninterface_branding_colour: 6\ninterface_help_colour: 6\nterm_foreground: 101010\nterm_background: ffffffff\nterm_foreground_bright: 101010\nterm_background_bright: ffffff\nterm_palette: 181818;ff8080;eeeeee;ffe090;eeeeee;d6a0ff;101010;eeeeee\nterm_palette_bright: 808080;ffaaaa;aaffcc;ffffaa;aaccff;eeaaff;aaffff;ffffff\nterm_font_scale: 1x1\nterm_font_spacing: 1\nterm_margin: 32\nterm_margin_gradient: 0\n"
+    "originalBackground": "themes/yorha/background.jpg",
+    "originalBackgroundSha256": "3dd587ad18d8e90f45c68b398f4ac3d87ca2f924c083bd9df4fdec59478fbaf7",
+    "subjectPlacement": "right",
+    "backgroundSource": "AI-assisted native subject-placement adaptation; original retained unchanged.",
+    "configText": "# Limine 10.8.5 native global appearance options only.\nwallpaper: boot():/limine-themes/yorha/native-wallpaper.png\nwallpaper_style: stretched\ninterface_branding: YoRHa / Limine\ninterface_branding_colour: 6\ninterface_help_colour: 6\nterm_foreground: 101010\nterm_background: ffffffff\nterm_foreground_bright: 101010\nterm_background_bright: ffffff\nterm_palette: 181818;ff8080;eeeeee;ffe090;eeeeee;d6a0ff;101010;eeeeee\nterm_palette_bright: 808080;ffaaaa;aaffcc;ffffaa;aaccff;eeaaff;aaffff;ffffff\nterm_font_scale: 2x2\nterm_font_spacing: 1\nterm_margin: 32\nterm_margin_gradient: 0\ninterface_resolution: 1920x1080\n",
+    "compactConfigText": "# Limine 10.8.5 native global appearance options only.\nwallpaper: boot():/limine-themes/yorha/native-wallpaper.png\nwallpaper_style: stretched\ninterface_branding: YoRHa / Limine\ninterface_branding_colour: 6\ninterface_help_colour: 6\nterm_foreground: 101010\nterm_background: ffffffff\nterm_foreground_bright: 101010\nterm_background_bright: ffffff\nterm_palette: 181818;ff8080;eeeeee;ffe090;eeeeee;d6a0ff;101010;eeeeee\nterm_palette_bright: 808080;ffaaaa;aaffcc;ffffaa;aaccff;eeaaff;aaffff;ffffff\nterm_font_scale: 1x1\nterm_font_spacing: 1\nterm_margin: 32\nterm_margin_gradient: 0\ninterface_resolution: 1024x768\n"
   },
   {
     "slug": "batman_signal",
@@ -1594,10 +1821,11 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "f1cfec8b2f0a2b7b58089e701a44f8669d82fd5418d78fde76dbe358f3b3a301",
+          "configFile": "themes/batman_signal/theme.conf",
+          "configSha256": "9b8d1a496cd88e79bad21eda0d2be25f77a396a327ca129f42b2263297e5aa30",
           "screenshot": "artifacts/qemu/batman_signal-bios-1920x1080.png",
-          "sha256": "2ba9a6ade55bf386535f7be6e5befbccc069816492a547a555ca7de2faf2bf78",
-          "selectedSha256": "00cf9ef7512bf39dc7296e533de8e9a8bb7daf94499c4f259b290240dde7cd55",
+          "sha256": "b1dcd3648dbfc3ad9c7ea4ccbad9f735e0bf477a696b3f1ae552fe4c196029ee",
+          "selectedSha256": "6b831332e8f22490850a2f8bc8d5237df38d0bf142175ea8ffea786ec0ad9d36",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
@@ -1608,10 +1836,11 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "f1cfec8b2f0a2b7b58089e701a44f8669d82fd5418d78fde76dbe358f3b3a301",
+          "configFile": "themes/batman_signal/theme.conf",
+          "configSha256": "9b8d1a496cd88e79bad21eda0d2be25f77a396a327ca129f42b2263297e5aa30",
           "screenshot": "artifacts/qemu/batman_signal-uefi-1920x1080.png",
-          "sha256": "421748fc9fb1f3bd63d879c6581cc0e9519225479612fb78af080a7c4e7aad0c",
-          "selectedSha256": "41b299fe0136bac4738ac15cee3392c7dbbce1fa8cdece7764398f22e9a3e70e",
+          "sha256": "7f5d39116b7961658b885d8138f1f8bdf1a0599323698273885bc5bfc294b5cc",
+          "selectedSha256": "bdfa6265059497cb2935524113bf134b0f0b6d108a75a4d3a8d1aab6a3c97156",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
@@ -1622,7 +1851,8 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "f1cfec8b2f0a2b7b58089e701a44f8669d82fd5418d78fde76dbe358f3b3a301",
+          "configFile": "themes/batman_signal/compact.conf",
+          "configSha256": "f63fce7a8409e689d50139026aa4804e8bc21e95665a41e05fc13f1a46386504",
           "screenshot": "artifacts/qemu/batman_signal-bios-1024x768.png",
           "sha256": "e46c9780cd9d4e62b3692a7401f541d67f8fa5a9d24f69ccb0d8689f2bcd9a0a",
           "selectedSha256": "28731cfba928c8870cc3bef4dd1f469145c940df2b2c585d1b76b19664ffc627",
@@ -1636,7 +1866,8 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "f1cfec8b2f0a2b7b58089e701a44f8669d82fd5418d78fde76dbe358f3b3a301",
+          "configFile": "themes/batman_signal/compact.conf",
+          "configSha256": "f63fce7a8409e689d50139026aa4804e8bc21e95665a41e05fc13f1a46386504",
           "screenshot": "artifacts/qemu/batman_signal-uefi-1024x768.png",
           "sha256": "3cdbb00d6bfdf42f318329a4756c3335530065cb929b9a8708917646b3c68cf6",
           "selectedSha256": "0dde855a833b74939fc339637adcd90094d08cd2b1299f6922984a2917624221",
@@ -1645,7 +1876,8 @@ window.LIMINE_THEME_CATALOG = [
         }
       ]
     },
-    "configText": "# Limine 10.8.5 native global appearance options only.\nwallpaper: boot():/limine-themes/batman_signal/background.jpg\nwallpaper_style: stretched\ninterface_branding: Gotham Signal / Limine\ninterface_branding_colour: 6\ninterface_help_colour: 6\nterm_foreground: ffffff\nterm_background: ff000000\nterm_foreground_bright: ffffff\nterm_background_bright: 000000\nterm_palette: 181818;ff8080;e8940c;ffe090;e8940c;d6a0ff;ffffff;eeeeee\nterm_palette_bright: 808080;ffaaaa;aaffcc;ffffaa;aaccff;eeaaff;aaffff;ffffff\nterm_font_scale: 1x1\nterm_font_spacing: 1\nterm_margin: 32\nterm_margin_gradient: 0\n"
+    "configText": "# Limine 10.8.5 native global appearance options only.\nwallpaper: boot():/limine-themes/batman_signal/background.jpg\nwallpaper_style: stretched\ninterface_branding: Gotham Signal / Limine\ninterface_branding_colour: 6\ninterface_help_colour: 6\nterm_foreground: ffffff\nterm_background: ff000000\nterm_foreground_bright: ffffff\nterm_background_bright: 000000\nterm_palette: 181818;ff8080;e8940c;ffe090;e8940c;d6a0ff;ffffff;eeeeee\nterm_palette_bright: 808080;ffaaaa;aaffcc;ffffaa;aaccff;eeaaff;aaffff;ffffff\nterm_font_scale: 2x2\nterm_font_spacing: 1\nterm_margin: 32\nterm_margin_gradient: 0\ninterface_resolution: 1920x1080\n",
+    "compactConfigText": "# Limine 10.8.5 native global appearance options only.\nwallpaper: boot():/limine-themes/batman_signal/background.jpg\nwallpaper_style: stretched\ninterface_branding: Gotham Signal / Limine\ninterface_branding_colour: 6\ninterface_help_colour: 6\nterm_foreground: ffffff\nterm_background: ff000000\nterm_foreground_bright: ffffff\nterm_background_bright: 000000\nterm_palette: 181818;ff8080;e8940c;ffe090;e8940c;d6a0ff;ffffff;eeeeee\nterm_palette_bright: 808080;ffaaaa;aaffcc;ffffaa;aaccff;eeaaff;aaffff;ffffff\nterm_font_scale: 1x1\nterm_font_spacing: 1\nterm_margin: 32\nterm_margin_gradient: 0\ninterface_resolution: 1024x768\n"
   },
   {
     "slug": "whisky",
@@ -1657,8 +1889,8 @@ window.LIMINE_THEME_CATALOG = [
       "minimal"
     ],
     "layoutLabel": "Native centered terminal",
-    "background": "themes/whisky/background.jpg",
-    "backgroundSha256": "75feb6a5b56dfafc34787a8b42ba0492c472077ab081505617412f7f5d4e27ca",
+    "background": "themes/whisky/native-wallpaper.png",
+    "backgroundSha256": "449cf316b5b86aec18bb286aacbc1a671934527641dded967569ed56336bd4fe",
     "menu": {
       "entries": [
         "Arch Linux",
@@ -1679,6 +1911,13 @@ window.LIMINE_THEME_CATALOG = [
       "font": {
         "family": "Limine built-in 8x16",
         "notice": "themes/whisky/LIMINE-LICENSE"
+      },
+      "adaptation": {
+        "status": "AI-assisted composition",
+        "tool": "built-in imagegen",
+        "date": "2026-12-05",
+        "originalPreserved": true,
+        "promptRecord": "docs/native-artwork-prompts.json"
       }
     },
     "testing": {
@@ -1690,10 +1929,11 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "a6f503acea3489c9220577b84c0c12e11145e0202d539a55429f3861a3aa35ba",
+          "configFile": "themes/whisky/theme.conf",
+          "configSha256": "6bce8ff20c40c63d586b0d01a97e64f47feb999dc930b7202553d1151892577f",
           "screenshot": "artifacts/qemu/whisky-bios-1920x1080.png",
-          "sha256": "25fb4096ca4a584391d28581467aadb42e6a6b91bdf015730483359cf5c852ab",
-          "selectedSha256": "b3dfdf56e3f09f1baea30b8bbaa39670a078966eca5c1855860a8b8933a85d48",
+          "sha256": "7649165eb778cca462a6871a12c89981041e869ae191b598fa2f73a5979c67bf",
+          "selectedSha256": "a73f2bad7fb7c00e5b74fab47007807b67e0f55fff632e614d82a459bb2050a6",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
@@ -1704,10 +1944,11 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "a6f503acea3489c9220577b84c0c12e11145e0202d539a55429f3861a3aa35ba",
+          "configFile": "themes/whisky/theme.conf",
+          "configSha256": "6bce8ff20c40c63d586b0d01a97e64f47feb999dc930b7202553d1151892577f",
           "screenshot": "artifacts/qemu/whisky-uefi-1920x1080.png",
-          "sha256": "b6b5618f6f4bbe7494b1abd6bae74c4f990c70ec38204b56f537805afaba5a21",
-          "selectedSha256": "5fc3b9a0c849241956ad8a155b71776ccb0a3e58a3225e31853749eafade98c3",
+          "sha256": "40f438576989e7213e9b744ee70cee1e963d59159e17b589fa3703e7b1f27adf",
+          "selectedSha256": "435f68301e6d3484a05375fc384750e2530aabae5184e63d3ff100015ed483a4",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
@@ -1718,10 +1959,11 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "a6f503acea3489c9220577b84c0c12e11145e0202d539a55429f3861a3aa35ba",
+          "configFile": "themes/whisky/compact.conf",
+          "configSha256": "46ca603ce323d91d1f16123fc398097bb8f3f924ac37ecc027684d0f0edbcdae",
           "screenshot": "artifacts/qemu/whisky-bios-1024x768.png",
-          "sha256": "d82e1358a43a5f5ba428883b7282c5c8b985da3f0d7b2d2958913ef87f9acab2",
-          "selectedSha256": "e4aca47cc2c4f4d3e07c76dc998de08e68a6b2c96d50367e94a6bb9d72d32b37",
+          "sha256": "2e14deb76a4b610d0ccb59190c4dc804db6846b563550ccc232aa05bce1b573c",
+          "selectedSha256": "f1065f67c12de995fa1e5acd067b72ca516e936d2c25123f58ce1046f0106e55",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
@@ -1732,16 +1974,22 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "a6f503acea3489c9220577b84c0c12e11145e0202d539a55429f3861a3aa35ba",
+          "configFile": "themes/whisky/compact.conf",
+          "configSha256": "46ca603ce323d91d1f16123fc398097bb8f3f924ac37ecc027684d0f0edbcdae",
           "screenshot": "artifacts/qemu/whisky-uefi-1024x768.png",
-          "sha256": "ff8bc3c03a306cd7f7d2408fa890cfec9bfac5fc70ff36493d40844f40ae37cc",
-          "selectedSha256": "701652d21a54324d8569f99578ad1ebc66a0cb8eb64f63d625a86c3812df1756",
+          "sha256": "43c2889148ddfe8fc5bf34b18f4b9c60131acd5e7ac52358ffb6da21c888c436",
+          "selectedSha256": "f99ee3f97c780c679b3f009ce532f36bae09d89c3528a341dfdcf5868d985e52",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         }
       ]
     },
-    "configText": "# Limine 10.8.5 native global appearance options only.\nwallpaper: boot():/limine-themes/whisky/background.jpg\nwallpaper_style: stretched\ninterface_branding: Reserve / Limine\ninterface_branding_colour: 6\ninterface_help_colour: 6\nterm_foreground: ffffff\nterm_background: ff000000\nterm_foreground_bright: ffffff\nterm_background_bright: 000000\nterm_palette: 181818;ff8080;f1dfbd;ffe090;f1dfbd;d6a0ff;ffffff;eeeeee\nterm_palette_bright: 808080;ffaaaa;aaffcc;ffffaa;aaccff;eeaaff;aaffff;ffffff\nterm_font_scale: 1x1\nterm_font_spacing: 1\nterm_margin: 32\nterm_margin_gradient: 0\n"
+    "originalBackground": "themes/whisky/background.jpg",
+    "originalBackgroundSha256": "75feb6a5b56dfafc34787a8b42ba0492c472077ab081505617412f7f5d4e27ca",
+    "subjectPlacement": "right",
+    "backgroundSource": "AI-assisted native subject-placement adaptation; original retained unchanged.",
+    "configText": "# Limine 10.8.5 native global appearance options only.\nwallpaper: boot():/limine-themes/whisky/native-wallpaper.png\nwallpaper_style: stretched\ninterface_branding: Reserve / Limine\ninterface_branding_colour: 6\ninterface_help_colour: 6\nterm_foreground: ffffff\nterm_background: ff000000\nterm_foreground_bright: ffffff\nterm_background_bright: 000000\nterm_palette: 181818;ff8080;f1dfbd;ffe090;f1dfbd;d6a0ff;ffffff;eeeeee\nterm_palette_bright: 808080;ffaaaa;aaffcc;ffffaa;aaccff;eeaaff;aaffff;ffffff\nterm_font_scale: 2x2\nterm_font_spacing: 1\nterm_margin: 32\nterm_margin_gradient: 0\ninterface_resolution: 1920x1080\n",
+    "compactConfigText": "# Limine 10.8.5 native global appearance options only.\nwallpaper: boot():/limine-themes/whisky/native-wallpaper.png\nwallpaper_style: stretched\ninterface_branding: Reserve / Limine\ninterface_branding_colour: 6\ninterface_help_colour: 6\nterm_foreground: ffffff\nterm_background: ff000000\nterm_foreground_bright: ffffff\nterm_background_bright: 000000\nterm_palette: 181818;ff8080;f1dfbd;ffe090;f1dfbd;d6a0ff;ffffff;eeeeee\nterm_palette_bright: 808080;ffaaaa;aaffcc;ffffaa;aaccff;eeaaff;aaffff;ffffff\nterm_font_scale: 1x1\nterm_font_spacing: 1\nterm_margin: 32\nterm_margin_gradient: 0\ninterface_resolution: 1024x768\n"
   },
   {
     "slug": "batman_city",
@@ -1786,10 +2034,11 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "7821c9306328ca9a57517d1d2c4977e581f39f47b01fe087febfaa544cf84cda",
+          "configFile": "themes/batman_city/theme.conf",
+          "configSha256": "1d7baa9d108443359ed0dd822ed730222b9a57f68f36347f78ba9a3c551da820",
           "screenshot": "artifacts/qemu/batman_city-bios-1920x1080.png",
-          "sha256": "b3eab94128a5da173944d1d59a91c6d4b99cca7e4c5daf913dbf4f84a2600cca",
-          "selectedSha256": "00a9b49b4381c5de8ee86c9969282868580c82f6df3c69265006efc81cc76b3f",
+          "sha256": "70d8fc9fdf5171204ca7ccdaa947e88f3409e58d4836fec1c9d55eaed852f9bb",
+          "selectedSha256": "81e13c6cd006dbc43c67b4858b4c76c747b327f55b0616df95d222070f387a2a",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
@@ -1800,10 +2049,11 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "7821c9306328ca9a57517d1d2c4977e581f39f47b01fe087febfaa544cf84cda",
+          "configFile": "themes/batman_city/theme.conf",
+          "configSha256": "1d7baa9d108443359ed0dd822ed730222b9a57f68f36347f78ba9a3c551da820",
           "screenshot": "artifacts/qemu/batman_city-uefi-1920x1080.png",
-          "sha256": "e82f26bbc6a78b4d4ac0d541a3ef7d34455d04cda53c9541533cf2e53468363e",
-          "selectedSha256": "cd2798037711907f0fc19e9ed7e11a511f01f3aac9d2bf2c93712c5f39f156aa",
+          "sha256": "a9859ea9f22bbda9e9a72c587e7d75d322856568fd3cb1858a9d724d10a85568",
+          "selectedSha256": "896d34adfd767398bdf90ac17dd4d3037e3a3515dceaba9c800e4153b546308e",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
@@ -1814,7 +2064,8 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "7821c9306328ca9a57517d1d2c4977e581f39f47b01fe087febfaa544cf84cda",
+          "configFile": "themes/batman_city/compact.conf",
+          "configSha256": "28cbe646d3ca4a3052696a0bcb003af81c9d3e994db5609fc7bdf50954fa894b",
           "screenshot": "artifacts/qemu/batman_city-bios-1024x768.png",
           "sha256": "9de6b13ed6b667f8cf75f046e812471e724436f63a89c2742fe18b32ce1e53e8",
           "selectedSha256": "b94375c930edc6c8c14637dab4313d607b012501af1eb2a3d6c46dcb788186c1",
@@ -1828,7 +2079,8 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "7821c9306328ca9a57517d1d2c4977e581f39f47b01fe087febfaa544cf84cda",
+          "configFile": "themes/batman_city/compact.conf",
+          "configSha256": "28cbe646d3ca4a3052696a0bcb003af81c9d3e994db5609fc7bdf50954fa894b",
           "screenshot": "artifacts/qemu/batman_city-uefi-1024x768.png",
           "sha256": "50612760b54229fbcde998cc83f013ab35f8f1355c88b865bf0f40fba0a3e407",
           "selectedSha256": "614ef4ebcf647120d3b4673c0bbbfff0707b747e31e281f467b3a04d9ef76593",
@@ -1837,7 +2089,8 @@ window.LIMINE_THEME_CATALOG = [
         }
       ]
     },
-    "configText": "# Limine 10.8.5 native global appearance options only.\nwallpaper: boot():/limine-themes/batman_city/background.jpg\nwallpaper_style: stretched\ninterface_branding: Dark City / Limine\ninterface_branding_colour: 6\ninterface_help_colour: 6\nterm_foreground: ffffff\nterm_background: ff000000\nterm_foreground_bright: ffffff\nterm_background_bright: 000000\nterm_palette: 181818;ff8080;ededed;ffe090;ededed;d6a0ff;ffffff;eeeeee\nterm_palette_bright: 808080;ffaaaa;aaffcc;ffffaa;aaccff;eeaaff;aaffff;ffffff\nterm_font_scale: 1x1\nterm_font_spacing: 1\nterm_margin: 32\nterm_margin_gradient: 0\n"
+    "configText": "# Limine 10.8.5 native global appearance options only.\nwallpaper: boot():/limine-themes/batman_city/background.jpg\nwallpaper_style: stretched\ninterface_branding: Dark City / Limine\ninterface_branding_colour: 6\ninterface_help_colour: 6\nterm_foreground: ffffff\nterm_background: ff000000\nterm_foreground_bright: ffffff\nterm_background_bright: 000000\nterm_palette: 181818;ff8080;ededed;ffe090;ededed;d6a0ff;ffffff;eeeeee\nterm_palette_bright: 808080;ffaaaa;aaffcc;ffffaa;aaccff;eeaaff;aaffff;ffffff\nterm_font_scale: 2x2\nterm_font_spacing: 1\nterm_margin: 32\nterm_margin_gradient: 0\ninterface_resolution: 1920x1080\n",
+    "compactConfigText": "# Limine 10.8.5 native global appearance options only.\nwallpaper: boot():/limine-themes/batman_city/background.jpg\nwallpaper_style: stretched\ninterface_branding: Dark City / Limine\ninterface_branding_colour: 6\ninterface_help_colour: 6\nterm_foreground: ffffff\nterm_background: ff000000\nterm_foreground_bright: ffffff\nterm_background_bright: 000000\nterm_palette: 181818;ff8080;ededed;ffe090;ededed;d6a0ff;ffffff;eeeeee\nterm_palette_bright: 808080;ffaaaa;aaffcc;ffffaa;aaccff;eeaaff;aaffff;ffffff\nterm_font_scale: 1x1\nterm_font_spacing: 1\nterm_margin: 32\nterm_margin_gradient: 0\ninterface_resolution: 1024x768\n"
   },
   {
     "slug": "thugs",
@@ -1849,8 +2102,8 @@ window.LIMINE_THEME_CATALOG = [
       "minimal"
     ],
     "layoutLabel": "Native centered terminal",
-    "background": "themes/thugs/background.png",
-    "backgroundSha256": "eb6e08570c453533772565f890ef44d8635aaf14a100b08a5dc35b8e8ab8b5d7",
+    "background": "themes/thugs/native-wallpaper.png",
+    "backgroundSha256": "d0ba3b71a63bc9c9b67539394e5e00d8716ad83e6c6d6427e2698a3de052cd5f",
     "menu": {
       "entries": [
         "Arch Linux",
@@ -1871,6 +2124,13 @@ window.LIMINE_THEME_CATALOG = [
       "font": {
         "family": "Limine built-in 8x16",
         "notice": "themes/thugs/LIMINE-LICENSE"
+      },
+      "adaptation": {
+        "status": "AI-assisted composition",
+        "tool": "built-in imagegen",
+        "date": "2026-12-05",
+        "originalPreserved": true,
+        "promptRecord": "docs/native-artwork-prompts.json"
       }
     },
     "testing": {
@@ -1882,10 +2142,11 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "f2b17e64bcbe63af5a0f8f666c4031eec469d7da82dee82f161cc4d815510c7d",
+          "configFile": "themes/thugs/theme.conf",
+          "configSha256": "3d7b1b065192ee82680d4d5ee28f2cdc432059ea9d172b8c2539d9c19911d8af",
           "screenshot": "artifacts/qemu/thugs-bios-1920x1080.png",
-          "sha256": "4c6bda2382ce2185e0c1d17a858d2e74ef9b3da3c4c2fdccf96f9557999fffa7",
-          "selectedSha256": "1f10e0fea747759a0ce54c9df4a53806bf7e1660a6c8e384939eec3aad74a8b4",
+          "sha256": "0b187ca8c4dda23985f062f833d0e6b7b557f84bd5c0b490652064f445dffb7a",
+          "selectedSha256": "d0a18edf439b13d0c7e5f3f924f4a2cd6c49d6ca5deb7b2d26b31f21c440bc0f",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
@@ -1896,10 +2157,11 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "f2b17e64bcbe63af5a0f8f666c4031eec469d7da82dee82f161cc4d815510c7d",
+          "configFile": "themes/thugs/theme.conf",
+          "configSha256": "3d7b1b065192ee82680d4d5ee28f2cdc432059ea9d172b8c2539d9c19911d8af",
           "screenshot": "artifacts/qemu/thugs-uefi-1920x1080.png",
-          "sha256": "f336108557c427826ad5c8614891636980cbed74c49f55596fb1fd3398577286",
-          "selectedSha256": "1a41e18487dafa86e55613ecaf9896329d33f2255b47309dbd4175eafe2d30b5",
+          "sha256": "d1371cd13f1cf2be0548cde1262b1f2e69a64bad794803dcb301a4ff0730d698",
+          "selectedSha256": "87b390332b0cce32cf8f164330d89b5e5cc3dabe3dd9e4332417ce12bbace77c",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
@@ -1909,15 +2171,14 @@ window.LIMINE_THEME_CATALOG = [
           "resolution": "1024x768",
           "entries": 5,
           "status": "captured",
-          "visualReview": true,
-          "configSha256": "f2b17e64bcbe63af5a0f8f666c4031eec469d7da82dee82f161cc4d815510c7d",
+          "visualReview": false,
+          "configFile": "themes/thugs/compact.conf",
+          "configSha256": "fc9a27570340e4c1ea3b0d92c4fcd94f2dfed9c8d50be6fa3a937926bd52ea59",
           "screenshot": "artifacts/qemu/thugs-bios-1024x768.png",
-          "sha256": "d14123a15c4d4330cc8c6189074619039b2207cb3e0c8e5537c1997e089c0147",
-          "selectedSha256": "1fd0f63189c6fba2844de4cc5e08001d8f7e470836a9110b8f41dd26323e77bc",
-          "visualFindings": [
-            "Untinted artwork; native menu and help visible. User also supplied an interactive QEMU screenshot."
-          ],
-          "reviewScope": "full-size screenshot"
+          "sha256": "84854479b755e52daa1190ed5b34243bffd49928fd808fd82254ce27487d2752",
+          "selectedSha256": "dd1b59a29e5411315bbed639ba128af0bbbaaa18944d1eec33170369153bdf29",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
         {
           "slug": "thugs",
@@ -1926,16 +2187,22 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "f2b17e64bcbe63af5a0f8f666c4031eec469d7da82dee82f161cc4d815510c7d",
+          "configFile": "themes/thugs/compact.conf",
+          "configSha256": "fc9a27570340e4c1ea3b0d92c4fcd94f2dfed9c8d50be6fa3a937926bd52ea59",
           "screenshot": "artifacts/qemu/thugs-uefi-1024x768.png",
-          "sha256": "d5a0f981c59983f40d6ec6b73a67c21b0a8c3ab943b3d22873988950e2d89b1c",
-          "selectedSha256": "92fd3fe4764c5a246cf73217f053a658672793368bfbb9f3a31443e38f1f8467",
+          "sha256": "5b35112d612b14c6a3c372b6f1d07d1daf951cbf10a89f56be3477661b2e28d0",
+          "selectedSha256": "6d86a264b72d729f4d9475ab97c2f266dcf43244b77b2aefe6db268f83b2204d",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         }
       ]
     },
-    "configText": "# Limine 10.8.5 native global appearance options only.\nwallpaper: boot():/limine-themes/thugs/background.png\nwallpaper_style: stretched\ninterface_branding: Afterlife / Limine\ninterface_branding_colour: 6\ninterface_help_colour: 6\nterm_foreground: ffffff\nterm_background: ff000000\nterm_foreground_bright: ffffff\nterm_background_bright: 000000\nterm_palette: 181818;ff8080;ead8df;ffe090;ead8df;d6a0ff;ffffff;eeeeee\nterm_palette_bright: 808080;ffaaaa;aaffcc;ffffaa;aaccff;eeaaff;aaffff;ffffff\nterm_font_scale: 1x1\nterm_font_spacing: 1\nterm_margin: 32\nterm_margin_gradient: 0\n"
+    "originalBackground": "themes/thugs/background.png",
+    "originalBackgroundSha256": "eb6e08570c453533772565f890ef44d8635aaf14a100b08a5dc35b8e8ab8b5d7",
+    "subjectPlacement": "right",
+    "backgroundSource": "AI-assisted native subject-placement adaptation; original retained unchanged.",
+    "configText": "# Limine 10.8.5 native global appearance options only.\nwallpaper: boot():/limine-themes/thugs/native-wallpaper.png\nwallpaper_style: stretched\ninterface_branding: Afterlife / Limine\ninterface_branding_colour: 6\ninterface_help_colour: 6\nterm_foreground: ffffff\nterm_background: ff000000\nterm_foreground_bright: ffffff\nterm_background_bright: 000000\nterm_palette: 181818;ff8080;ead8df;ffe090;ead8df;d6a0ff;ffffff;eeeeee\nterm_palette_bright: 808080;ffaaaa;aaffcc;ffffaa;aaccff;eeaaff;aaffff;ffffff\nterm_font_scale: 2x2\nterm_font_spacing: 1\nterm_margin: 32\nterm_margin_gradient: 0\ninterface_resolution: 1920x1080\n",
+    "compactConfigText": "# Limine 10.8.5 native global appearance options only.\nwallpaper: boot():/limine-themes/thugs/native-wallpaper.png\nwallpaper_style: stretched\ninterface_branding: Afterlife / Limine\ninterface_branding_colour: 6\ninterface_help_colour: 6\nterm_foreground: ffffff\nterm_background: ff000000\nterm_foreground_bright: ffffff\nterm_background_bright: 000000\nterm_palette: 181818;ff8080;ead8df;ffe090;ead8df;d6a0ff;ffffff;eeeeee\nterm_palette_bright: 808080;ffaaaa;aaffcc;ffffaa;aaccff;eeaaff;aaffff;ffffff\nterm_font_scale: 1x1\nterm_font_spacing: 1\nterm_margin: 32\nterm_margin_gradient: 0\ninterface_resolution: 1024x768\n"
   },
   {
     "slug": "blueprint",
@@ -1971,6 +2238,13 @@ window.LIMINE_THEME_CATALOG = [
       "font": {
         "family": "Limine built-in 8x16",
         "notice": "themes/blueprint/LIMINE-LICENSE"
+      },
+      "adaptation": {
+        "status": "AI-assisted composition",
+        "tool": "built-in imagegen",
+        "date": "2026-12-05",
+        "originalPreserved": true,
+        "promptRecord": "docs/blueprint-image-prompt.txt"
       }
     },
     "testing": {
@@ -1982,10 +2256,11 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "5af7c860ac4685ba12196c5cca9cc3e10ac0a4f8f592f491368e085ac21e9541",
+          "configFile": "themes/blueprint/theme.conf",
+          "configSha256": "ac7996d0c03ac841758baf5dfa0f2ea77bb549998e08389b26c10e1318cb0cb5",
           "screenshot": "artifacts/qemu/blueprint-bios-1920x1080.png",
-          "sha256": "fd22993a270b6b6dab48930747f78c04b2f0c8492d413fda9340052b9e792b4f",
-          "selectedSha256": "b9d6880805fad276574d0c0d51cc5cc540049cc8d513baaf4f1e628bcb9edff3",
+          "sha256": "2bcfc94ca522eac3232be060c76b2d1036bf84fee7ba4333867549eedf943376",
+          "selectedSha256": "4aa86c3f737e67a10f911229366e2333900b2a165b16df5dc2270a6d7106e9f9",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
@@ -1996,10 +2271,11 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "5af7c860ac4685ba12196c5cca9cc3e10ac0a4f8f592f491368e085ac21e9541",
+          "configFile": "themes/blueprint/theme.conf",
+          "configSha256": "ac7996d0c03ac841758baf5dfa0f2ea77bb549998e08389b26c10e1318cb0cb5",
           "screenshot": "artifacts/qemu/blueprint-uefi-1920x1080.png",
-          "sha256": "20b03331410f96d4f3838f8d6abd1a5d227194e0f9bb923aef8973a366f059ed",
-          "selectedSha256": "1e37414aecc43a9713142800cafd20e5dac8b19c542d3e8fabb2cf3cf33b8d14",
+          "sha256": "94f0ccaacc5f4d6420a201fb67fabe440e9f10746135b26c9c14e2cfaf9156b8",
+          "selectedSha256": "c2177dc54ade33d232479fd9c0f1cc92b4c920c0abaa6ae663596c0984d533fe",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
@@ -2010,7 +2286,8 @@ window.LIMINE_THEME_CATALOG = [
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "5af7c860ac4685ba12196c5cca9cc3e10ac0a4f8f592f491368e085ac21e9541",
+          "configFile": "themes/blueprint/compact.conf",
+          "configSha256": "7ab5f9f4536bf5fc2a9a668128cbfa79f68cb085c29ffd99779994a560960148",
           "screenshot": "artifacts/qemu/blueprint-bios-1024x768.png",
           "sha256": "6a49a2e0c58332cecd86396e630a87599cb639549ffcce65c3b4472720fb6b6f",
           "selectedSha256": "561dcf5c16c1516a94ae51f53311eed42493fa15cb81a3e28ab8ff1fe95e8a5b",
@@ -2023,21 +2300,21 @@ window.LIMINE_THEME_CATALOG = [
           "resolution": "1024x768",
           "entries": 5,
           "status": "captured",
-          "visualReview": true,
-          "configSha256": "5af7c860ac4685ba12196c5cca9cc3e10ac0a4f8f592f491368e085ac21e9541",
+          "visualReview": false,
+          "configFile": "themes/blueprint/compact.conf",
+          "configSha256": "7ab5f9f4536bf5fc2a9a668128cbfa79f68cb085c29ffd99779994a560960148",
           "screenshot": "artifacts/qemu/blueprint-uefi-1024x768.png",
           "sha256": "6fc4152b5cf5cd2480739e8f099d94b6a68d8fb9fc0a2450f082e6e27f29c9da",
           "selectedSha256": "b96a9629eaa5ced22e90316a5b7c180d13dee2f4707de6579b192de466018a68",
-          "visualFindings": [
-            "Untinted centered motherboard and reserved CPU socket retain visible native sample menu."
-          ],
-          "reviewScope": "full-size screenshot"
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         }
       ]
     },
     "originalBackground": "themes/blueprint/background.png",
     "originalBackgroundSha256": "c2f8573b3bd7dc7ca8d76348a501be002f89742e64f6e4fe4d8085428b09c4ba",
     "backgroundSource": "Native centered adaptation generated with built-in imagegen from the owner-confirmed original; original retained unchanged.",
-    "configText": "# Limine 10.8.5 native global appearance options only.\nwallpaper: boot():/limine-themes/blueprint/native-wallpaper.png\nwallpaper_style: stretched\ninterface_branding: Blueprint / Limine\ninterface_branding_colour: 6\ninterface_help_colour: 6\nterm_foreground: ffffff\nterm_background: ff000000\nterm_foreground_bright: ffffff\nterm_background_bright: 000000\nterm_palette: 181818;ff8080;e8f2ff;ffe090;e8f2ff;d6a0ff;ffffff;eeeeee\nterm_palette_bright: 808080;ffaaaa;aaffcc;ffffaa;aaccff;eeaaff;aaffff;ffffff\nterm_font_scale: 1x1\nterm_font_spacing: 1\nterm_margin: 32\nterm_margin_gradient: 0\n"
+    "configText": "# Limine 10.8.5 native global appearance options only.\nwallpaper: boot():/limine-themes/blueprint/native-wallpaper.png\nwallpaper_style: stretched\ninterface_branding: Blueprint / Limine\ninterface_branding_colour: 6\ninterface_help_colour: 6\nterm_foreground: ffffff\nterm_background: ff000000\nterm_foreground_bright: ffffff\nterm_background_bright: 000000\nterm_palette: 181818;ff8080;e8f2ff;ffe090;e8f2ff;d6a0ff;ffffff;eeeeee\nterm_palette_bright: 808080;ffaaaa;aaffcc;ffffaa;aaccff;eeaaff;aaffff;ffffff\nterm_font_scale: 2x2\nterm_font_spacing: 1\nterm_margin: 32\nterm_margin_gradient: 0\ninterface_resolution: 1920x1080\n",
+    "compactConfigText": "# Limine 10.8.5 native global appearance options only.\nwallpaper: boot():/limine-themes/blueprint/native-wallpaper.png\nwallpaper_style: stretched\ninterface_branding: Blueprint / Limine\ninterface_branding_colour: 6\ninterface_help_colour: 6\nterm_foreground: ffffff\nterm_background: ff000000\nterm_foreground_bright: ffffff\nterm_background_bright: 000000\nterm_palette: 181818;ff8080;e8f2ff;ffe090;e8f2ff;d6a0ff;ffffff;eeeeee\nterm_palette_bright: 808080;ffaaaa;aaffcc;ffffaa;aaccff;eeaaff;aaffff;ffffff\nterm_font_scale: 1x1\nterm_font_spacing: 1\nterm_margin: 32\nterm_margin_gradient: 0\ninterface_resolution: 1024x768\n"
   }
 ];

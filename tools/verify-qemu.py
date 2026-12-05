@@ -23,7 +23,7 @@ for run in runs:
         if run['entries']==5:
             assert bbox[1]>first.height*.3 and bbox[3]<first.height*.7,'Change outside central menu'
     run['selectedSha256']=hashlib.sha256(changed.read_bytes()).hexdigest()
-    assert run['configSha256']==hashlib.sha256((ROOT/'themes'/run['slug']/'theme.conf').read_bytes()).hexdigest(),'Stale native capture; rerun QEMU'
+    assert run['configSha256']==hashlib.sha256((ROOT/run.get('configFile',f'themes/{run["slug"]}/theme.conf')).read_bytes()).hexdigest(),'Stale native capture; rerun QEMU'
     review=json.loads((ROOT/'docs/visual-review.json').read_text())
     run['visualReview']=any(item['screenshot']==run['screenshot'] and item['sha256']==run['sha256'] for item in review['fullSize'])
     matching=[item for item in review['fullSize'] if item['screenshot']==run['screenshot'] and item['sha256']==run['sha256']]

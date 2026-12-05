@@ -59,12 +59,24 @@ PF2 typography, horizontal compositions, and rEFInd companions are not ported.
 All themes use Limine's centered vertical terminal menu and reverse-video
 selection. Browser cards explicitly identify this layout.
 
-The standard font is 8×16 plus one pixel horizontal spacing. Doubling the font
-caused native help strings to overlap at 1024×768, so packages use 1×1 scale.
-At 1080p text is compact and may be too small for distant/high-DPI use. Increase
-font scale manually only after checking help and long names at your resolution.
-The sample names fit both tested resolutions including prefix/padding. Real
-systems with much longer names or deeply nested entries need their own checks.
+The standard font is 8×16 plus one pixel horizontal spacing. The default
+`theme.conf` uses `interface_resolution: 1920x1080` and `term_font_scale: 2x2`,
+producing 32-pixel native text. The generated `compact.conf` requests 1024×768
+and uses 1×1 scale (16 pixels); doubled text would overlap the native help at
+that resolution. The installer selects the preset with `--resolution`; it manages
+and restores that global resolution option as an appearance setting. Firmware
+fallback does not automatically change font scale: select the compact preset
+when 1080p is unavailable. Both presets are exercised in native QEMU.
+
+Sixteen theme-specific subject-placement variants keep the central menu and
+header clear without adding tint. Celebrate places its bottles below the menu;
+Miku uses the left side, Penguin the right, with other placements chosen for the
+artwork. Blueprint's centered motherboard and Comic Spider's existing right-side
+artwork also provide clear sample text areas. The three original Spider-Man /
+Batman artworks were explicitly retained by the owner after their generated
+composition edits were rejected; their measured overlap/contrast warnings remain.
+Large fonts alone do not fix artwork overlap. Long entry lists, nested menus or
+extra-long labels require their own review, especially Celebrate's bottom art.
 
 Up/Down wrap, Home/End select the first/last entry; Enter, Space or Right activate
 an entry; number keys 1–9 select and activate directly. Native directories expand

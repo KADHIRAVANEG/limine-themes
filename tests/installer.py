@@ -168,7 +168,7 @@ class InstallerTests(unittest.TestCase):
     def test_corrupt_package_values_refused(self):
         valid=(ROOT/'themes/miku/theme.conf').read_text()
         installer.validate_fragment(valid)
-        for changed in [valid+'term_margin: 32\n',valid.replace('term_foreground: ffffff','term_foreground: nope'),valid.replace('term_font_scale: 1x1','term_font_scale: 8x8'),valid+'protocol: linux\n',valid.replace('term_background: ff000000','term_background: 70000000')]:
+        for changed in [valid+'term_margin: 32\n',valid.replace('term_foreground: ffffff','term_foreground: nope'),valid.replace('term_font_scale: 2x2','term_font_scale: 8x8'),valid+'protocol: linux\n',valid.replace('term_background: ff000000','term_background: 70000000')]:
             with self.assertRaises(ValueError):
                 installer.validate_fragment(changed)
 
@@ -187,6 +187,16 @@ class InstallerTests(unittest.TestCase):
         generation=next(self.assets.iterdir())
         self.assertTrue((generation/'native-wallpaper.png').is_file())
         self.assertTrue((generation/'background.png').is_file())
+
+    def test_large_and_compact_resolution_presets(self):
+        self.run_install('miku')
+        self.assertIn('term_font_scale: 2x2',self.config.read_text())
+        self.assertIn('interface_resolution: 1920x1080',self.config.read_text())
+        self.run_install('--resolution','1024x768','miku')
+        self.assertIn('term_font_scale: 1x1',self.config.read_text())
+        self.assertIn('interface_resolution: 1024x768',self.config.read_text())
+        self.run_install('--uninstall')
+        self.assertEqual(self.config.read_bytes(),self.original)
 
     def test_mocked_disk_full_preflight(self):
         with patch('sys.argv',['install.py','--root',str(self.root),'miku']),patch.object(installer.shutil,'disk_usage',return_value=type('Usage',(),{'free':0})()):

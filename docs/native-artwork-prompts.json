@@ -1,0 +1,114 @@
+[
+  {
+    "slug": "miku",
+    "tool": "built-in imagegen",
+    "prompt": "Use case: precise-object-edit. Edit target is the supplied original wallpaper. Produce a SEPARATE native Limine wallpaper, landscape 16:9, preserving the original file unchanged. Keep the exact visual idea: a white twin-tailed Vocaloid girl silhouette on pure black. Move and scale the ENTIRE silhouette including long hair so it fits completely in the LEFT quarter x=3%..26%, y=22%..94%. No hair or white shapes outside that left quarter. Everything else is pure black. CRITICAL: the full central vertical band x=28%..70% at ALL heights, and the ENTIRE top 20% across ALL widths, must be perfectly plain uniform background with NO artwork, detail, objects, writing or decorations. Real large native boot text and scrolling lists occupy these areas and will be drawn later. No menu mockup, no fake OS labels, no boot instructions, no panels, no tint, no dimming, no gradients, no border. This is native background artwork only. Preserve source palette and subject identity, change composition only.",
+    "placement": "left",
+    "asset": "themes/miku/native-wallpaper.png"
+  },
+  {
+    "slug": "penguin",
+    "tool": "built-in imagegen",
+    "prompt": "Use case: precise-object-edit. Edit target is the supplied original wallpaper. Produce a SEPARATE native Limine wallpaper, landscape 16:9, preserving the original file unchanged. Keep the same white-and-black Tux penguin illustration on pure black. Move the complete penguin to the LOWER-RIGHT quarter x=74%..96%, y=52%..92%. Preserve the playful character appearance. Everything outside that quarter is pure black. CRITICAL: the full central vertical band x=28%..70% at ALL heights, and the ENTIRE top 20% across ALL widths, must be perfectly plain uniform background with NO artwork, detail, objects, writing or decorations. Real large native boot text and scrolling lists occupy these areas and will be drawn later. No menu mockup, no fake OS labels, no boot instructions, no panels, no tint, no dimming, no gradients, no border. This is native background artwork only. Preserve source palette and subject identity, change composition only.",
+    "placement": "right",
+    "asset": "themes/penguin/native-wallpaper.png"
+  },
+  {
+    "slug": "celebrate",
+    "tool": "built-in imagegen",
+    "prompt": "Edit target: the supplied Celebrate native wallpaper. Keep its existing pale warm gray background and the same five black hand-drawn bottles wearing hats and their caption. Change ONLY the group placement: move the complete bottles-and-caption group from the lower-right to BOTTOM CENTER, horizontally centered on x=50%. The group should occupy x=33%..67%, y=73%..94% with its top safely below y=70%. Keep all artwork away from the real boot menu area x=28%..72%, y=25%..68%, and keep the whole top 20% completely clear. Keep the entire image above y=70% plain matching pale warm gray, without any bottles, caption, shadow, decorations, panel, tint, or fake boot entries. No black tint or gray panel. Landscape 16:9 native boot wallpaper only. Preserve original style, bottle count, hats, and source caption. Do not invent additional text. Output a separate new file.",
+    "placement": "bottom",
+    "asset": "themes/celebrate/native-wallpaper.png"
+  },
+  {
+    "slug": "nes",
+    "tool": "built-in imagegen",
+    "prompt": "Use case: precise-object-edit. Input is the original owner-provided artwork; create a SEPARATE native Limine background, landscape 16:9. Change only composition as necessary for readability. Keep the red 8-bit-console photograph style. Move the console, controllers and ALL cables into the far-right quarter, x=74%..97%, y=32%..92%. All other background is uniform coral red #e65b58. Preserve console identity, colors and photographic detail; no object or cable may enter the center or top. Critical layout: the central vertical band x=28%..70% for ALL heights, and the ENTIRE top 20% across ALL widths, must remain completely plain, uniformly colored background. Real bootloader branding/help and LARGE 32-pixel menu text are drawn there later. No tint, no wash, no panel, no border, no menu, no OS text, no fake controls. Keep the subject in the specified peripheral region, at full original color/brightness. Do not place any decorations or writing in the reserved empty area. Preserve the source subject and visual identity; move it rather than cover it. Existing small labels on the subject may remain; do not invent text.",
+    "placement": "right",
+    "asset": "themes/nes/native-wallpaper.png"
+  },
+  {
+    "slug": "nimbus",
+    "tool": "built-in imagegen",
+    "prompt": "Use case: precise-object-edit. Input is the original owner-provided artwork; create a SEPARATE native Limine background, landscape 16:9. Change only composition as necessary for readability. Preserve the colorful cozy neon room's illustrated lighting and recognizable room objects, but collect the detailed room vignette entirely in the far-right quarter x=74%..99%, y=28%..96%. Outside the vignette the background is uniform deep violet #171126. No lights or objects in the empty region. Critical layout: the central vertical band x=28%..70% for ALL heights, and the ENTIRE top 20% across ALL widths, must remain completely plain, uniformly colored background. Real bootloader branding/help and LARGE 32-pixel menu text are drawn there later. No tint, no wash, no panel, no border, no menu, no OS text, no fake controls. Keep the subject in the specified peripheral region, at full original color/brightness. Do not place any decorations or writing in the reserved empty area. Preserve the source subject and visual identity; move it rather than cover it. Existing small labels on the subject may remain; do not invent text.",
+    "placement": "right",
+    "asset": "themes/nimbus/native-wallpaper.png"
+  },
+  {
+    "slug": "street",
+    "tool": "built-in imagegen",
+    "prompt": "Use case: precise-object-edit. Input is the original owner-provided artwork; create a SEPARATE native Limine background, landscape 16:9. Change only composition as necessary for readability. Preserve the neon pixel-art city street style. Reframe its detailed buildings and neon signs entirely in the LEFT quarter x=0%..25%, y=25%..100%; the rest is a quiet uniform dark navy #111729. No lamps, people, signs or road markings in the center or upper area. Critical layout: the central vertical band x=28%..70% for ALL heights, and the ENTIRE top 20% across ALL widths, must remain completely plain, uniformly colored background. Real bootloader branding/help and LARGE 32-pixel menu text are drawn there later. No tint, no wash, no panel, no border, no menu, no OS text, no fake controls. Keep the subject in the specified peripheral region, at full original color/brightness. Do not place any decorations or writing in the reserved empty area. Preserve the source subject and visual identity; move it rather than cover it. Existing small labels on the subject may remain; do not invent text.",
+    "placement": "left",
+    "asset": "themes/street/native-wallpaper.png"
+  },
+  {
+    "slug": "gas_station",
+    "tool": "built-in imagegen",
+    "prompt": "Use case: precise-object-edit. Input is the original owner-provided artwork; create a SEPARATE native Limine background, landscape 16:9. Change only composition as necessary for readability. Preserve the full-color nighttime gas station/cafe subject, neon light, pumps, and original photographic/pixel texture. Recompose the whole station scene as a vignette entirely in the far-right quarter x=74%..99%, y=42%..95%. The remaining canvas is the same uniform deep plum night sky #1b0b24. No light, road lines, building or sign in the central/upper space. Critical layout: the central vertical band x=28%..70% for ALL heights, and the ENTIRE top 20% across ALL widths, must remain completely plain, uniformly colored background. Real bootloader branding/help and LARGE 32-pixel menu text are drawn there later. No tint, no wash, no panel, no border, no menu, no OS text, no fake controls. Keep the subject in the specified peripheral region, at full original color/brightness. Do not place any decorations or writing in the reserved empty area. Preserve the source subject and visual identity; move it rather than cover it. Existing small labels on the subject may remain; do not invent text.",
+    "placement": "right",
+    "asset": "themes/gas_station/native-wallpaper.png"
+  },
+  {
+    "slug": "bmw",
+    "tool": "built-in imagegen",
+    "prompt": "Use case: precise-object-edit. Input is the original owner-provided artwork; create a SEPARATE native Limine background, landscape 16:9. Change only composition as necessary for readability. Preserve the same monochrome BMW car and sharp original photographic reflections. Recompose the complete car into the lower-LEFT quarter x=2%..26%, y=55%..91%, wheels fully visible. Use pure black everywhere else; remove the background forest from the empty space. The car remains detailed and bright, not dimmed. Critical layout: the central vertical band x=28%..70% for ALL heights, and the ENTIRE top 20% across ALL widths, must remain completely plain, uniformly colored background. Real bootloader branding/help and LARGE 32-pixel menu text are drawn there later. No tint, no wash, no panel, no border, no menu, no OS text, no fake controls. Keep the subject in the specified peripheral region, at full original color/brightness. Do not place any decorations or writing in the reserved empty area. Preserve the source subject and visual identity; move it rather than cover it. Existing small labels on the subject may remain; do not invent text.",
+    "placement": "left",
+    "asset": "themes/bmw/native-wallpaper.png"
+  },
+  {
+    "slug": "ben",
+    "tool": "built-in imagegen",
+    "prompt": "Use case: precise-object-edit. Input is the original owner-provided artwork; create a SEPARATE native Limine background, landscape 16:9. Change only composition as necessary for readability. Preserve the Omnitrix boy, pose, clothing, and illuminated circular platform. Move the COMPLETE character, green aura, and platform into the far-LEFT quarter x=1%..25%, y=24%..95%. Everything outside this quarter is uniform original-style cyan blue #008cc4. No aura, glow or particles in the center or upper area. Critical layout: the central vertical band x=28%..70% for ALL heights, and the ENTIRE top 20% across ALL widths, must remain completely plain, uniformly colored background. Real bootloader branding/help and LARGE 32-pixel menu text are drawn there later. No tint, no wash, no panel, no border, no menu, no OS text, no fake controls. Keep the subject in the specified peripheral region, at full original color/brightness. Do not place any decorations or writing in the reserved empty area. Preserve the source subject and visual identity; move it rather than cover it. Existing small labels on the subject may remain; do not invent text.",
+    "placement": "left",
+    "asset": "themes/ben/native-wallpaper.png"
+  },
+  {
+    "slug": "noir",
+    "tool": "built-in imagegen",
+    "prompt": "Use case: precise-object-edit. Input is the original owner-provided artwork; create a SEPARATE native Limine background, landscape 16:9. Change only composition as necessary for readability. Preserve the monochrome masked noir comic character, hat and dramatic angular silhouette. Recompose the complete illustration wholly inside the LEFT quarter x=1%..25%, y=25%..96%; use pure black for the remaining canvas. No light gray stroke or figure parts in center/top. Critical layout: the central vertical band x=28%..70% for ALL heights, and the ENTIRE top 20% across ALL widths, must remain completely plain, uniformly colored background. Real bootloader branding/help and LARGE 32-pixel menu text are drawn there later. No tint, no wash, no panel, no border, no menu, no OS text, no fake controls. Keep the subject in the specified peripheral region, at full original color/brightness. Do not place any decorations or writing in the reserved empty area. Preserve the source subject and visual identity; move it rather than cover it. Existing small labels on the subject may remain; do not invent text.",
+    "placement": "left",
+    "asset": "themes/noir/native-wallpaper.png"
+  },
+  {
+    "slug": "motorcycle",
+    "tool": "built-in imagegen",
+    "prompt": "Use case: precise-object-edit. Input is the original owner-provided artwork; create a SEPARATE native Limine background, landscape 16:9. Change only composition as necessary for readability. Preserve the same cruiser motorcycle, wheel shapes, chrome, warm colors and photographic detail. Move the complete motorcycle into lower-RIGHT quarter x=73%..98%, y=56%..93%. Background outside that quarter is uniform warm near-black #120e0a; no fence, reflections or road lines in center/top. Critical layout: the central vertical band x=28%..70% for ALL heights, and the ENTIRE top 20% across ALL widths, must remain completely plain, uniformly colored background. Real bootloader branding/help and LARGE 32-pixel menu text are drawn there later. No tint, no wash, no panel, no border, no menu, no OS text, no fake controls. Keep the subject in the specified peripheral region, at full original color/brightness. Do not place any decorations or writing in the reserved empty area. Preserve the source subject and visual identity; move it rather than cover it. Existing small labels on the subject may remain; do not invent text.",
+    "placement": "right",
+    "asset": "themes/motorcycle/native-wallpaper.png"
+  },
+  {
+    "slug": "bmw_gtr",
+    "tool": "built-in imagegen",
+    "prompt": "Use case: precise-object-edit. Input is the original owner-provided artwork; create a SEPARATE native Limine background, landscape 16:9. Change only composition as necessary for readability. Preserve the blue-and-white BMW GTR car and its garage-photography mood and details. Put the whole car and a small garage-floor vignette into the lower-RIGHT quarter x=73%..99%, y=50%..95%. Outside that quarter use uniform dark garage navy #0b1019; no garage beams, headlights or floor highlights in center/top. Critical layout: the central vertical band x=28%..70% for ALL heights, and the ENTIRE top 20% across ALL widths, must remain completely plain, uniformly colored background. Real bootloader branding/help and LARGE 32-pixel menu text are drawn there later. No tint, no wash, no panel, no border, no menu, no OS text, no fake controls. Keep the subject in the specified peripheral region, at full original color/brightness. Do not place any decorations or writing in the reserved empty area. Preserve the source subject and visual identity; move it rather than cover it. Existing small labels on the subject may remain; do not invent text.",
+    "placement": "right",
+    "asset": "themes/bmw_gtr/native-wallpaper.png"
+  },
+  {
+    "slug": "money",
+    "tool": "built-in imagegen",
+    "prompt": "Use case: precise-object-edit. Input is the original owner-provided artwork; create a SEPARATE native Limine background, landscape 16:9. Change only composition as necessary for readability. Preserve the original rolled currency artwork and band details. Move the entire roll completely to the far-RIGHT quarter x=74%..97%, y=45%..92%. Use pure black background elsewhere, with no banknote edge, roll, shadow or highlights entering center/top. Critical layout: the central vertical band x=28%..70% for ALL heights, and the ENTIRE top 20% across ALL widths, must remain completely plain, uniformly colored background. Real bootloader branding/help and LARGE 32-pixel menu text are drawn there later. No tint, no wash, no panel, no border, no menu, no OS text, no fake controls. Keep the subject in the specified peripheral region, at full original color/brightness. Do not place any decorations or writing in the reserved empty area. Preserve the source subject and visual identity; move it rather than cover it. Existing small labels on the subject may remain; do not invent text.",
+    "placement": "right",
+    "asset": "themes/money/native-wallpaper.png"
+  },
+  {
+    "slug": "yorha",
+    "tool": "built-in imagegen",
+    "prompt": "Use case: precise-object-edit. Input is the original owner-provided artwork; create a SEPARATE native Limine background, landscape 16:9. Change only composition as necessary for readability. Preserve the monochrome android-warrior character with sword and ruined-world illustration style. Move the COMPLETE figure and a compact ruin vignette to far-RIGHT quarter x=74%..99%, y=24%..96%. The remaining background is uniform pale gray #e6e6e6. No sword, character, rubble or clouds cross center/top. Critical layout: the central vertical band x=28%..70% for ALL heights, and the ENTIRE top 20% across ALL widths, must remain completely plain, uniformly colored background. Real bootloader branding/help and LARGE 32-pixel menu text are drawn there later. No tint, no wash, no panel, no border, no menu, no OS text, no fake controls. Keep the subject in the specified peripheral region, at full original color/brightness. Do not place any decorations or writing in the reserved empty area. Preserve the source subject and visual identity; move it rather than cover it. Existing small labels on the subject may remain; do not invent text.",
+    "placement": "right",
+    "asset": "themes/yorha/native-wallpaper.png"
+  },
+  {
+    "slug": "whisky",
+    "tool": "built-in imagegen",
+    "prompt": "Use case: precise-object-edit. Input is the original owner-provided artwork; create a SEPARATE native Limine background, landscape 16:9. Change only composition as necessary for readability. Preserve the whisky bottle, glass, label and warm photographic highlights. Recompose the complete still life into the lower-RIGHT quarter x=74%..97%, y=42%..94%. Remaining background uniform dark warm brown #100a06. No glass, bottle, glow or highlights in center/top. Critical layout: the central vertical band x=28%..70% for ALL heights, and the ENTIRE top 20% across ALL widths, must remain completely plain, uniformly colored background. Real bootloader branding/help and LARGE 32-pixel menu text are drawn there later. No tint, no wash, no panel, no border, no menu, no OS text, no fake controls. Keep the subject in the specified peripheral region, at full original color/brightness. Do not place any decorations or writing in the reserved empty area. Preserve the source subject and visual identity; move it rather than cover it. Existing small labels on the subject may remain; do not invent text.",
+    "placement": "right",
+    "asset": "themes/whisky/native-wallpaper.png"
+  },
+  {
+    "slug": "thugs",
+    "tool": "built-in imagegen",
+    "prompt": "Use case: precise-object-edit. Input is the original owner-provided artwork; create a SEPARATE native Limine background, landscape 16:9. Change only composition as necessary for readability. Preserve the original skeleton illustration, head, body, pink tones and pose. Move and scale the COMPLETE skeleton to far-RIGHT quarter x=75%..99%, y=25%..100%. Everything outside that quarter must be uniform original dark purple #24132c. No skull, hand or bone extends into center/top. Critical layout: the central vertical band x=28%..70% for ALL heights, and the ENTIRE top 20% across ALL widths, must remain completely plain, uniformly colored background. Real bootloader branding/help and LARGE 32-pixel menu text are drawn there later. No tint, no wash, no panel, no border, no menu, no OS text, no fake controls. Keep the subject in the specified peripheral region, at full original color/brightness. Do not place any decorations or writing in the reserved empty area. Preserve the source subject and visual identity; move it rather than cover it. Existing small labels on the subject may remain; do not invent text.",
+    "placement": "right",
+    "asset": "themes/thugs/native-wallpaper.png"
+  }
+]

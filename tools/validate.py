@@ -39,7 +39,7 @@ def validate(themes, root=ROOT):
         assert not any(p.is_symlink() for p in folder.rglob('*')), f'{slug}: symlink'
         background=root/theme['background']
         assert background.parent==folder and background.is_file(), f'{slug}: background reference'
-        assert hashlib.sha256(background.read_bytes()).hexdigest()==theme['backgroundSha256'],f'{slug}: changed original artwork'
+        assert hashlib.sha256(background.read_bytes()).hexdigest()==theme['backgroundSha256'],f'{slug}: background content hash mismatch'
         if 'originalBackground' in theme:
             original=root/theme['originalBackground']
             assert original.parent==folder and original.is_file(),f'{slug}: missing preserved original'
@@ -58,7 +58,7 @@ def validate(themes, root=ROOT):
             config[key]=line.split(':',1)[1].strip()
         assert config['wallpaper']==f'boot():/limine-themes/{slug}/{background.name}'
         assert config['wallpaper_style']=='stretched'
-        assert config['term_font_scale']=='1x1' and config['term_font_spacing']=='1'
+        assert config['term_font_scale']=='2x2' and config['term_font_spacing']=='1'
         assert 'term_font' not in config,'External font requires CP437 validation'
         assert config.get('interface_help_hidden','no')=='no','Navigation instructions must remain visible'
         assert config['term_margin']=='32' and config['term_margin_gradient']=='0'
@@ -81,8 +81,11 @@ def validate(themes, root=ROOT):
         assert isinstance(entries,list) and entries and all(isinstance(e,str) and e.isascii() and len(e)<60 for e in entries)
         selected=theme['menu']['selected']
         assert type(selected) is int and 0<=selected<len(entries),f'{slug}: selected index'
-        for width,height in [(1024,768),(1920,1080)]:
-            cols=(width-64)//9; rows=(height-64)//16
+        compact_text=(folder/'compact.conf').read_text()
+        assert compact_text==text.replace('term_font_scale: 2x2','term_font_scale: 1x1').replace('interface_resolution: 1920x1080','interface_resolution: 1024x768'),f'{slug}: stale compact preset'
+        assert config.get('interface_resolution')=='1920x1080'
+        for width,height,scale in [(1024,768,1),(1920,1080,2)]:
+            cols=(width-64)//(9*scale); rows=(height-64)//(16*scale)
             # Native menu reserves three prefix cells and one pad cell on each side, no icons.
             assert max(map(len,entries))+5<=cols,f'{slug}: entry clipped'
             assert len(config['interface_branding'])<=cols,f'{slug}: branding clipped'

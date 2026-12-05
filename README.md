@@ -2,13 +2,13 @@
 
 21 native themes for **Limine 10.8.5**, with a lightweight gallery, interactive
 browser approximations, transactional appearance installer, and isolated QEMU
-evidence. Original artwork by **KADHIRAVANEG**, preserved unchanged. Blueprint includes a separate centered native adaptation.
+evidence. Original artwork by **KADHIRAVANEG**, preserved unchanged. Separate native adaptations position subjects left, right, or below the menu.
 
 **For reference, look at [grub-themes](https://github.com/KADHIRAVANEG/grub-themes).**
 This collection retains 21 themes from its local main checkout, including
 improvements not yet published there. Its split hero, monitor frame, artwork
 cards and preview workflow are the design reference. At the owner’s request, Brutalist through Neo-Brutal were removed, except Blueprint,
-which now has a centered composition. Gas Station, Street and Omnitrix use clean
+which has a centered composition. Gas Station, Street and Omnitrix use clean
 originals without baked-in GRUB panels. Native Limine menus replace
 GRUB widgets/PF2 typography; see [capabilities and differences](docs/NATIVE-LIMINE.md).
 
@@ -34,7 +34,7 @@ Site mode does not change theme artwork or preview colors.
 
 The preview receives keyboard focus immediately. Up/Down, Home/End, Enter/Space/
 Right and number-key activation approximate Limine's flat menu behavior. Click
-entries or accessible selection buttons, try 1024×768/1280×720/1920×1080, simulate
+entries or accessible selection buttons, try the 1024×768 compact or 1920×1080 large-text preset, simulate
 a boot and reset, or enter fullscreen. Copy/Close keep their normal keyboard
 behavior. Simulation starts no OS and does not emulate the native config editor,
 firmware setup, or nested directories. Browser fonts and firmware help differ:
@@ -47,7 +47,8 @@ Use an existing supported Limine installation and read
 
 ```sh
 ./install.sh --list
-sudo ./install.sh miku
+sudo ./install.sh miku                     # 1920×1080, 32px text
+sudo ./install.sh --resolution 1024x768 miku # compact 16px text
 # If discovery finds multiple configs, select the one Limine actually loads:
 sudo ./install.sh --config /boot/limine/limine.conf kyoto
 sudo ./install.sh --uninstall       # restore appearance; keep later entry edits
@@ -56,7 +57,8 @@ sudo ./install.sh --restore         # restore exact original config, including e
 
 The installer changes appearance options in the selected native configuration
 and copies a versioned asset directory beside it. It preserves unrelated entries,
-settings and the original backup; stages and verifies asset copies; atomically
+settings and the original backup; the selected preset manages interface resolution
+and native font scale along with appearance; stages and verifies asset copies; atomically
 activates the config; and rolls back failures. Failed rollback retains recovery
 snapshots and assets. `--purge` is explicit and reference-aware. It never installs
 bootloader binaries, writes boot sectors, changes firmware, or enrolls config
@@ -73,6 +75,7 @@ python3 -m venv .venv
 source .venv/bin/activate
 npm ci
 npx playwright install chromium
+python3 tools/generate-presets.py   # derive compact.conf from theme.conf
 npm run catalog                    # after changing manifests/native configs
 npm test                           # static validation + isolated installer tests
 npm run test:browser
@@ -122,9 +125,11 @@ Raw artwork can affect unselected-text contrast. [Measured sample-region results
 are recorded separately; tint is never reintroduced automatically.
 
 See [testing details](docs/TESTING.md), [theme authoring](docs/THEME-AUTHORING.md),
-and [asset/font credits](docs/ASSET-CREDITS.md). The compact built-in 8×16 font
-avoids help collisions at 1024×768 but appears small at 1080p. Unchanged artwork
-can contain decorative GRUB wording. Real hardware and real OS boot are untested.
+and [asset/font credits](docs/ASSET-CREDITS.md). Full-HD packages use native 2×2 font scaling (32px). Compact 1024×768 packages use
+1×1 (16px), keeping firmware/help controls readable. Choose the compact preset
+if the firmware cannot provide 1080p; font scaling does not adapt automatically
+on firmware fallback. Spider-Man and both Batman artworks are intentionally
+unchanged at the owner’s request and retain contrast/overlap warnings. Real hardware and real OS boot are untested.
 
 ## CI and publication
 

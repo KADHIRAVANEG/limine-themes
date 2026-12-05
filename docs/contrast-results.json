@@ -1,367 +1,303 @@
 {
+  "deferredOverlapThemes": [
+    "batman_city",
+    "batman_signal",
+    "spider"
+  ],
   "meaning": "Conservative checks over entire sample text rectangles, including pixels between glyphs. These are not glyph-by-glyph native readability certification. No tint is applied; low values require visual review/composition adjustments, not an automatic wash.",
   "ownerPreference": "Fully transparent terminal on every theme, matching Blueprint.",
   "runs": [
     {
       "slug": "miku",
       "resolution": "1024x768",
-      "wallpaperSha256": "e03eb3bc26f963f43f6da7fa3d207178194ae3c9f44d5aa2b5c7e36673afc33d",
-      "configSha256": "0c430597126ad99cf7c1eacb893e0b1d65387eb1137aeb7def17f8032147bb1e",
+      "wallpaperSha256": "d5550e564790609036f50a1d0c5dec149e07a233ea853c6a9b7823e190dfddc5",
+      "configSha256": "ed297f85f12750de5e7afcc740171606b794e7bc17e8adf793ab3d58295848cf",
       "minimumSampleRegionContrast": {
-        "menu": 1.0,
-        "help": 1.0,
-        "branding": 1.0
+        "menu": 20.87,
+        "help": 20.87,
+        "branding": 20.87
       },
-      "regionsBelow4_5": [
-        "menu",
-        "help",
-        "branding"
-      ],
+      "regionsBelow4_5": [],
       "configuredReverseSelectionContrast": 21.0
     },
     {
       "slug": "miku",
       "resolution": "1920x1080",
-      "wallpaperSha256": "e03eb3bc26f963f43f6da7fa3d207178194ae3c9f44d5aa2b5c7e36673afc33d",
-      "configSha256": "0c430597126ad99cf7c1eacb893e0b1d65387eb1137aeb7def17f8032147bb1e",
+      "wallpaperSha256": "d5550e564790609036f50a1d0c5dec149e07a233ea853c6a9b7823e190dfddc5",
+      "configSha256": "dd0f428de7d7b16f3449d477848997ef922d00616c6d913752e4693e92d22506",
       "minimumSampleRegionContrast": {
-        "menu": 1.0,
-        "help": 20.96,
-        "branding": 20.71
+        "menu": 20.87,
+        "help": 20.87,
+        "branding": 20.87
       },
-      "regionsBelow4_5": [
-        "menu"
-      ],
+      "regionsBelow4_5": [],
       "configuredReverseSelectionContrast": 21.0
     },
     {
       "slug": "penguin",
       "resolution": "1024x768",
-      "wallpaperSha256": "7f779de07df1901ca20fb7da0c6018dca36546c869702bc092c5fc3cd4ca49ee",
-      "configSha256": "4598374ee25a40fc6266fc5431d1c243cf7a691aa734ba0ffedfb4fd9c217c9c",
+      "wallpaperSha256": "5d4ff73383837855fbea6eb288b675d615e59cf7372d7299ed2d222f86456ae6",
+      "configSha256": "d2e0ac2486102f126151590df837ebd95aa1e0f108eecd5b2ec5f59a29abb44c",
       "minimumSampleRegionContrast": {
-        "menu": 1.0,
-        "help": 21.0,
-        "branding": 21.0
+        "menu": 20.87,
+        "help": 20.87,
+        "branding": 20.87
       },
-      "regionsBelow4_5": [
-        "menu"
-      ],
+      "regionsBelow4_5": [],
       "configuredReverseSelectionContrast": 21.0
     },
     {
       "slug": "penguin",
       "resolution": "1920x1080",
-      "wallpaperSha256": "7f779de07df1901ca20fb7da0c6018dca36546c869702bc092c5fc3cd4ca49ee",
-      "configSha256": "4598374ee25a40fc6266fc5431d1c243cf7a691aa734ba0ffedfb4fd9c217c9c",
+      "wallpaperSha256": "5d4ff73383837855fbea6eb288b675d615e59cf7372d7299ed2d222f86456ae6",
+      "configSha256": "29ea6ddb012424aef3cd0bb3098c2b4bc074dc2f2eaeefb2d552816d86dcd6ec",
       "minimumSampleRegionContrast": {
-        "menu": 1.0,
-        "help": 21.0,
-        "branding": 21.0
+        "menu": 20.87,
+        "help": 20.87,
+        "branding": 20.87
       },
-      "regionsBelow4_5": [
-        "menu"
-      ],
+      "regionsBelow4_5": [],
       "configuredReverseSelectionContrast": 21.0
     },
     {
       "slug": "nes",
       "resolution": "1024x768",
-      "wallpaperSha256": "d2ea5b2f5ac8a50d0f9bff2eb33e0a5321348b2ed641fe291d07ea99463f4afd",
-      "configSha256": "80911f1ff9759dc403bc1e1424bb225318ad557e9803a8ade09f417ea6c54d22",
+      "wallpaperSha256": "56ce518f83e8821003c07b24dbc0229a7be3b1ce5fd4c9db60625cd6bb6bfa30",
+      "configSha256": "15ac86f3e6634a31eeda4eb8ca9e854726ec77d65934f65ef594919c1a2f3105",
       "minimumSampleRegionContrast": {
-        "menu": 3.35,
-        "help": 3.04,
-        "branding": 3.54
+        "menu": 5.28,
+        "help": 5.34,
+        "branding": 5.34
       },
-      "regionsBelow4_5": [
-        "menu",
-        "help",
-        "branding"
-      ],
-      "configuredReverseSelectionContrast": 21.0
+      "regionsBelow4_5": [],
+      "configuredReverseSelectionContrast": 19.03
     },
     {
       "slug": "nes",
       "resolution": "1920x1080",
-      "wallpaperSha256": "d2ea5b2f5ac8a50d0f9bff2eb33e0a5321348b2ed641fe291d07ea99463f4afd",
-      "configSha256": "80911f1ff9759dc403bc1e1424bb225318ad557e9803a8ade09f417ea6c54d22",
+      "wallpaperSha256": "56ce518f83e8821003c07b24dbc0229a7be3b1ce5fd4c9db60625cd6bb6bfa30",
+      "configSha256": "485b7037be6ec7af820e3481651c755ab8eadbb549afc58b84c2b1aa36e15e7f",
       "minimumSampleRegionContrast": {
-        "menu": 3.31,
-        "help": 3.09,
-        "branding": 3.52
+        "menu": 5.28,
+        "help": 5.31,
+        "branding": 5.31
       },
-      "regionsBelow4_5": [
-        "menu",
-        "help",
-        "branding"
-      ],
-      "configuredReverseSelectionContrast": 21.0
+      "regionsBelow4_5": [],
+      "configuredReverseSelectionContrast": 19.03
     },
     {
       "slug": "nimbus",
       "resolution": "1024x768",
-      "wallpaperSha256": "8723c9fa8ad5a730a8bf0a5a7933a4f3a9eebab94ba9801258d3bd1dc1a68f6d",
-      "configSha256": "bcb410b5510d27ba9459d84ec9c21aad8f1d281127f944c779a2a409bb76224d",
+      "wallpaperSha256": "2cb8020655308471c5c2833871017678cd502594c30ff7dbb2eeb9c1a2f4ea7f",
+      "configSha256": "29662cb5ddb63f00bc563f1a01d75105c692a21f3a80d04aaff526f86ed8e238",
       "minimumSampleRegionContrast": {
-        "menu": 1.5,
-        "help": 4.2,
-        "branding": 7.25
+        "menu": 18.6,
+        "help": 18.6,
+        "branding": 18.62
       },
-      "regionsBelow4_5": [
-        "menu",
-        "help"
-      ],
+      "regionsBelow4_5": [],
       "configuredReverseSelectionContrast": 21.0
     },
     {
       "slug": "nimbus",
       "resolution": "1920x1080",
-      "wallpaperSha256": "8723c9fa8ad5a730a8bf0a5a7933a4f3a9eebab94ba9801258d3bd1dc1a68f6d",
-      "configSha256": "bcb410b5510d27ba9459d84ec9c21aad8f1d281127f944c779a2a409bb76224d",
+      "wallpaperSha256": "2cb8020655308471c5c2833871017678cd502594c30ff7dbb2eeb9c1a2f4ea7f",
+      "configSha256": "2cf21ac09be64035653904725b9be856d29fca7e1e3e08d71ce06c9201d98ec2",
       "minimumSampleRegionContrast": {
-        "menu": 1.54,
-        "help": 3.46,
-        "branding": 12.92
+        "menu": 18.6,
+        "help": 18.6,
+        "branding": 18.6
       },
-      "regionsBelow4_5": [
-        "menu",
-        "help"
-      ],
+      "regionsBelow4_5": [],
       "configuredReverseSelectionContrast": 21.0
     },
     {
       "slug": "street",
       "resolution": "1024x768",
-      "wallpaperSha256": "927807e1c37ea40eae87e539b31a868c27a9d3991bb1bc3b634d275fbcc82581",
-      "configSha256": "a375cad9a21ed2e237849a3ecdf4d5bd26212c9eef27e5fbf3e893b2904543cc",
+      "wallpaperSha256": "c441e40687711d2d0036cce415e47da7f128748d6fcf22112b723049a8e54a2d",
+      "configSha256": "190da757e8062be7ef19d66bbe1d447abbb2a8bd3feae3650389649805f0d450",
       "minimumSampleRegionContrast": {
-        "menu": 1.59,
-        "help": 1.55,
-        "branding": 11.58
+        "menu": 17.9,
+        "help": 18.07,
+        "branding": 18.07
       },
-      "regionsBelow4_5": [
-        "menu",
-        "help"
-      ],
+      "regionsBelow4_5": [],
       "configuredReverseSelectionContrast": 21.0
     },
     {
       "slug": "street",
       "resolution": "1920x1080",
-      "wallpaperSha256": "927807e1c37ea40eae87e539b31a868c27a9d3991bb1bc3b634d275fbcc82581",
-      "configSha256": "a375cad9a21ed2e237849a3ecdf4d5bd26212c9eef27e5fbf3e893b2904543cc",
+      "wallpaperSha256": "c441e40687711d2d0036cce415e47da7f128748d6fcf22112b723049a8e54a2d",
+      "configSha256": "7c346f5224cc96ff245a27c6ce265efe2073c0bd6e196b38c1effb42d6d51c28",
       "minimumSampleRegionContrast": {
-        "menu": 5.07,
-        "help": 1.38,
-        "branding": 12.05
+        "menu": 17.9,
+        "help": 18.07,
+        "branding": 18.07
       },
-      "regionsBelow4_5": [
-        "help"
-      ],
+      "regionsBelow4_5": [],
       "configuredReverseSelectionContrast": 21.0
     },
     {
       "slug": "gas_station",
       "resolution": "1024x768",
-      "wallpaperSha256": "3602ec9ad2e5333c8b78b67c7cde18cd620293e525419d78d421c2a70c5ec402",
-      "configSha256": "442175809edc3f25e17274d5f30c6badf146c71322322a36729884bcdab19af2",
+      "wallpaperSha256": "6fe58ddf1d6b3e0d4f55dbad4b0f0d260c3598aa879ab36580253a103c8f55f9",
+      "configSha256": "5ba43c7d4934e07c3960439a5b9c8e2ba8c027b0e763068c335ad211137a9bf3",
       "minimumSampleRegionContrast": {
-        "menu": 1.07,
-        "help": 2.31,
-        "branding": 18.27
+        "menu": 18.82,
+        "help": 18.82,
+        "branding": 18.82
       },
-      "regionsBelow4_5": [
-        "menu",
-        "help"
-      ],
+      "regionsBelow4_5": [],
       "configuredReverseSelectionContrast": 21.0
     },
     {
       "slug": "gas_station",
       "resolution": "1920x1080",
-      "wallpaperSha256": "3602ec9ad2e5333c8b78b67c7cde18cd620293e525419d78d421c2a70c5ec402",
-      "configSha256": "442175809edc3f25e17274d5f30c6badf146c71322322a36729884bcdab19af2",
+      "wallpaperSha256": "6fe58ddf1d6b3e0d4f55dbad4b0f0d260c3598aa879ab36580253a103c8f55f9",
+      "configSha256": "6e12ab000ecde2c98db2465c2d691532df64570084f0421b9755a18e5baefc69",
       "minimumSampleRegionContrast": {
-        "menu": 1.37,
-        "help": 8.24,
-        "branding": 18.49
+        "menu": 18.82,
+        "help": 18.82,
+        "branding": 18.82
       },
-      "regionsBelow4_5": [
-        "menu"
-      ],
+      "regionsBelow4_5": [],
       "configuredReverseSelectionContrast": 21.0
     },
     {
       "slug": "bmw",
       "resolution": "1024x768",
-      "wallpaperSha256": "f188f36d649f751f5315d402614a7405e20e8f8668aa2ba237904bf2b7f3fa29",
-      "configSha256": "e7cdee47fcb45fe9cd21fc8975fcf9426367101b384413ff3adaf2c711d1a9c0",
+      "wallpaperSha256": "aeadb0158722ec64f4dc0737bdec84b9a9e1f8f73e0050c6af6085a0c6c98e18",
+      "configSha256": "2531fe8b0d7bd07292b285244fba01d9efb9d1a0f09334f10177607c23bc41b9",
       "minimumSampleRegionContrast": {
-        "menu": 1.0,
-        "help": 1.05,
-        "branding": 1.06
+        "menu": 20.87,
+        "help": 20.87,
+        "branding": 20.87
       },
-      "regionsBelow4_5": [
-        "menu",
-        "help",
-        "branding"
-      ],
+      "regionsBelow4_5": [],
       "configuredReverseSelectionContrast": 21.0
     },
     {
       "slug": "bmw",
       "resolution": "1920x1080",
-      "wallpaperSha256": "f188f36d649f751f5315d402614a7405e20e8f8668aa2ba237904bf2b7f3fa29",
-      "configSha256": "e7cdee47fcb45fe9cd21fc8975fcf9426367101b384413ff3adaf2c711d1a9c0",
+      "wallpaperSha256": "aeadb0158722ec64f4dc0737bdec84b9a9e1f8f73e0050c6af6085a0c6c98e18",
+      "configSha256": "683321a0cbcd310a2ea633cc68ccb1cf443163f5228e07ef74915ea87babcf90",
       "minimumSampleRegionContrast": {
-        "menu": 1.0,
-        "help": 1.03,
-        "branding": 1.31
+        "menu": 20.87,
+        "help": 20.87,
+        "branding": 20.87
       },
-      "regionsBelow4_5": [
-        "menu",
-        "help",
-        "branding"
-      ],
+      "regionsBelow4_5": [],
       "configuredReverseSelectionContrast": 21.0
     },
     {
       "slug": "celebrate",
       "resolution": "1024x768",
-      "wallpaperSha256": "58c1c8f10102e0360b3594e45734ecf4590ff250e3882596b875afa679b7695d",
-      "configSha256": "b3f29503f6750273fddb4f868d832956306f18cdd8dad41b1649b0a6ffdd4a3b",
+      "wallpaperSha256": "5d0753a7a641a2d0accdf8e160fc168cee488ae7133031aacac07988f4136976",
+      "configSha256": "365fb16d08212a10e90056e9717cd8375ed8cd0688b45fd894cf37e11f41b949",
       "minimumSampleRegionContrast": {
-        "menu": 1.0,
-        "help": 11.36,
-        "branding": 11.36
+        "menu": 12.31,
+        "help": 12.41,
+        "branding": 12.31
       },
-      "regionsBelow4_5": [
-        "menu"
-      ],
+      "regionsBelow4_5": [],
       "configuredReverseSelectionContrast": 19.03
     },
     {
       "slug": "celebrate",
       "resolution": "1920x1080",
-      "wallpaperSha256": "58c1c8f10102e0360b3594e45734ecf4590ff250e3882596b875afa679b7695d",
-      "configSha256": "b3f29503f6750273fddb4f868d832956306f18cdd8dad41b1649b0a6ffdd4a3b",
+      "wallpaperSha256": "5d0753a7a641a2d0accdf8e160fc168cee488ae7133031aacac07988f4136976",
+      "configSha256": "6cc674c41f9a57a72838a32c287e96b94ccdaf4d03891d096d24ccc4887e827b",
       "minimumSampleRegionContrast": {
-        "menu": 1.0,
-        "help": 11.36,
-        "branding": 11.36
+        "menu": 12.28,
+        "help": 12.31,
+        "branding": 12.31
       },
-      "regionsBelow4_5": [
-        "menu"
-      ],
+      "regionsBelow4_5": [],
       "configuredReverseSelectionContrast": 19.03
     },
     {
       "slug": "ben",
       "resolution": "1024x768",
-      "wallpaperSha256": "3582a1f0961890e3a8917348b409617dabb34df6e8514f4b9fbc57e5740136f5",
-      "configSha256": "16dfa9203d0da3a54ce959cc64e6c026a22b85ebfb1f2bebae701f0ba6b8a765",
+      "wallpaperSha256": "6954a9c282f87fdab4923003a1bbe0cd3e4a7b365323d8abdd29f9680668eb0a",
+      "configSha256": "4939693787bbc72bda8f55594cc4b82a13bad6c068b86a8d9bead0b8fad302d4",
       "minimumSampleRegionContrast": {
-        "menu": 1.49,
-        "help": 2.01,
-        "branding": 1.82
+        "menu": 5.02,
+        "help": 5.02,
+        "branding": 5.02
       },
-      "regionsBelow4_5": [
-        "menu",
-        "help",
-        "branding"
-      ],
-      "configuredReverseSelectionContrast": 21.0
+      "regionsBelow4_5": [],
+      "configuredReverseSelectionContrast": 19.03
     },
     {
       "slug": "ben",
       "resolution": "1920x1080",
-      "wallpaperSha256": "3582a1f0961890e3a8917348b409617dabb34df6e8514f4b9fbc57e5740136f5",
-      "configSha256": "16dfa9203d0da3a54ce959cc64e6c026a22b85ebfb1f2bebae701f0ba6b8a765",
+      "wallpaperSha256": "6954a9c282f87fdab4923003a1bbe0cd3e4a7b365323d8abdd29f9680668eb0a",
+      "configSha256": "cb174b9bb79aa7bd1500ed11e4b799588d8003eb461e7a93d3e82fddd68a82a0",
       "minimumSampleRegionContrast": {
-        "menu": 1.56,
-        "help": 3.89,
-        "branding": 2.1
+        "menu": 5.02,
+        "help": 5.02,
+        "branding": 5.02
       },
-      "regionsBelow4_5": [
-        "menu",
-        "help",
-        "branding"
-      ],
-      "configuredReverseSelectionContrast": 21.0
+      "regionsBelow4_5": [],
+      "configuredReverseSelectionContrast": 19.03
     },
     {
       "slug": "noir",
       "resolution": "1024x768",
-      "wallpaperSha256": "d2f1a458b869066cb0af9182bb8eb65072c89c764728e96129f7de9e0822c937",
-      "configSha256": "d21df0f1fbb2a11e0d263778fb11592cf99fba5fb7f364b367d331312e7a7e07",
+      "wallpaperSha256": "442ae81d417e5d6140593649a5c8a90631a398ebd4273b1d79254eca5aff4822",
+      "configSha256": "63547c5155268029c26ca5ae0adf50c87046ca546c78b2b63093426490ff34f0",
       "minimumSampleRegionContrast": {
-        "menu": 3.67,
-        "help": 1.18,
-        "branding": 3.94
+        "menu": 20.87,
+        "help": 20.87,
+        "branding": 20.87
       },
-      "regionsBelow4_5": [
-        "menu",
-        "help",
-        "branding"
-      ],
+      "regionsBelow4_5": [],
       "configuredReverseSelectionContrast": 21.0
     },
     {
       "slug": "noir",
       "resolution": "1920x1080",
-      "wallpaperSha256": "d2f1a458b869066cb0af9182bb8eb65072c89c764728e96129f7de9e0822c937",
-      "configSha256": "d21df0f1fbb2a11e0d263778fb11592cf99fba5fb7f364b367d331312e7a7e07",
+      "wallpaperSha256": "442ae81d417e5d6140593649a5c8a90631a398ebd4273b1d79254eca5aff4822",
+      "configSha256": "a630b01f65adf0d18bfa330bcdc48dc6fa097cf0ae88ae4d670fd0ce0b697d26",
       "minimumSampleRegionContrast": {
-        "menu": 3.62,
-        "help": 3.5,
-        "branding": 3.35
+        "menu": 20.87,
+        "help": 20.87,
+        "branding": 20.87
       },
-      "regionsBelow4_5": [
-        "menu",
-        "help",
-        "branding"
-      ],
+      "regionsBelow4_5": [],
       "configuredReverseSelectionContrast": 21.0
     },
     {
       "slug": "motorcycle",
       "resolution": "1024x768",
-      "wallpaperSha256": "aff4f8c25549c9a4fbf52646ed5fa0fbb2c4fd5e4ba50d1ba1383184436e18a5",
-      "configSha256": "b5f29aecbf834c3ba4e0f39f33d7d41f566ec7d743884db3b43a23026c3aebfc",
+      "wallpaperSha256": "369413a0e9ed287531d73cd4717a02cfe76ef47871d0f569244c35b8d673b466",
+      "configSha256": "efaa967bee6b15c81d554f04543ffdcda81415aaaf7f6ca1e57c070c1aa1285f",
       "minimumSampleRegionContrast": {
-        "menu": 1.0,
-        "help": 1.75,
-        "branding": 1.37
+        "menu": 19.28,
+        "help": 19.32,
+        "branding": 19.41
       },
-      "regionsBelow4_5": [
-        "menu",
-        "help",
-        "branding"
-      ],
+      "regionsBelow4_5": [],
       "configuredReverseSelectionContrast": 21.0
     },
     {
       "slug": "motorcycle",
       "resolution": "1920x1080",
-      "wallpaperSha256": "aff4f8c25549c9a4fbf52646ed5fa0fbb2c4fd5e4ba50d1ba1383184436e18a5",
-      "configSha256": "b5f29aecbf834c3ba4e0f39f33d7d41f566ec7d743884db3b43a23026c3aebfc",
+      "wallpaperSha256": "369413a0e9ed287531d73cd4717a02cfe76ef47871d0f569244c35b8d673b466",
+      "configSha256": "2fce409fcf3def73e8a755174320f9c444b5dd0344e17fe7d6ba2df0efeac601",
       "minimumSampleRegionContrast": {
-        "menu": 1.0,
-        "help": 4.98,
-        "branding": 1.91
+        "menu": 19.28,
+        "help": 19.32,
+        "branding": 19.36
       },
-      "regionsBelow4_5": [
-        "menu",
-        "branding"
-      ],
+      "regionsBelow4_5": [],
       "configuredReverseSelectionContrast": 21.0
     },
     {
       "slug": "spider",
       "resolution": "1024x768",
       "wallpaperSha256": "bc5d3045fe3d48ab78e80b4c303a21192b1f9d68177b24f41e2cd5380407c8fa",
-      "configSha256": "0eb3dd8d907aba512fc8a05763bc554fdbfaafa5b71973f616dfaad61c73881b",
+      "configSha256": "ef1ad13b075affad9be477177dda9cbee3e70063c874b3c859c1a135f9da0029",
       "minimumSampleRegionContrast": {
         "menu": 1.64,
         "help": 1.76,
@@ -377,10 +313,10 @@
       "slug": "spider",
       "resolution": "1920x1080",
       "wallpaperSha256": "bc5d3045fe3d48ab78e80b4c303a21192b1f9d68177b24f41e2cd5380407c8fa",
-      "configSha256": "0eb3dd8d907aba512fc8a05763bc554fdbfaafa5b71973f616dfaad61c73881b",
+      "configSha256": "789d88fcf150dff700fa70fad7a03750d886f68af0e6d35beeba4075de98de79",
       "minimumSampleRegionContrast": {
-        "menu": 1.64,
-        "help": 1.53,
+        "menu": 1.13,
+        "help": 1.23,
         "branding": 21.0
       },
       "regionsBelow4_5": [
@@ -393,7 +329,7 @@
       "slug": "comic_spider",
       "resolution": "1024x768",
       "wallpaperSha256": "8007e843ef3dac36f5213bfda79acfb889e961c04bdeefbf5072b8f2e0f5e361",
-      "configSha256": "1a0f8d5648d85de5964122da0b7551c62fae3dd606d7d71c48b6fb1a413f9d85",
+      "configSha256": "81f4b99412cd4265d868d88733ea10d6d75421da030c169eef954cbcf4fb149e",
       "minimumSampleRegionContrast": {
         "menu": 19.68,
         "help": 20.75,
@@ -406,7 +342,7 @@
       "slug": "comic_spider",
       "resolution": "1920x1080",
       "wallpaperSha256": "8007e843ef3dac36f5213bfda79acfb889e961c04bdeefbf5072b8f2e0f5e361",
-      "configSha256": "1a0f8d5648d85de5964122da0b7551c62fae3dd606d7d71c48b6fb1a413f9d85",
+      "configSha256": "e84fbc8182728c1baf155101b8a474dea0d6be028bb7fc8ebf1297a7ba110158",
       "minimumSampleRegionContrast": {
         "menu": 19.3,
         "help": 20.75,
@@ -418,58 +354,51 @@
     {
       "slug": "bmw_gtr",
       "resolution": "1024x768",
-      "wallpaperSha256": "f6ecec1ee27428f32e1c99f5b17f411a05674ea8383e843dd68ea20221745e98",
-      "configSha256": "6af2321c3028c539d9775868233c233e92bec53160038da3b7d964bf8899d76c",
+      "wallpaperSha256": "94f4140f020c0e8904d5ce63a88694092ae606111e1ec0d9ab60f25eccf38552",
+      "configSha256": "47f7fd8f95b574d9cfc7f86af9bab78b3d59a94c4eec22a724c5bbba9ba0f115",
       "minimumSampleRegionContrast": {
-        "menu": 1.0,
-        "help": 1.03,
-        "branding": 11.17
+        "menu": 19.55,
+        "help": 19.57,
+        "branding": 19.57
       },
-      "regionsBelow4_5": [
-        "menu",
-        "help"
-      ],
+      "regionsBelow4_5": [],
       "configuredReverseSelectionContrast": 21.0
     },
     {
       "slug": "bmw_gtr",
       "resolution": "1920x1080",
-      "wallpaperSha256": "f6ecec1ee27428f32e1c99f5b17f411a05674ea8383e843dd68ea20221745e98",
-      "configSha256": "6af2321c3028c539d9775868233c233e92bec53160038da3b7d964bf8899d76c",
+      "wallpaperSha256": "94f4140f020c0e8904d5ce63a88694092ae606111e1ec0d9ab60f25eccf38552",
+      "configSha256": "4d8cf6ed8a048e5679c37823c27b194a308b4d204cc0ca63089047c7dbfc24e0",
       "minimumSampleRegionContrast": {
-        "menu": 1.0,
-        "help": 10.75,
-        "branding": 16.31
+        "menu": 19.55,
+        "help": 19.53,
+        "branding": 19.57
       },
-      "regionsBelow4_5": [
-        "menu"
-      ],
+      "regionsBelow4_5": [],
       "configuredReverseSelectionContrast": 21.0
     },
     {
       "slug": "money",
       "resolution": "1024x768",
-      "wallpaperSha256": "e2e0285133b56dfcaa9dd95877965fdd3bee8513c5c58d0736e8656202c7c799",
-      "configSha256": "dbc9427408dd7488645202208e482353c24c0cbefaf3f322bee1b0cca44f6a9c",
+      "wallpaperSha256": "3d4baee76d9966d28096989158498f8a809d21485d8dc7affbecba009341ed9e",
+      "configSha256": "83604ba7368a5118f2cb9d74951ef6e161ab60af6e324977f269b1dbcad9dd32",
       "minimumSampleRegionContrast": {
-        "menu": 1.08,
-        "help": 21.0,
-        "branding": 21.0
+        "menu": 20.87,
+        "help": 20.87,
+        "branding": 20.87
       },
-      "regionsBelow4_5": [
-        "menu"
-      ],
+      "regionsBelow4_5": [],
       "configuredReverseSelectionContrast": 21.0
     },
     {
       "slug": "money",
       "resolution": "1920x1080",
-      "wallpaperSha256": "e2e0285133b56dfcaa9dd95877965fdd3bee8513c5c58d0736e8656202c7c799",
-      "configSha256": "dbc9427408dd7488645202208e482353c24c0cbefaf3f322bee1b0cca44f6a9c",
+      "wallpaperSha256": "3d4baee76d9966d28096989158498f8a809d21485d8dc7affbecba009341ed9e",
+      "configSha256": "e62043a364db26c122b20099420d6f272e1e61afffd5f1c46a0fb35ff3518e31",
       "minimumSampleRegionContrast": {
-        "menu": 21.0,
-        "help": 21.0,
-        "branding": 21.0
+        "menu": 20.87,
+        "help": 20.87,
+        "branding": 20.87
       },
       "regionsBelow4_5": [],
       "configuredReverseSelectionContrast": 21.0
@@ -477,40 +406,34 @@
     {
       "slug": "yorha",
       "resolution": "1024x768",
-      "wallpaperSha256": "3dd587ad18d8e90f45c68b398f4ac3d87ca2f924c083bd9df4fdec59478fbaf7",
-      "configSha256": "8c74a9d8c0af31dca6917d37ead158a4b8affe2021fe1a9501988e5e2dc59ba9",
+      "wallpaperSha256": "3335c7087d3365216d08ec726061fc868d2c19d0fe95b21172254c12b23025bf",
+      "configSha256": "d88f870bc094a70cac809f4cbc739183d5e9d8b7cd7516a5b3cf5064048793d4",
       "minimumSampleRegionContrast": {
-        "menu": 1.0,
-        "help": 1.0,
-        "branding": 3.79
+        "menu": 14.69,
+        "help": 14.69,
+        "branding": 14.69
       },
-      "regionsBelow4_5": [
-        "menu",
-        "help",
-        "branding"
-      ],
+      "regionsBelow4_5": [],
       "configuredReverseSelectionContrast": 19.03
     },
     {
       "slug": "yorha",
       "resolution": "1920x1080",
-      "wallpaperSha256": "3dd587ad18d8e90f45c68b398f4ac3d87ca2f924c083bd9df4fdec59478fbaf7",
-      "configSha256": "8c74a9d8c0af31dca6917d37ead158a4b8affe2021fe1a9501988e5e2dc59ba9",
+      "wallpaperSha256": "3335c7087d3365216d08ec726061fc868d2c19d0fe95b21172254c12b23025bf",
+      "configSha256": "7673ad7b2cfb03f9e2e20da5afc2038fc35048389d85291e8a94dac78d146da0",
       "minimumSampleRegionContrast": {
-        "menu": 1.0,
-        "help": 10.4,
-        "branding": 17.76
+        "menu": 14.69,
+        "help": 14.69,
+        "branding": 14.69
       },
-      "regionsBelow4_5": [
-        "menu"
-      ],
+      "regionsBelow4_5": [],
       "configuredReverseSelectionContrast": 19.03
     },
     {
       "slug": "batman_signal",
       "resolution": "1024x768",
       "wallpaperSha256": "856e41092db0c7eb57035242c9b70e5dbb345e9a939d0d3306b6e022bfeace16",
-      "configSha256": "f1cfec8b2f0a2b7b58089e701a44f8669d82fd5418d78fde76dbe358f3b3a301",
+      "configSha256": "f63fce7a8409e689d50139026aa4804e8bc21e95665a41e05fc13f1a46386504",
       "minimumSampleRegionContrast": {
         "menu": 1.28,
         "help": 5.02,
@@ -525,41 +448,40 @@
       "slug": "batman_signal",
       "resolution": "1920x1080",
       "wallpaperSha256": "856e41092db0c7eb57035242c9b70e5dbb345e9a939d0d3306b6e022bfeace16",
-      "configSha256": "f1cfec8b2f0a2b7b58089e701a44f8669d82fd5418d78fde76dbe358f3b3a301",
+      "configSha256": "9b8d1a496cd88e79bad21eda0d2be25f77a396a327ca129f42b2263297e5aa30",
       "minimumSampleRegionContrast": {
-        "menu": 1.26,
-        "help": 5.78,
+        "menu": 1.15,
+        "help": 4.35,
         "branding": 21.0
       },
       "regionsBelow4_5": [
-        "menu"
-      ],
-      "configuredReverseSelectionContrast": 21.0
-    },
-    {
-      "slug": "whisky",
-      "resolution": "1024x768",
-      "wallpaperSha256": "75feb6a5b56dfafc34787a8b42ba0492c472077ab081505617412f7f5d4e27ca",
-      "configSha256": "a6f503acea3489c9220577b84c0c12e11145e0202d539a55429f3861a3aa35ba",
-      "minimumSampleRegionContrast": {
-        "menu": 18.21,
-        "help": 1.31,
-        "branding": 19.57
-      },
-      "regionsBelow4_5": [
+        "menu",
         "help"
       ],
       "configuredReverseSelectionContrast": 21.0
     },
     {
       "slug": "whisky",
-      "resolution": "1920x1080",
-      "wallpaperSha256": "75feb6a5b56dfafc34787a8b42ba0492c472077ab081505617412f7f5d4e27ca",
-      "configSha256": "a6f503acea3489c9220577b84c0c12e11145e0202d539a55429f3861a3aa35ba",
+      "resolution": "1024x768",
+      "wallpaperSha256": "449cf316b5b86aec18bb286aacbc1a671934527641dded967569ed56336bd4fe",
+      "configSha256": "46ca603ce323d91d1f16123fc398097bb8f3f924ac37ecc027684d0f0edbcdae",
       "minimumSampleRegionContrast": {
-        "menu": 18.42,
-        "help": 19.57,
-        "branding": 19.57
+        "menu": 20.08,
+        "help": 20.08,
+        "branding": 20.08
+      },
+      "regionsBelow4_5": [],
+      "configuredReverseSelectionContrast": 21.0
+    },
+    {
+      "slug": "whisky",
+      "resolution": "1920x1080",
+      "wallpaperSha256": "449cf316b5b86aec18bb286aacbc1a671934527641dded967569ed56336bd4fe",
+      "configSha256": "6bce8ff20c40c63d586b0d01a97e64f47feb999dc930b7202553d1151892577f",
+      "minimumSampleRegionContrast": {
+        "menu": 20.08,
+        "help": 20.08,
+        "branding": 20.08
       },
       "regionsBelow4_5": [],
       "configuredReverseSelectionContrast": 21.0
@@ -568,7 +490,7 @@
       "slug": "batman_city",
       "resolution": "1024x768",
       "wallpaperSha256": "b898a5609d99e261b54227066e436809088fcfdd00582c9b9e4d0300cb7bf658",
-      "configSha256": "7821c9306328ca9a57517d1d2c4977e581f39f47b01fe087febfaa544cf84cda",
+      "configSha256": "28cbe646d3ca4a3052696a0bcb003af81c9d3e994db5609fc7bdf50954fa894b",
       "minimumSampleRegionContrast": {
         "menu": 1.0,
         "help": 1.0,
@@ -585,11 +507,11 @@
       "slug": "batman_city",
       "resolution": "1920x1080",
       "wallpaperSha256": "b898a5609d99e261b54227066e436809088fcfdd00582c9b9e4d0300cb7bf658",
-      "configSha256": "7821c9306328ca9a57517d1d2c4977e581f39f47b01fe087febfaa544cf84cda",
+      "configSha256": "1d7baa9d108443359ed0dd822ed730222b9a57f68f36347f78ba9a3c551da820",
       "minimumSampleRegionContrast": {
         "menu": 1.0,
         "help": 1.0,
-        "branding": 1.03
+        "branding": 1.0
       },
       "regionsBelow4_5": [
         "menu",
@@ -601,12 +523,12 @@
     {
       "slug": "thugs",
       "resolution": "1024x768",
-      "wallpaperSha256": "eb6e08570c453533772565f890ef44d8635aaf14a100b08a5dc35b8e8ab8b5d7",
-      "configSha256": "f2b17e64bcbe63af5a0f8f666c4031eec469d7da82dee82f161cc4d815510c7d",
+      "wallpaperSha256": "d0ba3b71a63bc9c9b67539394e5e00d8716ad83e6c6d6427e2698a3de052cd5f",
+      "configSha256": "fc9a27570340e4c1ea3b0d92c4fcd94f2dfed9c8d50be6fa3a937926bd52ea59",
       "minimumSampleRegionContrast": {
-        "menu": 10.75,
-        "help": 17.53,
-        "branding": 17.53
+        "menu": 17.38,
+        "help": 17.36,
+        "branding": 17.48
       },
       "regionsBelow4_5": [],
       "configuredReverseSelectionContrast": 21.0
@@ -614,12 +536,12 @@
     {
       "slug": "thugs",
       "resolution": "1920x1080",
-      "wallpaperSha256": "eb6e08570c453533772565f890ef44d8635aaf14a100b08a5dc35b8e8ab8b5d7",
-      "configSha256": "f2b17e64bcbe63af5a0f8f666c4031eec469d7da82dee82f161cc4d815510c7d",
+      "wallpaperSha256": "d0ba3b71a63bc9c9b67539394e5e00d8716ad83e6c6d6427e2698a3de052cd5f",
+      "configSha256": "3d7b1b065192ee82680d4d5ee28f2cdc432059ea9d172b8c2539d9c19911d8af",
       "minimumSampleRegionContrast": {
-        "menu": 11.14,
-        "help": 17.53,
-        "branding": 17.53
+        "menu": 17.31,
+        "help": 17.36,
+        "branding": 17.48
       },
       "regionsBelow4_5": [],
       "configuredReverseSelectionContrast": 21.0
@@ -628,7 +550,7 @@
       "slug": "blueprint",
       "resolution": "1024x768",
       "wallpaperSha256": "fc046157fb300ce396befbca8be726d4a4334d2dc86ef78f233ab2a47db493e6",
-      "configSha256": "5af7c860ac4685ba12196c5cca9cc3e10ac0a4f8f592f491368e085ac21e9541",
+      "configSha256": "7ab5f9f4536bf5fc2a9a668128cbfa79f68cb085c29ffd99779994a560960148",
       "minimumSampleRegionContrast": {
         "menu": 10.29,
         "help": 5.4,
@@ -641,11 +563,11 @@
       "slug": "blueprint",
       "resolution": "1920x1080",
       "wallpaperSha256": "fc046157fb300ce396befbca8be726d4a4334d2dc86ef78f233ab2a47db493e6",
-      "configSha256": "5af7c860ac4685ba12196c5cca9cc3e10ac0a4f8f592f491368e085ac21e9541",
+      "configSha256": "ac7996d0c03ac841758baf5dfa0f2ea77bb549998e08389b26c10e1318cb0cb5",
       "minimumSampleRegionContrast": {
         "menu": 10.29,
-        "help": 5.29,
-        "branding": 5.49
+        "help": 4.98,
+        "branding": 5.45
       },
       "regionsBelow4_5": [],
       "configuredReverseSelectionContrast": 21.0

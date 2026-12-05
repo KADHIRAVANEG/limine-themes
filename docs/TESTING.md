@@ -79,3 +79,19 @@ unselected-text/help contrast over raw artwork is recorded separately by
 between glyphs, so low minima identify review regions, not certified glyph-level
 failures. Static validation enforces the no-tint preference and checks configured
 reverse-selection colors; it no longer claims global 4.5:1 over arbitrary art.
+
+## Large-text and composition revision
+
+The 1080p capture uses theme.conf (2×2 native font scale, 32px text); 1024×768
+uses compact.conf (1×1, 16px text). Each capture records configFile and its hash,
+so a compact capture cannot be presented as evidence of the large preset.
+`generate-presets.py --check` gates freshness; installer tests exercise both
+presets, switching and restoration of the original configuration. GTK previews
+use zoom-to-fit so window chrome does not clip the bottom of the guest image.
+
+Contrast checks cover native-sized sample menu, help and branding rectangles
+using each preset's actual cell dimensions. Eighteen themes pass all sampled
+regions at 4.5:1; the three original superhero artworks remain owner-deferred
+and retain warnings. This is not glyph-level certification of arbitrary OS
+entry names. Celebrate’s bottle group is below the five-entry menu; very long
+lists may reach bottom artwork and need separate testing.

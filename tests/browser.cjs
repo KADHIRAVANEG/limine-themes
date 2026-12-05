@@ -13,6 +13,7 @@ const {launch,repo}=require('../tools/browser.cjs');
   const url=process.env.PREVIEW_URL||pathToFileURL(path.join(repo,'index.html')).href;
   await page.goto(url);await page.waitForFunction(()=>state.themes.length===21);
   check(await page.locator('.card').count(),21,'all cards');
+  check(await page.evaluate(()=>state.themes.every(t=>t.config.term_font_scale==='2x2'&&t.compactConfig.term_font_scale==='1x1')),true,'large and compact native fonts');
   check(await page.evaluate(()=>state.themes.every(t=>t.config.term_background.startsWith('ff'))),true,'all native terminals untinted');
   check(await page.locator('.card .actual-screen svg > rect').evaluateAll(rects=>rects.every(rect=>rect.getAttribute('opacity')==='0')),true,'all previews untinted');
   await page.getByLabel('Find a theme').fill('no-such-theme');
@@ -54,7 +55,10 @@ const {launch,repo}=require('../tools/browser.cjs');
   await page.keyboard.press('ArrowDown');check(await page.evaluate(()=>simulatorState.selected),0,'wrap');
   await page.locator('#btn-copy-cmd').focus();await page.keyboard.press('Enter');
   check(await page.evaluate(()=>simulatorState.isBooted),false,'copy Enter scoped');
+  check(await page.locator('#sim-screen-container svg g[font-size]').first().getAttribute('font-size'),'32','full-HD 32-pixel menu text');
   await page.getByLabel('Limine preview resolution').selectOption('1024x768');
+  check(await page.locator('#sim-screen-container svg g[font-size]').first().getAttribute('font-size'),'16','compact 16-pixel menu text');
+  assert.match(await page.locator('[data-field=cmd]').textContent(),/--resolution 1024x768/);checks++;
   check(await page.locator('#sim-screen-container svg').getAttribute('viewBox'),'0 0 1024 768','resolution');
   await page.getByRole('group',{name:'Preview boot entries'}).getByRole('button').nth(2).click();
   check(await page.getByRole('group',{name:'Preview boot entries'}).getByRole('button').nth(2).getAttribute('aria-pressed'),'true','accessible selection');
@@ -92,6 +96,7 @@ const {launch,repo}=require('../tools/browser.cjs');
   await page.locator('#hero-theme-preview img').evaluate(img=>img.decode());
   await page.evaluate(()=>document.fonts.ready);
   const captureArt=async()=>{
+   await page.evaluate(()=>window.scrollTo({left:0,top:0,behavior:'instant'}));
    const box=await page.locator('#hero-theme-preview .actual-screen').boundingBox();
    return page.screenshot({clip:{x:box.x+3,y:box.y+3,width:box.width-6,height:box.height-6}});
   };
@@ -99,6 +104,7 @@ const {launch,repo}=require('../tools/browser.cjs');
   await page.getByRole('button',{name:'Switch to dark mode'}).click();
   check(await page.evaluate(()=>getComputedStyle(document.body).backgroundColor),'rgb(36, 36, 36)','neutral dark');
   const artDark=await captureArt();
+  if(Buffer.compare(artLight,artDark)!==0){fs.writeFileSync(path.join(repo,'artifacts/mode-light-debug.png'),artLight);fs.writeFileSync(path.join(repo,'artifacts/mode-dark-debug.png'),artDark);}
   check(Buffer.compare(artLight,artDark),0,'artwork unchanged');
   await page.reload();check(await page.locator('html').getAttribute('data-color-mode'),'dark','mode persisted');
   for(const width of [1440,768,390,320]){

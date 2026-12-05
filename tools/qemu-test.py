@@ -47,7 +47,9 @@ def capture(slug, resolution, firmware, entries=5, interactive=False):
         boot.mkdir(parents=True)
         shutil.copyfile(VENDOR / 'BOOTX64.EFI', boot / 'BOOTX64.EFI')
         shutil.copytree(ROOT / 'themes' / slug, media / 'limine-themes' / slug)
-        config = (ROOT / 'themes' / slug / 'theme.conf').read_text()
+        preset='compact.conf' if resolution=='1024x768' else 'theme.conf'
+        config_file=ROOT/'themes'/slug/preset
+        config = config_file.read_text()
         config += f'\ntimeout: no\ninterface_resolution: {resolution}\n'
         names = ['Arch Linux', 'Advanced options', 'Ubuntu 24.04 LTS', 'Windows Boot Manager', 'UEFI Firmware']
         for index in range(entries):
@@ -76,7 +78,7 @@ def capture(slug, resolution, firmware, entries=5, interactive=False):
             log.write(result.stderr)
             log.flush()
             if interactive:
-                cmd[cmd.index('-display')+1]='gtk'
+                cmd[cmd.index('-display')+1]='gtk,zoom-to-fit=on'
                 cmd += ['-name',f'Limine preview: {slug} - {firmware} - {resolution}']
             process = subprocess.Popen(cmd, stdout=log, stderr=log)
             try:
@@ -122,7 +124,7 @@ def capture(slug, resolution, firmware, entries=5, interactive=False):
                             difference = ImageChops.difference(original.convert('RGB'),changed.convert('RGB'))
                             assert difference.getbbox(), f'{key}: no selection change'
                             changed.save(output / f'{key}-selected.png')
-                result = {'slug':slug,'firmware':firmware,'resolution':resolution,'entries':entries,'status':'captured','visualReview':False,'configSha256':hashlib.sha256((ROOT/'themes'/slug/'theme.conf').read_bytes()).hexdigest(),'screenshot':f'artifacts/qemu/{key}.png','sha256':hashlib.sha256((output/f'{key}.png').read_bytes()).hexdigest()}
+                result = {'slug':slug,'firmware':firmware,'resolution':resolution,'entries':entries,'status':'captured','visualReview':False,'configFile':f'themes/{slug}/{preset}','configSha256':hashlib.sha256(config_file.read_bytes()).hexdigest(),'screenshot':f'artifacts/qemu/{key}.png','sha256':hashlib.sha256((output/f'{key}.png').read_bytes()).hexdigest()}
                 print(key, 'captured', flush=True)
                 return result
             finally:

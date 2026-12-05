@@ -33,3 +33,12 @@ The prompt and tool are recorded in blueprint-image-prompt.txt. This derived ass
 is identified separately and does not inherit an invented standard artwork license.
 Gas Station, Street and Omnitrix now select clean original artwork; previous UI
 variants are preserved unchanged for provenance.
+
+Sixteen additional native subject-placement variants were generated with the
+built-in imagegen tool for the owner-requested left/right/bottom compositions.
+Every original background remains unchanged alongside native-wallpaper.png.
+Exact prompts, output paths and positions are in native-artwork-prompts.json.
+These AI-assisted adaptations are separately identified in each package's
+CREDITS.txt and themes.json; no standard artwork license is invented.
+The Spider-Man and two Batman edits were rejected by the image tool, and the
+owner chose to retain those three originals unchanged rather than use a script.

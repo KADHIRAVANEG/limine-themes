@@ -24,5 +24,6 @@
     "local review server; commits on feature branch only"
   ],
   "collectionRevision": "Owner removed 11 design-heavy themes; retained Blueprint as centered exception. Active count 21.",
-  "appearanceRevision": "Owner explicitly requests no tint on any theme; all terminal backgrounds fully transparent. Contrast over detailed artwork must be reported, not hidden by reintroducing a wash."
+  "appearanceRevision": "Owner explicitly requests no tint on any theme; all terminal backgrounds fully transparent. Contrast over detailed artwork must be reported, not hidden by reintroducing a wash.",
+  "compositionRevision": "Owner requested per-image left/right/bottom subject placement; Celebrate bottles centered below boot menu. Full-HD native text doubled to 32 pixels; 1024x768 remains 16 pixels. Three rejected superhero edits deferred by explicit owner choice."
 }

@@ -10,7 +10,8 @@ function parseConfig(text) {
   }));
 }
 function actualPreviewHtml(theme, selected = theme.menu.selected, resolution = '1920x1080', lazy = false) {
-  const c = theme.config, [width,height] = resolution.split('x').map(Number);
+  const [width,height] = resolution.split('x').map(Number);
+  const c=width<1440?theme.compactConfig:theme.config;
   const margin = Number(c.term_margin), [sx,sy] = c.term_font_scale.split('x').map(Number);
   const cw = (8+Number(c.term_font_spacing))*sx, ch = 16*sy;
   const cols = Math.floor((width-2*margin)/cw), rows = Math.floor((height-2*margin)/ch);
@@ -71,6 +72,14 @@ function triggerSimulatorBoot() {
   $('#sim-boot-overlay').hidden = false;
   $('#btn-reboot-sim').focus();
 }
+function updatePresetDetails() {
+  const theme=simulatorState.theme;
+  if (!theme) return;
+  const compact=state.resolution==='1024x768';
+  $('[data-field=cmd]').textContent=`sudo ./install.sh --resolution ${state.resolution} ${theme.slug}`;
+  $('[data-field=config-title]').textContent=compact?'compact.conf':'theme.conf';
+  $('[data-field=theme-txt]').textContent=compact?theme.compactConfigText:theme.configText;
+}
 function openModal(slug) {
   const theme = state.themes.find(t=>t.slug===slug);
   if (!theme) return;
@@ -81,10 +90,10 @@ function openModal(slug) {
   $('[data-field=layout]',modal).textContent = theme.layoutLabel;
   $('[data-field=tagline]',modal).textContent = theme.tagline+' Adapted from grub-themes: native terminal menu replaces positioned widgets and custom GRUB fonts.';
   $('[data-field=cmd]',modal).textContent = `sudo ./install.sh ${theme.slug}`;
-  $('[data-field=theme-txt]',modal).textContent = theme.configText;
+  updatePresetDetails();
   const runs = theme.testing.runs;
   $('#theme-evidence').textContent = runs.length ? `${runs.length} native QEMU capture pairs recorded. ${runs.filter(r=>r.visualReview).length} visually reviewed. Menu evidence does not certify an OS boot. See docs/qemu-results.json.` : 'No QEMU evidence recorded yet. Browser rendering is an approximation.';
-  $('#theme-attribution').textContent = 'Artwork: KADHIRAVANEG, owner-confirmed. No separate standard artwork license specified. Native font: Limine built-in 8×16; license included in each package.';
+  $('#theme-attribution').textContent = 'Original artwork: KADHIRAVANEG, owner-confirmed. No separate standard artwork license specified. '+(theme.attribution.adaptation?'Native composition: AI-assisted; original preserved unchanged. ':'')+'Native font: Limine built-in 8×16; license included in each package.';
   $('[data-field=preview]',modal).innerHTML = `<div id="sim-viewport" class="actual-preview-wrap simulator-wrap" tabindex="0" role="region" aria-label="Interactive Limine simulator"><button id="btn-exit-sim" class="sim-exit-fullscreen-btn">Exit fullscreen (Esc)</button><div id="sim-screen-container"></div><div id="sim-accessible-menu" class="sim-entry-controls" role="group" aria-label="Preview boot entries"></div><p class="sr-only" id="sim-selection-status" aria-live="polite"></p><div class="boot-screen-overlay" id="sim-boot-overlay" hidden><div class="boot-terminal"><p id="boot-terminal-entry" role="status"></p><button class="btn" id="btn-reboot-sim">Reset simulation</button></div></div></div>`;
   updateSimulatorScreen();
   if (!modal.open) modal.showModal();
@@ -137,7 +146,7 @@ function wireModal() {
     $('#btn-fullscreen-drive').textContent=document.fullscreenElement?'Exit fullscreen (F)':'Fullscreen (F)';
   });
   $('#btn-fullscreen-drive').onclick = toggleFullscreenSimulator;
-  $('#preview-resolution').onchange = event=>{state.resolution=event.target.value;updateSimulatorScreen();};
+  $('#preview-resolution').onchange = event=>{state.resolution=event.target.value;updateSimulatorScreen();updatePresetDetails();};
   $('#btn-copy-cmd').onclick = async event=>{
     const text = $('[data-field=cmd]').textContent;
     try {
@@ -162,7 +171,7 @@ function wireColorMode() {
   try {
     if (!Array.isArray(window.LIMINE_THEME_CATALOG)) throw Error('Catalog unavailable. Run npm run catalog and reload.');
     state.themes=window.LIMINE_THEME_CATALOG;
-    for (const theme of state.themes) theme.config=parseConfig(theme.configText);
+    for (const theme of state.themes) {theme.config=parseConfig(theme.configText);theme.compactConfig=parseConfig(theme.compactConfigText);}
     renderTags();renderGrid();renderFeaturedTheme();scheduleHeroRotation();
     $('#cta-count').textContent=`Explore ${state.themes.length}`;
     $('#tags').onclick=e=>{const button=e.target.closest('[data-tag]');if(button){state.filter=button.dataset.tag;renderTags();renderGrid();}};

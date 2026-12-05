@@ -9,10 +9,8 @@ parser=argparse.ArgumentParser(description=__doc__)
 parser.add_argument('reference',type=Path)
 args=parser.parse_args()
 for theme in json.loads((ROOT/'themes.json').read_text()):
-    # Blueprint's active wallpaper is a separate native adaptation.
-    paths=[theme.get('originalBackground',theme['background'])]
-    if theme['slug']!='blueprint':
-        paths.append(theme['background'])
+    # Check every retained original bitmap, including prior clean/UI variants.
+    paths=[str(p.relative_to(ROOT)) for p in (ROOT/'themes'/theme['slug']).glob('background*') if p.is_file()]
     for name in set(paths):
         path=ROOT/name
         assert path.read_bytes()==(args.reference/theme['slug']/path.name).read_bytes(),name

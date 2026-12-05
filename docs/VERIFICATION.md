@@ -1,45 +1,48 @@
 # Local verification — 2026-12-05
 
-VERDICT: PASS
+VERDICT: PASS — functional checks, with the three deferred artwork issues below.
 
-- `npm test`: 21 native packages validated; current catalog; two manifest tests
-  including 11 rejected mutations; 22 isolated installer tests passed.
-- `npm run test:browser`: 109 assertions passed using installed Brave/Chromium via
-  Playwright 1.58.2. Default file:// and staged-site HTTP runs both passed.
-- `python3 tools/verify-qemu.py`: 88 native framebuffer/changed-selection pairs
-  passed at exact requested dimensions (84 collection, four 70-entry scrolling).
-  Limine 10.8.5; QEMU 11.1.4; BIOS/UEFI; 1920×1080 and 1024×768.
-- All four contact sheets inspected; hash-bound full-size reviews recorded.
-  Capture is separate from review. Full evidence index: `qemu-results.json`.
-- 42 complete browser menu PNGs exported, with dimensions checked: every theme
-  at 1920×1080 and 1024×768. Exports include live text and selection, not just
-  background images. Files remain locally in `artifacts/snapshots/`.
-- `npm run build`: validated allowlisted static site at `artifacts/site/`.
-  Installer, tests, VM media, repository history and dependencies excluded.
-- ShellCheck passed for all three shell entry points; Bash/Node syntax checks,
-  Python compile checks and `git diff --check` passed. All three workflow YAML
-  files parsed. `npm audit --audit-level=high`: zero vulnerabilities.
-- All 21 preserved original artwork files compared byte-for-byte with local grub-themes. Reference
-  Git status remained clean. No real installer operation or host bootloader write.
+- `npm test`: 21 packages and both native presets validated; compact preset and
+  catalog freshness checked; two manifest tests (11 rejected mutations) and
+  23 isolated installer tests passed. Preset switching/restoration is covered.
+- Browser: 113 assertions passed using Playwright 1.58.2 with installed Brave,
+  against file:// and the staged site over HTTP. Native 32px/16px source presets,
+  matching install commands, no tint, navigation, fullscreen, slideshow, mode
+  persistence, unchanged artwork pixels and responsive layouts are checked.
+- QEMU: 88 framebuffer/changed-selection pairs passed with exact dimensions:
+  84 collection pairs plus four 70-entry scrolling pairs. Limine 10.8.5,
+  QEMU 11.1.4, BIOS/UEFI, TCG/std VGA, no host disks or networking.
+- `theme.conf` requests 1920×1080 with 2×2 scaling (32px); generated compact.conf
+  requests 1024×768 with 1×1 (16px). Each native capture records its preset path
+  and config hash; the large preset is not silently claimed to fit 1024×768.
+- All four contact sheets reviewed as overviews. Full-size Celebrate and Miku
+  BIOS 1920×1080 captures inspected: larger menus, clear center and header,
+  Celebrate bottles/caption below the menu, Miku silhouette on the left.
+  Captured evidence and visual findings are separated in qemu-results.json and
+  visual-review.json. Interactive Celebrate QEMU uses GTK zoom-to-fit to keep
+  window chrome from clipping the guest image.
+- 42 complete browser menu PNGs exported at the exact two native dimensions,
+  including text, selection, artwork and help. Local artifacts/snapshots contains
+  the files; they are not labeled pixel-identical QEMU output.
+- Contrast: all menu/help/branding sample regions pass 4.5:1 on 18 themes at both
+  resolutions. Six combinations on three owner-deferred original artworks remain
+  flagged. Unexpected regressions outside those three fail the report check.
+  This conservative rectangle sampling is not glyph-level OS-boot certification.
+- All retained original background bitmaps compared byte-for-byte with the local
+  read-only grub-themes reference. The Spider-Man and two Batman originals also
+  match their prior Git versions. Sixteen new subject-placement adaptations are
+  separate native-wallpaper.png files; Blueprint's prior adaptation remains.
+- Static site build passed. ShellCheck, Bash/Node syntax, Python compilation and
+  git diff whitespace checks passed. VM media, caches and test artifacts stay
+  ignored. No real installer operation, host bootloader write, push or publication.
 
-Website: http://127.0.0.1:8000/ (local server, not published). Desktop/mobile
-screenshots retained at `artifacts/website-desktop.png` and `artifacts/website-mobile.png`.
-The local browser was opened for review.
+Known limits: Spider-Man (spider), Gotham Signal (batman_signal), and Dark City
+(batman_city) were kept unchanged by the owner's explicit choice after the image
+tool rejected their repositioning edits. Their overlap/contrast warnings remain.
+Long or nested real entry lists need composition review; Celebrate's bottom
+artwork is arranged for the five sample entries. If firmware falls back below
+1080p, font scale will not adapt automatically: install the compact preset.
+Real installed OS boot, physical hardware display and hosted CI are untested.
 
-Limits: browser glyphs/rounding and firmware help remain approximate; built-in
-8×16 text is compact at 1080p. Blueprint’s transparent layout is checked for
-five sample entries; longer lists need separate composition review.
-No installed OS boot, physical hardware display, real installation, or hosted CI
-run is certified. Rollback tests cover process-level failures, not power loss.
-
-No-tint revision: all 21 configurations use `ff` terminal transparency. Contrast
-is now measured over the artwork in contrast-results.json, with low regions
-reported explicitly rather than claiming that a transparent terminal guarantees
-4.5:1 everywhere. Interactive GTK QEMU was opened for Afterlife at 1024×768;
-the user supplied a screenshot confirming the actual displayed native menu.
-
-Visual limitation confirmed in the current full-size QEMU capture: Miku's white
-text disappears over its white silhouette. Contact-sheet review also identifies
-other bright/busy regions needing entry-specific composition work. These are
-known readability issues; the functional/static pass is not a readability pass.
-The owner explicitly requested no tint, and none was reintroduced.
+Website: http://127.0.0.1:8000/ (local only). Full prompt records for the built-in
+imagegen adaptations are in native-artwork-prompts.json; originals remain intact.
