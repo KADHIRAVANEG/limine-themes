@@ -1,0 +1,1883 @@
+[
+  {
+    "slug": "miku",
+    "title": "Miku",
+    "tagline": "Holographic centered panel with vocaloid cyan glow.",
+    "background": "./miku/background.png",
+    "palette": [
+      "#0a0a1a",
+      "#86f6ff",
+      "#00f0ff",
+      "#cfefff"
+    ],
+    "tags": [
+      "anime",
+      "neon",
+      "illustration"
+    ],
+    "menu": {
+      "title": "01 / miku.boot",
+      "timeout": "auto \u00b7 5s",
+      "entries": [
+        "CachyOS Linux",
+        "Advanced options",
+        "Windows Boot Manager",
+        "UEFI Firmware",
+        "Snapshots"
+      ],
+      "selected": 0
+    },
+    "attribution": {
+      "artwork": {
+        "status": "owner-confirmed",
+        "author": "KADHIRAVANEG",
+        "source": "Repository owner confirmation during project review, 2026-12-05",
+        "license": "Included in this project with the repository owner\u2019s permission; no separate standard artwork license specified.",
+        "note": "Artwork credited to KADHIRAVANEG, based on the repository owner\u2019s confirmation on 2026-12-05."
+      },
+      "fonts": {
+        "status": "verified",
+        "note": "Font-family licenses documented and notices bundled: Major Mono Display. Historical PF2 conversion ancestry is not independently verified.",
+        "source": "https://github.com/google/fonts",
+        "license": "OFL-1.1",
+        "files": [
+          {
+            "file": "miku/fonts/MajorMono-14.pf2",
+            "family": "Major Mono Display",
+            "license": "OFL-1.1",
+            "notice": "miku/fonts/licenses/MajorMono-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/majormonodisplay/OFL.txt"
+          },
+          {
+            "file": "miku/fonts/MajorMono-18.pf2",
+            "family": "Major Mono Display",
+            "license": "OFL-1.1",
+            "notice": "miku/fonts/licenses/MajorMono-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/majormonodisplay/OFL.txt"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "penguin",
+    "title": "Penguin",
+    "tagline": "ASCII Tux terminal \u2014 classic GNU/Linux feel.",
+    "background": "./penguin/background.png",
+    "palette": [
+      "#101418",
+      "#ffb86b",
+      "#ff7a18",
+      "#dddddd"
+    ],
+    "tags": [
+      "tux",
+      "classic",
+      "terminal"
+    ],
+    "menu": {
+      "title": "tux@grub:~$",
+      "timeout": "10s",
+      "entries": [
+        "CachyOS Linux",
+        "Advanced options",
+        "Windows Boot Manager",
+        "UEFI Firmware",
+        "Snapshots"
+      ],
+      "selected": 0
+    },
+    "attribution": {
+      "artwork": {
+        "status": "owner-confirmed",
+        "author": "KADHIRAVANEG",
+        "source": "Repository owner confirmation during project review, 2026-12-05",
+        "license": "Included in this project with the repository owner\u2019s permission; no separate standard artwork license specified.",
+        "note": "Artwork credited to KADHIRAVANEG, based on the repository owner\u2019s confirmation on 2026-12-05."
+      },
+      "fonts": {
+        "status": "verified",
+        "note": "Font-family licenses documented and notices bundled: IBM Plex Mono. Historical PF2 conversion ancestry is not independently verified.",
+        "source": "https://github.com/google/fonts",
+        "license": "OFL-1.1",
+        "files": [
+          {
+            "file": "penguin/fonts/IBMPlex-18.pf2",
+            "family": "IBM Plex Mono",
+            "license": "OFL-1.1",
+            "notice": "penguin/fonts/licenses/IBMPlexMono-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/ibmplexmono/OFL.txt"
+          },
+          {
+            "file": "penguin/fonts/IBMPlex-24.pf2",
+            "family": "IBM Plex Mono",
+            "license": "OFL-1.1",
+            "notice": "penguin/fonts/licenses/IBMPlexMono-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/ibmplexmono/OFL.txt"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "nes",
+    "title": "NES",
+    "tagline": "8-bit cartridge select screen. PRESS START.",
+    "background": "./nes/background.jpg",
+    "palette": [
+      "#000000",
+      "#fff200",
+      "#ff2e2e",
+      "#ffffff"
+    ],
+    "tags": [
+      "8bit",
+      "retro",
+      "pixel",
+      "gaming"
+    ],
+    "menu": {
+      "title": "\u25bc SELECT GAME \u25bc",
+      "timeout": "P1 PRESS START",
+      "entries": [
+        "CachyOS Linux",
+        "Advanced options",
+        "Windows Boot Manager",
+        "UEFI Firmware"
+      ],
+      "selected": 0
+    },
+    "attribution": {
+      "artwork": {
+        "status": "owner-confirmed",
+        "author": "KADHIRAVANEG",
+        "source": "Repository owner confirmation during project review, 2026-12-05",
+        "license": "Included in this project with the repository owner\u2019s permission; no separate standard artwork license specified.",
+        "note": "Artwork credited to KADHIRAVANEG, based on the repository owner\u2019s confirmation on 2026-12-05."
+      },
+      "fonts": {
+        "status": "verified",
+        "note": "Font-family licenses documented and notices bundled: Press Start 2P. Historical PF2 conversion ancestry is not independently verified.",
+        "source": "https://github.com/google/fonts",
+        "license": "OFL-1.1",
+        "files": [
+          {
+            "file": "nes/fonts/PressStart-16.pf2",
+            "family": "Press Start 2P",
+            "license": "OFL-1.1",
+            "notice": "nes/fonts/licenses/PressStart2P-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/pressstart2p/OFL.txt"
+          },
+          {
+            "file": "nes/fonts/PressStart-24.pf2",
+            "family": "Press Start 2P",
+            "license": "OFL-1.1",
+            "notice": "nes/fonts/licenses/PressStart2P-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/pressstart2p/OFL.txt"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "nimbus",
+    "title": "Nimbus",
+    "tagline": "Soft sky with clean bottom menu and companion rEFInd horizontal dock.",
+    "background": "./nimbus/background.png",
+    "palette": [
+      "#1a2438",
+      "#cfe1ff",
+      "#ffffff",
+      "#9fbce6"
+    ],
+    "tags": [
+      "ambient",
+      "cozy",
+      "minimal",
+      "horizontal",
+      "maintenance"
+    ],
+    "menu": {
+      "title": "boot \u00b7 nimbus",
+      "timeout": "8s",
+      "entries": [
+        "NixOS",
+        "Rollback",
+        "Win 11",
+        "Firmware"
+      ],
+      "selected": 0
+    },
+    "attribution": {
+      "artwork": {
+        "status": "owner-confirmed",
+        "author": "KADHIRAVANEG",
+        "source": "Repository owner confirmation during project review, 2026-12-05",
+        "license": "Included in this project with the repository owner\u2019s permission; no separate standard artwork license specified.",
+        "note": "Artwork credited to KADHIRAVANEG, based on the repository owner\u2019s confirmation on 2026-12-05."
+      },
+      "fonts": {
+        "status": "verified",
+        "note": "Font-family licenses documented and notices bundled: Space Grotesk. Historical PF2 conversion ancestry is not independently verified.",
+        "source": "https://github.com/google/fonts",
+        "license": "OFL-1.1",
+        "files": [
+          {
+            "file": "nimbus/fonts/SpaceGrotesk-24.pf2",
+            "family": "Space Grotesk",
+            "license": "OFL-1.1",
+            "notice": "nimbus/fonts/licenses/SpaceGrotesk-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/spacegrotesk/OFL.txt"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "street",
+    "title": "Street",
+    "tagline": "Cyberpunk right-rail terminal with magenta glitch.",
+    "background": "./street/background_ui.png",
+    "palette": [
+      "#0b0218",
+      "#ff3df0",
+      "#00ffd5",
+      "#f0d2ff"
+    ],
+    "tags": [
+      "cyberpunk",
+      "neon",
+      "lofi"
+    ],
+    "menu": {
+      "title": "// runtime.select",
+      "timeout": "T-03",
+      "entries": [
+        "CachyOS Linux",
+        "Advanced options",
+        "Windows Boot Manager",
+        "UEFI Firmware"
+      ],
+      "selected": 0
+    },
+    "attribution": {
+      "artwork": {
+        "status": "owner-confirmed",
+        "author": "KADHIRAVANEG",
+        "source": "Repository owner confirmation during project review, 2026-12-05",
+        "license": "Included in this project with the repository owner\u2019s permission; no separate standard artwork license specified.",
+        "note": "Artwork credited to KADHIRAVANEG, based on the repository owner\u2019s confirmation on 2026-12-05."
+      },
+      "fonts": {
+        "status": "verified",
+        "note": "Font-family licenses documented and notices bundled: Share Tech Mono. Historical PF2 conversion ancestry is not independently verified.",
+        "source": "https://github.com/google/fonts",
+        "license": "OFL-1.1",
+        "files": [
+          {
+            "file": "street/fonts/ShareTech-18.pf2",
+            "family": "Share Tech Mono",
+            "license": "OFL-1.1",
+            "notice": "street/fonts/licenses/ShareTechMono-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/sharetechmono/OFL.txt"
+          },
+          {
+            "file": "street/fonts/ShareTech-24.pf2",
+            "family": "Share Tech Mono",
+            "license": "OFL-1.1",
+            "notice": "street/fonts/licenses/ShareTechMono-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/sharetechmono/OFL.txt"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "gas_station",
+    "title": "Gas Station",
+    "tagline": "Retro pump display \u2014 select your fuel and roll (companion rEFInd dock available).",
+    "background": "./gas_station/background_ui.png",
+    "palette": [
+      "#2a1408",
+      "#ffb86b",
+      "#ff7a18",
+      "#ffe2c2"
+    ],
+    "tags": [
+      "ambient",
+      "lofi",
+      "cozy",
+      "horizontal",
+      "maintenance"
+    ],
+    "menu": {
+      "title": "PUMP 04 \u00b7 SELECT FUEL",
+      "timeout": "auto in 7s",
+      "entries": [
+        "Arch",
+        "Fedora",
+        "Windows",
+        "BIOS"
+      ],
+      "selected": 0
+    },
+    "attribution": {
+      "artwork": {
+        "status": "owner-confirmed",
+        "author": "KADHIRAVANEG",
+        "source": "Repository owner confirmation during project review, 2026-12-05",
+        "license": "Included in this project with the repository owner\u2019s permission; no separate standard artwork license specified.",
+        "note": "Artwork credited to KADHIRAVANEG, based on the repository owner\u2019s confirmation on 2026-12-05."
+      },
+      "fonts": {
+        "status": "verified",
+        "note": "Font-family licenses documented and notices bundled: DotGothic16. Historical PF2 conversion ancestry is not independently verified.",
+        "source": "https://github.com/google/fonts",
+        "license": "OFL-1.1",
+        "files": [
+          {
+            "file": "gas_station/fonts/DotGothic-24.pf2",
+            "family": "DotGothic16",
+            "license": "OFL-1.1",
+            "notice": "gas_station/fonts/licenses/DotGothic16-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/dotgothic16/OFL.txt"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "bmw",
+    "title": "BMW",
+    "tagline": "Cinematic automotive HUD \u2014 telemetry strip with throttle bars.",
+    "background": "./bmw/background.jpg",
+    "palette": [
+      "#03060c",
+      "#0095ff",
+      "#ffffff",
+      "#9fc6ff"
+    ],
+    "tags": [
+      "automotive",
+      "cinematic",
+      "hud"
+    ],
+    "menu": {
+      "title": "M:// IGNITION SEQUENCE",
+      "timeout": "GEAR \u25b2 04",
+      "entries": [
+        "CachyOS Linux",
+        "Advanced options",
+        "Windows Boot Manager",
+        "UEFI Firmware"
+      ],
+      "selected": 0
+    },
+    "attribution": {
+      "artwork": {
+        "status": "owner-confirmed",
+        "author": "KADHIRAVANEG",
+        "source": "Repository owner confirmation during project review, 2026-12-05",
+        "license": "Included in this project with the repository owner\u2019s permission; no separate standard artwork license specified.",
+        "note": "Artwork credited to KADHIRAVANEG, based on the repository owner\u2019s confirmation on 2026-12-05."
+      },
+      "fonts": {
+        "status": "verified",
+        "note": "Font-family licenses documented and notices bundled: Orbitron. Historical PF2 conversion ancestry is not independently verified.",
+        "source": "https://github.com/google/fonts",
+        "license": "OFL-1.1",
+        "files": [
+          {
+            "file": "bmw/fonts/Orbitron-20.pf2",
+            "family": "Orbitron",
+            "license": "OFL-1.1",
+            "notice": "bmw/fonts/licenses/Orbitron-Bold-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/orbitron/OFL.txt"
+          },
+          {
+            "file": "bmw/fonts/Orbitron-28.pf2",
+            "family": "Orbitron",
+            "license": "OFL-1.1",
+            "notice": "bmw/fonts/licenses/Orbitron-Bold-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/orbitron/OFL.txt"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "celebrate",
+    "title": "Celebrate",
+    "tagline": "Hand-drawn catalog framing a clean selection menu (companion rEFInd dock available).",
+    "background": "./celebrate/background.jpg",
+    "palette": [
+      "#d6d3cb",
+      "#1a1a1a",
+      "#5a5a5a",
+      "#ffffff"
+    ],
+    "tags": [
+      "minimal",
+      "illustration",
+      "editorial",
+      "light",
+      "horizontal",
+      "maintenance"
+    ],
+    "menu": {
+      "title": "CELEBRATE  \u00b7  DIVERSITY",
+      "timeout": "no rush",
+      "entries": [
+        "TEQUILA \u2014 Arch",
+        "VODKA \u2014 Debian",
+        "WHISKEY \u2014 Fedora",
+        "RUM \u2014 Windows",
+        "GIN \u2014 UEFI"
+      ],
+      "selected": 2
+    },
+    "attribution": {
+      "artwork": {
+        "status": "owner-confirmed",
+        "author": "KADHIRAVANEG",
+        "source": "Repository owner confirmation during project review, 2026-12-05",
+        "license": "Included in this project with the repository owner\u2019s permission; no separate standard artwork license specified.",
+        "note": "Artwork credited to KADHIRAVANEG, based on the repository owner\u2019s confirmation on 2026-12-05."
+      },
+      "fonts": {
+        "status": "verified",
+        "note": "Font-family licenses documented and notices bundled: Cinzel. Historical PF2 conversion ancestry is not independently verified.",
+        "source": "https://github.com/google/fonts",
+        "license": "OFL-1.1",
+        "files": [
+          {
+            "file": "celebrate/fonts/Cinzel-24.pf2",
+            "family": "Cinzel",
+            "license": "OFL-1.1",
+            "notice": "celebrate/fonts/licenses/Cinzel-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/cinzel/OFL.txt"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "ben",
+    "title": "Omnitrix",
+    "tagline": "Omnitrix artwork framing alien form selector (companion rEFInd dock available).",
+    "background": "./ben/background_ui.png",
+    "palette": [
+      "#0a3a55",
+      "#7cff3a",
+      "#000000",
+      "#caffaa"
+    ],
+    "tags": [
+      "cartoon",
+      "neon",
+      "gaming",
+      "circular",
+      "horizontal",
+      "maintenance"
+    ],
+    "menu": {
+      "title": "OMNITRIX // SELECT FORM",
+      "timeout": "T-10s",
+      "entries": [
+        "XLR8 \u00b7 Arch",
+        "HEATBLAST \u00b7 Fedora",
+        "DIAMONDHEAD \u00b7 Win",
+        "GHOSTFREAK \u00b7 BIOS"
+      ],
+      "selected": 0
+    },
+    "attribution": {
+      "artwork": {
+        "status": "owner-confirmed",
+        "author": "KADHIRAVANEG",
+        "source": "Repository owner confirmation during project review, 2026-12-05",
+        "license": "Included in this project with the repository owner\u2019s permission; no separate standard artwork license specified.",
+        "note": "Artwork credited to KADHIRAVANEG, based on the repository owner\u2019s confirmation on 2026-12-05."
+      },
+      "fonts": {
+        "status": "verified",
+        "note": "Font-family licenses documented and notices bundled: VT323. Historical PF2 conversion ancestry is not independently verified.",
+        "source": "https://github.com/google/fonts",
+        "license": "OFL-1.1",
+        "files": [
+          {
+            "file": "ben/fonts/VT323-28.pf2",
+            "family": "VT323",
+            "license": "OFL-1.1",
+            "notice": "ben/fonts/licenses/VT323-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/vt323/OFL.txt"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "noir",
+    "title": "Noir",
+    "tagline": "Spider-Noir comic panel \u2014 halftone rain, hard-boiled menu.",
+    "background": "./noir/background.jpg",
+    "palette": [
+      "#000000",
+      "#ffffff",
+      "#8a8a8a",
+      "#c8c8c8"
+    ],
+    "tags": [
+      "noir",
+      "comic",
+      "monochrome",
+      "editorial"
+    ],
+    "menu": {
+      "title": "CHAPTER I \u00b7 THE BOOT",
+      "timeout": "MIDNIGHT 00:00",
+      "entries": [
+        "CachyOS Linux",
+        "Advanced options",
+        "Windows Boot Manager",
+        "UEFI Firmware"
+      ],
+      "selected": 0
+    },
+    "attribution": {
+      "artwork": {
+        "status": "owner-confirmed",
+        "author": "KADHIRAVANEG",
+        "source": "Repository owner confirmation during project review, 2026-12-05",
+        "license": "Included in this project with the repository owner\u2019s permission; no separate standard artwork license specified.",
+        "note": "Artwork credited to KADHIRAVANEG, based on the repository owner\u2019s confirmation on 2026-12-05."
+      },
+      "fonts": {
+        "status": "verified",
+        "note": "Font-family licenses documented and notices bundled: Archivo Black. Historical PF2 conversion ancestry is not independently verified.",
+        "source": "https://github.com/google/fonts",
+        "license": "OFL-1.1",
+        "files": [
+          {
+            "file": "noir/fonts/ArchivoBlack-24.pf2",
+            "family": "Archivo Black",
+            "license": "OFL-1.1",
+            "notice": "noir/fonts/licenses/ArchivoBlack-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/archivoblack/OFL.txt"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "motorcycle",
+    "title": "Road King",
+    "tagline": "Custom motorcycle with a restrained road-ready selector.",
+    "background": "./motorcycle/background.jpg",
+    "palette": [
+      "#101018",
+      "#a01222",
+      "#ffffff",
+      "#8c8c86"
+    ],
+    "tags": [
+      "motorcycle",
+      "automotive",
+      "photography"
+    ],
+    "menu": {
+      "title": "ROAD // SELECT",
+      "timeout": "15s",
+      "entries": [
+        "CachyOS Linux",
+        "Advanced options",
+        "Windows Boot Manager",
+        "UEFI Firmware"
+      ],
+      "selected": 0
+    },
+    "attribution": {
+      "artwork": {
+        "status": "owner-confirmed",
+        "author": "KADHIRAVANEG",
+        "source": "Repository owner confirmation during project review, 2026-12-05",
+        "license": "Included in this project with the repository owner\u2019s permission; no separate standard artwork license specified.",
+        "note": "Artwork credited to KADHIRAVANEG, based on the repository owner\u2019s confirmation on 2026-12-05."
+      },
+      "fonts": {
+        "status": "verified",
+        "note": "Font-family licenses documented and notices bundled: Orbitron. Historical PF2 conversion ancestry is not independently verified.",
+        "source": "https://github.com/google/fonts",
+        "license": "OFL-1.1",
+        "files": [
+          {
+            "file": "motorcycle/fonts/Orbitron-16.pf2",
+            "family": "Orbitron",
+            "license": "OFL-1.1",
+            "notice": "motorcycle/fonts/licenses/Orbitron-Bold-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/orbitron/OFL.txt"
+          },
+          {
+            "file": "motorcycle/fonts/Orbitron-20.pf2",
+            "family": "Orbitron",
+            "license": "OFL-1.1",
+            "notice": "motorcycle/fonts/licenses/Orbitron-Bold-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/orbitron/OFL.txt"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "spider",
+    "title": "Spider",
+    "tagline": "Cinematic red-and-blue hero with a right-side boot menu.",
+    "background": "./spider/background.jpg",
+    "palette": [
+      "#000000",
+      "#d82232",
+      "#244d88",
+      "#ffffff"
+    ],
+    "tags": [
+      "superhero",
+      "cinematic",
+      "dark"
+    ],
+    "menu": {
+      "title": "SPIDER // BOOT",
+      "timeout": "15s",
+      "entries": [
+        "CachyOS Linux",
+        "Advanced options",
+        "Windows Boot Manager",
+        "UEFI Firmware"
+      ],
+      "selected": 0
+    },
+    "attribution": {
+      "artwork": {
+        "status": "owner-confirmed",
+        "author": "KADHIRAVANEG",
+        "source": "Repository owner confirmation during project review, 2026-12-05",
+        "license": "Included in this project with the repository owner\u2019s permission; no separate standard artwork license specified.",
+        "note": "Artwork credited to KADHIRAVANEG, based on the repository owner\u2019s confirmation on 2026-12-05."
+      },
+      "fonts": {
+        "status": "verified",
+        "note": "Font-family licenses documented and notices bundled: Archivo Black. Historical PF2 conversion ancestry is not independently verified.",
+        "source": "https://github.com/google/fonts",
+        "license": "OFL-1.1",
+        "files": [
+          {
+            "file": "spider/fonts/ArchivoBlack-16.pf2",
+            "family": "Archivo Black",
+            "license": "OFL-1.1",
+            "notice": "spider/fonts/licenses/ArchivoBlack-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/archivoblack/OFL.txt"
+          },
+          {
+            "file": "spider/fonts/ArchivoBlack-18.pf2",
+            "family": "Archivo Black",
+            "license": "OFL-1.1",
+            "notice": "spider/fonts/licenses/ArchivoBlack-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/archivoblack/OFL.txt"
+          },
+          {
+            "file": "spider/fonts/ArchivoBlack-24.pf2",
+            "family": "Archivo Black",
+            "license": "OFL-1.1",
+            "notice": "spider/fonts/licenses/ArchivoBlack-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/archivoblack/OFL.txt"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "comic_spider",
+    "title": "Comic Spider",
+    "tagline": "Bold comic portrait framing a clean left-side selector.",
+    "background": "./comic_spider/background.jpg",
+    "palette": [
+      "#000000",
+      "#e02a34",
+      "#ffffff",
+      "#777777"
+    ],
+    "tags": [
+      "superhero",
+      "comic",
+      "minimal"
+    ],
+    "menu": {
+      "title": "WEB // SELECT",
+      "timeout": "15s",
+      "entries": [
+        "CachyOS Linux",
+        "Advanced options",
+        "Windows Boot Manager",
+        "UEFI Firmware"
+      ],
+      "selected": 0
+    },
+    "attribution": {
+      "artwork": {
+        "status": "owner-confirmed",
+        "author": "KADHIRAVANEG",
+        "source": "Repository owner confirmation during project review, 2026-12-05",
+        "license": "Included in this project with the repository owner\u2019s permission; no separate standard artwork license specified.",
+        "note": "Artwork credited to KADHIRAVANEG, based on the repository owner\u2019s confirmation on 2026-12-05."
+      },
+      "fonts": {
+        "status": "verified",
+        "note": "Font-family licenses documented and notices bundled: Archivo Black. Historical PF2 conversion ancestry is not independently verified.",
+        "source": "https://github.com/google/fonts",
+        "license": "OFL-1.1",
+        "files": [
+          {
+            "file": "comic_spider/fonts/ArchivoBlack-24.pf2",
+            "family": "Archivo Black",
+            "license": "OFL-1.1",
+            "notice": "comic_spider/fonts/licenses/ArchivoBlack-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/archivoblack/OFL.txt"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "bmw_gtr",
+    "title": "BMW GTR",
+    "tagline": "Motorsport garage photography with a precise blue selector.",
+    "background": "./bmw_gtr/background.jpg",
+    "palette": [
+      "#08101f",
+      "#3b9cff",
+      "#d8e8ff",
+      "#ffffff"
+    ],
+    "tags": [
+      "automotive",
+      "motorsport",
+      "photography"
+    ],
+    "menu": {
+      "title": "M POWER // BOOT",
+      "timeout": "15s",
+      "entries": [
+        "CachyOS Linux",
+        "Advanced options",
+        "Windows Boot Manager",
+        "UEFI Firmware"
+      ],
+      "selected": 0
+    },
+    "attribution": {
+      "artwork": {
+        "status": "owner-confirmed",
+        "author": "KADHIRAVANEG",
+        "source": "Repository owner confirmation during project review, 2026-12-05",
+        "license": "Included in this project with the repository owner\u2019s permission; no separate standard artwork license specified.",
+        "note": "Artwork credited to KADHIRAVANEG, based on the repository owner\u2019s confirmation on 2026-12-05."
+      },
+      "fonts": {
+        "status": "verified",
+        "note": "Font-family licenses documented and notices bundled: Orbitron. Historical PF2 conversion ancestry is not independently verified.",
+        "source": "https://github.com/google/fonts",
+        "license": "OFL-1.1",
+        "files": [
+          {
+            "file": "bmw_gtr/fonts/Orbitron-16.pf2",
+            "family": "Orbitron",
+            "license": "OFL-1.1",
+            "notice": "bmw_gtr/fonts/licenses/Orbitron-Bold-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/orbitron/OFL.txt"
+          },
+          {
+            "file": "bmw_gtr/fonts/Orbitron-20.pf2",
+            "family": "Orbitron",
+            "license": "OFL-1.1",
+            "notice": "bmw_gtr/fonts/licenses/Orbitron-Bold-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/orbitron/OFL.txt"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "money",
+    "title": "Fortune",
+    "tagline": "Ink-drawn currency roll against a deep black field.",
+    "background": "./money/background.jpg",
+    "palette": [
+      "#000000",
+      "#d8be74",
+      "#f2ead3",
+      "#ffffff"
+    ],
+    "tags": [
+      "editorial",
+      "minimal",
+      "dark"
+    ],
+    "menu": {
+      "title": "FORTUNE // SELECT",
+      "timeout": "15s",
+      "entries": [
+        "CachyOS Linux",
+        "Advanced options",
+        "Windows Boot Manager",
+        "UEFI Firmware"
+      ],
+      "selected": 0
+    },
+    "attribution": {
+      "artwork": {
+        "status": "owner-confirmed",
+        "author": "KADHIRAVANEG",
+        "source": "Repository owner confirmation during project review, 2026-12-05",
+        "license": "Included in this project with the repository owner\u2019s permission; no separate standard artwork license specified.",
+        "note": "Artwork credited to KADHIRAVANEG, based on the repository owner\u2019s confirmation on 2026-12-05."
+      },
+      "fonts": {
+        "status": "verified",
+        "note": "Font-family licenses documented and notices bundled: Cinzel. Historical PF2 conversion ancestry is not independently verified.",
+        "source": "https://github.com/google/fonts",
+        "license": "OFL-1.1",
+        "files": [
+          {
+            "file": "money/fonts/Cinzel-20.pf2",
+            "family": "Cinzel",
+            "license": "OFL-1.1",
+            "notice": "money/fonts/licenses/Cinzel-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/cinzel/OFL.txt"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "yorha",
+    "title": "YoRHa",
+    "tagline": "Monochrome android battlefield with a minimal system list.",
+    "background": "./yorha/background.jpg",
+    "palette": [
+      "#eeeeee",
+      "#202025",
+      "#77777c",
+      "#ffffff"
+    ],
+    "tags": [
+      "anime",
+      "monochrome",
+      "gaming"
+    ],
+    "menu": {
+      "title": "YoRHa // SYSTEM",
+      "timeout": "15s",
+      "entries": [
+        "CachyOS Linux",
+        "Advanced options",
+        "Windows Boot Manager",
+        "UEFI Firmware"
+      ],
+      "selected": 0
+    },
+    "attribution": {
+      "artwork": {
+        "status": "owner-confirmed",
+        "author": "KADHIRAVANEG",
+        "source": "Repository owner confirmation during project review, 2026-12-05",
+        "license": "Included in this project with the repository owner\u2019s permission; no separate standard artwork license specified.",
+        "note": "Artwork credited to KADHIRAVANEG, based on the repository owner\u2019s confirmation on 2026-12-05."
+      },
+      "fonts": {
+        "status": "verified",
+        "note": "Font-family licenses documented and notices bundled: Space Grotesk. Historical PF2 conversion ancestry is not independently verified.",
+        "source": "https://github.com/google/fonts",
+        "license": "OFL-1.1",
+        "files": [
+          {
+            "file": "yorha/fonts/SpaceGrotesk-16.pf2",
+            "family": "Space Grotesk",
+            "license": "OFL-1.1",
+            "notice": "yorha/fonts/licenses/SpaceGrotesk-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/spacegrotesk/OFL.txt"
+          },
+          {
+            "file": "yorha/fonts/SpaceGrotesk-20.pf2",
+            "family": "Space Grotesk",
+            "license": "OFL-1.1",
+            "notice": "yorha/fonts/licenses/SpaceGrotesk-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/spacegrotesk/OFL.txt"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "batman_signal",
+    "title": "Gotham Signal",
+    "tagline": "Amber city signal with a stark left-side menu.",
+    "background": "./batman_signal/background.jpg",
+    "palette": [
+      "#000000",
+      "#e8940c",
+      "#eeeeee",
+      "#ffffff"
+    ],
+    "tags": [
+      "superhero",
+      "minimal",
+      "orange"
+    ],
+    "menu": {
+      "title": "GOTHAM // BOOT",
+      "timeout": "15s",
+      "entries": [
+        "CachyOS Linux",
+        "Advanced options",
+        "Windows Boot Manager",
+        "UEFI Firmware"
+      ],
+      "selected": 0
+    },
+    "attribution": {
+      "artwork": {
+        "status": "owner-confirmed",
+        "author": "KADHIRAVANEG",
+        "source": "Repository owner confirmation during project review, 2026-12-05",
+        "license": "Included in this project with the repository owner\u2019s permission; no separate standard artwork license specified.",
+        "note": "Artwork credited to KADHIRAVANEG, based on the repository owner\u2019s confirmation on 2026-12-05."
+      },
+      "fonts": {
+        "status": "verified",
+        "note": "Font-family licenses documented and notices bundled: Archivo Black. Historical PF2 conversion ancestry is not independently verified.",
+        "source": "https://github.com/google/fonts",
+        "license": "OFL-1.1",
+        "files": [
+          {
+            "file": "batman_signal/fonts/ArchivoBlack-18.pf2",
+            "family": "Archivo Black",
+            "license": "OFL-1.1",
+            "notice": "batman_signal/fonts/licenses/ArchivoBlack-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/archivoblack/OFL.txt"
+          },
+          {
+            "file": "batman_signal/fonts/ArchivoBlack-24.pf2",
+            "family": "Archivo Black",
+            "license": "OFL-1.1",
+            "notice": "batman_signal/fonts/licenses/ArchivoBlack-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/archivoblack/OFL.txt"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "whisky",
+    "title": "Reserve",
+    "tagline": "Warm single-malt still life with an understated selector.",
+    "background": "./whisky/background.jpg",
+    "palette": [
+      "#120805",
+      "#b06c24",
+      "#f1dfbd",
+      "#ffffff"
+    ],
+    "tags": [
+      "photography",
+      "warm",
+      "minimal"
+    ],
+    "menu": {
+      "title": "RESERVE // SELECT",
+      "timeout": "15s",
+      "entries": [
+        "CachyOS Linux",
+        "Advanced options",
+        "Windows Boot Manager",
+        "UEFI Firmware"
+      ],
+      "selected": 0
+    },
+    "attribution": {
+      "artwork": {
+        "status": "owner-confirmed",
+        "author": "KADHIRAVANEG",
+        "source": "Repository owner confirmation during project review, 2026-12-05",
+        "license": "Included in this project with the repository owner\u2019s permission; no separate standard artwork license specified.",
+        "note": "Artwork credited to KADHIRAVANEG, based on the repository owner\u2019s confirmation on 2026-12-05."
+      },
+      "fonts": {
+        "status": "verified",
+        "note": "Font-family licenses documented and notices bundled: Cinzel. Historical PF2 conversion ancestry is not independently verified.",
+        "source": "https://github.com/google/fonts",
+        "license": "OFL-1.1",
+        "files": [
+          {
+            "file": "whisky/fonts/Cinzel-18.pf2",
+            "family": "Cinzel",
+            "license": "OFL-1.1",
+            "notice": "whisky/fonts/licenses/Cinzel-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/cinzel/OFL.txt"
+          },
+          {
+            "file": "whisky/fonts/Cinzel-20.pf2",
+            "family": "Cinzel",
+            "license": "OFL-1.1",
+            "notice": "whisky/fonts/licenses/Cinzel-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/cinzel/OFL.txt"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "batman_city",
+    "title": "Dark City",
+    "tagline": "Monochrome skyline watched over by a silent guardian.",
+    "background": "./batman_city/background.jpg",
+    "palette": [
+      "#050505",
+      "#ededed",
+      "#777777",
+      "#ffffff"
+    ],
+    "tags": [
+      "superhero",
+      "monochrome",
+      "city"
+    ],
+    "menu": {
+      "title": "THE NIGHT // BOOT",
+      "timeout": "15s",
+      "entries": [
+        "CachyOS Linux",
+        "Advanced options",
+        "Windows Boot Manager",
+        "UEFI Firmware"
+      ],
+      "selected": 0
+    },
+    "attribution": {
+      "artwork": {
+        "status": "owner-confirmed",
+        "author": "KADHIRAVANEG",
+        "source": "Repository owner confirmation during project review, 2026-12-05",
+        "license": "Included in this project with the repository owner\u2019s permission; no separate standard artwork license specified.",
+        "note": "Artwork credited to KADHIRAVANEG, based on the repository owner\u2019s confirmation on 2026-12-05."
+      },
+      "fonts": {
+        "status": "verified",
+        "note": "Font-family licenses documented and notices bundled: Archivo Black. Historical PF2 conversion ancestry is not independently verified.",
+        "source": "https://github.com/google/fonts",
+        "license": "OFL-1.1",
+        "files": [
+          {
+            "file": "batman_city/fonts/ArchivoBlack-24.pf2",
+            "family": "Archivo Black",
+            "license": "OFL-1.1",
+            "notice": "batman_city/fonts/licenses/ArchivoBlack-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/archivoblack/OFL.txt"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "thugs",
+    "title": "Afterlife",
+    "tagline": "Flat illustrated skeleton with a muted purple selector.",
+    "background": "./thugs/background.png",
+    "palette": [
+      "#28142f",
+      "#b5687d",
+      "#ead8df",
+      "#ffffff"
+    ],
+    "tags": [
+      "illustration",
+      "dark",
+      "minimal"
+    ],
+    "menu": {
+      "title": "AFTERLIFE // SELECT",
+      "timeout": "15s",
+      "entries": [
+        "CachyOS Linux",
+        "Advanced options",
+        "Windows Boot Manager",
+        "UEFI Firmware"
+      ],
+      "selected": 0
+    },
+    "attribution": {
+      "artwork": {
+        "status": "owner-confirmed",
+        "author": "KADHIRAVANEG",
+        "source": "Repository owner confirmation during project review, 2026-12-05",
+        "license": "Included in this project with the repository owner\u2019s permission; no separate standard artwork license specified.",
+        "note": "Artwork credited to KADHIRAVANEG, based on the repository owner\u2019s confirmation on 2026-12-05."
+      },
+      "fonts": {
+        "status": "verified",
+        "note": "Font-family licenses documented and notices bundled: IBM Plex Mono. Historical PF2 conversion ancestry is not independently verified.",
+        "source": "https://github.com/google/fonts",
+        "license": "OFL-1.1",
+        "files": [
+          {
+            "file": "thugs/fonts/IBMPlexMono-24.pf2",
+            "family": "IBM Plex Mono",
+            "license": "OFL-1.1",
+            "notice": "thugs/fonts/licenses/IBMPlexMono-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/ibmplexmono/OFL.txt"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "brutalist",
+    "title": "Brutalist",
+    "tagline": "Centered Swiss-Brutalist cream canvas, hard offset shadows, crimson controls.",
+    "background": "./brutalist/background.png",
+    "palette": [
+      "#f6f2e9",
+      "#0a0a0a",
+      "#ef233c",
+      "#f4d35e"
+    ],
+    "tags": [
+      "brutalist",
+      "editorial",
+      "light",
+      "minimal"
+    ],
+    "menu": {
+      "title": "BOOT // SYSTEM",
+      "timeout": "15s",
+      "entries": [
+        "Arch Linux",
+        "Advanced options",
+        "Ubuntu 24.04 LTS",
+        "Windows Boot Manager",
+        "UEFI Firmware"
+      ],
+      "selected": 0
+    },
+    "attribution": {
+      "artwork": {
+        "status": "owner-confirmed",
+        "author": "KADHIRAVANEG",
+        "source": "Repository owner confirmation during project review, 2026-12-05",
+        "license": "Included in this project with the repository owner\u2019s permission; no separate standard artwork license specified.",
+        "note": "Artwork credited to KADHIRAVANEG, based on the repository owner\u2019s confirmation on 2026-12-05."
+      },
+      "fonts": {
+        "status": "verified",
+        "note": "Font-family licenses documented and notices bundled: Archivo Black, IBM Plex Mono, Space Grotesk. Historical PF2 conversion ancestry is not independently verified.",
+        "source": "https://github.com/google/fonts",
+        "license": "OFL-1.1",
+        "files": [
+          {
+            "file": "brutalist/fonts/ArchivoBlack-24.pf2",
+            "family": "Archivo Black",
+            "license": "OFL-1.1",
+            "notice": "brutalist/fonts/licenses/ArchivoBlack-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/archivoblack/OFL.txt"
+          },
+          {
+            "file": "brutalist/fonts/IBMPlexMono-18.pf2",
+            "family": "IBM Plex Mono",
+            "license": "OFL-1.1",
+            "notice": "brutalist/fonts/licenses/IBMPlexMono-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/ibmplexmono/OFL.txt"
+          },
+          {
+            "file": "brutalist/fonts/SpaceGrotesk-20.pf2",
+            "family": "Space Grotesk",
+            "license": "OFL-1.1",
+            "notice": "brutalist/fonts/licenses/SpaceGrotesk-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/spacegrotesk/OFL.txt"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "wiz",
+    "title": "Wiz",
+    "tagline": "Bright cloud canvas inspired by Wiz \u2014 cobalt selectors, pink-blue line art, and coffee-sipping wizard illustration.",
+    "background": "./wiz/background.png",
+    "palette": [
+      "#f7f9ff",
+      "#0254ec",
+      "#f7c2ff",
+      "#0b132b"
+    ],
+    "tags": [
+      "wiz",
+      "cloud",
+      "light",
+      "minimal"
+    ],
+    "menu": {
+      "title": "wiz.boot // Secure Boot Everything",
+      "timeout": "15s",
+      "entries": [
+        "Arch Linux",
+        "Advanced options",
+        "Ubuntu 24.04 LTS",
+        "Windows Boot Manager",
+        "UEFI Firmware"
+      ],
+      "selected": 0
+    },
+    "attribution": {
+      "artwork": {
+        "status": "owner-confirmed",
+        "author": "KADHIRAVANEG",
+        "source": "Repository owner confirmation during project review, 2026-12-05",
+        "license": "Included in this project with the repository owner\u2019s permission; no separate standard artwork license specified.",
+        "note": "Artwork credited to KADHIRAVANEG, based on the repository owner\u2019s confirmation on 2026-12-05."
+      },
+      "fonts": {
+        "status": "verified",
+        "note": "Font-family licenses documented and notices bundled: IBM Plex Mono, Space Grotesk. Historical PF2 conversion ancestry is not independently verified.",
+        "source": "https://github.com/google/fonts",
+        "license": "OFL-1.1",
+        "files": [
+          {
+            "file": "wiz/fonts/IBMPlexMono-16.pf2",
+            "family": "IBM Plex Mono",
+            "license": "OFL-1.1",
+            "notice": "wiz/fonts/licenses/IBMPlexMono-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/ibmplexmono/OFL.txt"
+          },
+          {
+            "file": "wiz/fonts/SpaceGrotesk-20.pf2",
+            "family": "Space Grotesk",
+            "license": "OFL-1.1",
+            "notice": "wiz/fonts/licenses/SpaceGrotesk-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/spacegrotesk/OFL.txt"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "epaper",
+    "title": "E-Paper",
+    "tagline": "Pure #FFFFFF & #000000 reMarkable E-Ink sketchbook \u2014 hand-drawn architectural ink artwork, pen-tool rail, and crisp inverted selector.",
+    "background": "./epaper/background.png",
+    "palette": [
+      "#ffffff",
+      "#000000",
+      "#d2d2d2",
+      "#6e6e6e"
+    ],
+    "tags": [
+      "epaper",
+      "eink",
+      "monochrome",
+      "light",
+      "minimal"
+    ],
+    "menu": {
+      "title": "SECTION 01 // Boot Index",
+      "timeout": "15s",
+      "entries": [
+        "Arch Linux",
+        "Advanced options",
+        "Ubuntu 24.04 LTS",
+        "Windows Boot Manager",
+        "UEFI Firmware"
+      ],
+      "selected": 0
+    },
+    "attribution": {
+      "artwork": {
+        "status": "owner-confirmed",
+        "author": "KADHIRAVANEG",
+        "source": "Repository owner confirmation during project review, 2026-12-05",
+        "license": "Included in this project with the repository owner\u2019s permission; no separate standard artwork license specified.",
+        "note": "Artwork credited to KADHIRAVANEG, based on the repository owner\u2019s confirmation on 2026-12-05."
+      },
+      "fonts": {
+        "status": "verified",
+        "note": "Font-family licenses documented and notices bundled: IBM Plex Mono, Space Grotesk. Historical PF2 conversion ancestry is not independently verified.",
+        "source": "https://github.com/google/fonts",
+        "license": "OFL-1.1",
+        "files": [
+          {
+            "file": "epaper/fonts/IBMPlexMono-16.pf2",
+            "family": "IBM Plex Mono",
+            "license": "OFL-1.1",
+            "notice": "epaper/fonts/licenses/IBMPlexMono-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/ibmplexmono/OFL.txt"
+          },
+          {
+            "file": "epaper/fonts/SpaceGrotesk-20.pf2",
+            "family": "Space Grotesk",
+            "license": "OFL-1.1",
+            "notice": "epaper/fonts/licenses/SpaceGrotesk-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/spacegrotesk/OFL.txt"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "blocks",
+    "title": "Blocks",
+    "tagline": "Dark slate coordinate pixel grid with a full-canvas pixelated world map and foreground geometric blocks.",
+    "background": "./blocks/background.png",
+    "palette": [
+      "#0e131b",
+      "#8b2df0",
+      "#c084fc",
+      "#7dd3fc"
+    ],
+    "tags": [
+      "blocks",
+      "pixel",
+      "grid",
+      "dark",
+      "minimal"
+    ],
+    "menu": {
+      "title": "/boot/grub/blocks",
+      "timeout": "15s",
+      "entries": [
+        "Arch Linux",
+        "Advanced options",
+        "Ubuntu 24.04 LTS",
+        "Windows Boot Manager",
+        "UEFI Firmware"
+      ],
+      "selected": 0
+    },
+    "attribution": {
+      "artwork": {
+        "status": "owner-confirmed",
+        "author": "KADHIRAVANEG",
+        "source": "Repository owner confirmation during project review, 2026-12-05",
+        "license": "Included in this project with the repository owner\u2019s permission; no separate standard artwork license specified.",
+        "note": "Artwork credited to KADHIRAVANEG, based on the repository owner\u2019s confirmation on 2026-12-05."
+      },
+      "fonts": {
+        "status": "verified",
+        "note": "Font-family licenses documented and notices bundled: IBM Plex Mono. Historical PF2 conversion ancestry is not independently verified.",
+        "source": "https://github.com/google/fonts",
+        "license": "OFL-1.1",
+        "files": [
+          {
+            "file": "blocks/fonts/IBMPlexMono-16.pf2",
+            "family": "IBM Plex Mono",
+            "license": "OFL-1.1",
+            "notice": "blocks/fonts/licenses/IBMPlexMono-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/ibmplexmono/OFL.txt"
+          },
+          {
+            "file": "blocks/fonts/IBMPlexMono-20.pf2",
+            "family": "IBM Plex Mono",
+            "license": "OFL-1.1",
+            "notice": "blocks/fonts/licenses/IBMPlexMono-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/ibmplexmono/OFL.txt"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "win95",
+    "title": "Win95",
+    "tagline": "Classic 1995 beveled desktop dialog \u2014 #008080 teal desktop, sunken boot list, raised 3D buttons, and bottom Start taskbar.",
+    "background": "./win95/background.png",
+    "palette": [
+      "#008080",
+      "#c0c0c0",
+      "#000080",
+      "#ffffff"
+    ],
+    "tags": [
+      "win95",
+      "retro",
+      "desktop",
+      "bevel",
+      "teal"
+    ],
+    "menu": {
+      "title": "Boot Manager.exe",
+      "timeout": "15s",
+      "entries": [
+        "Arch Linux",
+        "Ubuntu",
+        "Windows Boot Manager",
+        "UEFI Firmware"
+      ],
+      "selected": 0
+    },
+    "attribution": {
+      "artwork": {
+        "status": "owner-confirmed",
+        "author": "KADHIRAVANEG",
+        "source": "Repository owner confirmation during project review, 2026-12-05",
+        "license": "Included in this project with the repository owner\u2019s permission; no separate standard artwork license specified.",
+        "note": "Artwork credited to KADHIRAVANEG, based on the repository owner\u2019s confirmation on 2026-12-05."
+      },
+      "fonts": {
+        "status": "verified",
+        "note": "Font-family licenses documented and notices bundled: Liberation Sans. Historical PF2 conversion ancestry is not independently verified.",
+        "source": "https://github.com/google/fonts",
+        "license": "OFL-1.1",
+        "files": [
+          {
+            "file": "win95/fonts/LiberationSans-16.pf2",
+            "family": "Liberation Sans",
+            "license": "OFL-1.1",
+            "notice": "win95/fonts/licenses/Liberation-LICENSE.txt",
+            "source": "https://github.com/liberationfonts/liberation-fonts/blob/main/LICENSE"
+          },
+          {
+            "file": "win95/fonts/LiberationSans-20.pf2",
+            "family": "Liberation Sans",
+            "license": "OFL-1.1",
+            "notice": "win95/fonts/licenses/Liberation-LICENSE.txt",
+            "source": "https://github.com/liberationfonts/liberation-fonts/blob/main/LICENSE"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "cassette",
+    "title": "Cassette",
+    "tagline": "90s Walkman chrome cassette tape over brushed aluminum deck with a printed SIDE A J-card tracklist.",
+    "background": "./cassette/background.png",
+    "palette": [
+      "#2c2e32",
+      "#f6f1e2",
+      "#c83a22",
+      "#141414"
+    ],
+    "tags": [
+      "cassette",
+      "retro",
+      "analog",
+      "audio",
+      "tape"
+    ],
+    "menu": {
+      "title": "SIDE A // BOOT TRACKLIST",
+      "timeout": "15s",
+      "entries": [
+        "01  Arch Linux",
+        "02  Ubuntu",
+        "03  Windows Boot Manager",
+        "04  UEFI Firmware"
+      ],
+      "selected": 0
+    },
+    "attribution": {
+      "artwork": {
+        "status": "owner-confirmed",
+        "author": "KADHIRAVANEG",
+        "source": "Repository owner confirmation during project review, 2026-12-05",
+        "license": "Included in this project with the repository owner\u2019s permission; no separate standard artwork license specified.",
+        "note": "Artwork credited to KADHIRAVANEG, based on the repository owner\u2019s confirmation on 2026-12-05."
+      },
+      "fonts": {
+        "status": "verified",
+        "note": "Font-family licenses documented and notices bundled: DejaVu Sans Mono. Historical PF2 conversion ancestry is not independently verified.",
+        "source": "https://github.com/google/fonts",
+        "license": "Bitstream-Vera-and-Arev",
+        "files": [
+          {
+            "file": "cassette/fonts/DejaVuSansMono-16.pf2",
+            "family": "DejaVu Sans Mono",
+            "license": "Bitstream-Vera-and-Arev",
+            "notice": "cassette/fonts/licenses/DejaVu-LICENSE.txt",
+            "source": "https://dejavu-fonts.github.io/License.html"
+          },
+          {
+            "file": "cassette/fonts/DejaVuSansMono-20.pf2",
+            "family": "DejaVu Sans Mono",
+            "license": "Bitstream-Vera-and-Arev",
+            "notice": "cassette/fonts/licenses/DejaVu-LICENSE.txt",
+            "source": "https://dejavu-fonts.github.io/License.html"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "blueprint",
+    "title": "Blueprint",
+    "tagline": "Prussian blue CAD schematic \u2014 1920x1080 dimension arrows, isometric motherboard wireframe, and DWG title block.",
+    "background": "./blueprint/background.png",
+    "palette": [
+      "#0b3d91",
+      "#e8f2ff",
+      "#1652b2",
+      "#ffffff"
+    ],
+    "tags": [
+      "blueprint",
+      "cad",
+      "engineering",
+      "technical",
+      "blue"
+    ],
+    "menu": {
+      "title": "GRUB2 BOOT MENU",
+      "timeout": "15s",
+      "entries": [
+        "Arch Linux",
+        "Ubuntu",
+        "Windows Boot Manager",
+        "UEFI Firmware"
+      ],
+      "selected": 0
+    },
+    "attribution": {
+      "artwork": {
+        "status": "owner-confirmed",
+        "author": "KADHIRAVANEG",
+        "source": "Repository owner confirmation during project review, 2026-12-05",
+        "license": "Included in this project with the repository owner\u2019s permission; no separate standard artwork license specified.",
+        "note": "Artwork credited to KADHIRAVANEG, based on the repository owner\u2019s confirmation on 2026-12-05."
+      },
+      "fonts": {
+        "status": "verified",
+        "note": "Font-family licenses documented and notices bundled: DejaVu Sans Mono. Historical PF2 conversion ancestry is not independently verified.",
+        "source": "https://github.com/google/fonts",
+        "license": "Bitstream-Vera-and-Arev",
+        "files": [
+          {
+            "file": "blueprint/fonts/DejaVuSansMono-16.pf2",
+            "family": "DejaVu Sans Mono",
+            "license": "Bitstream-Vera-and-Arev",
+            "notice": "blueprint/fonts/licenses/DejaVu-LICENSE.txt",
+            "source": "https://dejavu-fonts.github.io/License.html"
+          },
+          {
+            "file": "blueprint/fonts/DejaVuSansMono-20.pf2",
+            "family": "DejaVu Sans Mono",
+            "license": "Bitstream-Vera-and-Arev",
+            "notice": "blueprint/fonts/licenses/DejaVu-LICENSE.txt",
+            "source": "https://dejavu-fonts.github.io/License.html"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "nothing",
+    "title": "Nothing",
+    "tagline": "OLED matte black Glyph console \u2014 dot-matrix heading, concentric LED rings, and red accent bar.",
+    "background": "./nothing/background.png",
+    "palette": [
+      "#09090b",
+      "#f4f4f5",
+      "#d71921",
+      "#27272e"
+    ],
+    "tags": [
+      "nothing",
+      "dotmatrix",
+      "dark",
+      "minimal"
+    ],
+    "menu": {
+      "title": "NOTHING // GLYPH BOOT",
+      "timeout": "15s",
+      "entries": [
+        "Arch Linux",
+        "Advanced options",
+        "Ubuntu 24.04 LTS",
+        "Windows Boot Manager",
+        "UEFI Firmware"
+      ],
+      "selected": 0
+    },
+    "attribution": {
+      "artwork": {
+        "status": "owner-confirmed",
+        "author": "KADHIRAVANEG",
+        "source": "Repository owner confirmation during project review, 2026-12-05",
+        "license": "Included in this project with the repository owner\u2019s permission; no separate standard artwork license specified.",
+        "note": "Artwork credited to KADHIRAVANEG, based on the repository owner\u2019s confirmation on 2026-12-05."
+      },
+      "fonts": {
+        "status": "verified",
+        "note": "Font-family licenses documented and notices bundled: IBM Plex Mono, Space Grotesk. Historical PF2 conversion ancestry is not independently verified.",
+        "source": "https://github.com/google/fonts",
+        "license": "OFL-1.1",
+        "files": [
+          {
+            "file": "nothing/fonts/IBMPlexMono-16.pf2",
+            "family": "IBM Plex Mono",
+            "license": "OFL-1.1",
+            "notice": "nothing/fonts/licenses/IBMPlexMono-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/ibmplexmono/OFL.txt"
+          },
+          {
+            "file": "nothing/fonts/SpaceGrotesk-20.pf2",
+            "family": "Space Grotesk",
+            "license": "OFL-1.1",
+            "notice": "nothing/fonts/licenses/SpaceGrotesk-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/spacegrotesk/OFL.txt"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "synth",
+    "title": "OP-Boot Synth",
+    "tagline": "Anodized aluminum hardware chassis \u2014 rotary encoders, tape reels, recessed OLED screen, and 16-step keys.",
+    "background": "./synth/background.png",
+    "palette": [
+      "#e3e1dc",
+      "#141518",
+      "#ff5500",
+      "#00a8e8"
+    ],
+    "tags": [
+      "synth",
+      "hardware",
+      "light",
+      "industrial"
+    ],
+    "menu": {
+      "title": "OP-BOOT // FIELD-01",
+      "timeout": "15s",
+      "entries": [
+        "Arch Linux",
+        "Advanced options",
+        "Ubuntu 24.04 LTS",
+        "Windows Boot Manager",
+        "UEFI Firmware"
+      ],
+      "selected": 0
+    },
+    "attribution": {
+      "artwork": {
+        "status": "owner-confirmed",
+        "author": "KADHIRAVANEG",
+        "source": "Repository owner confirmation during project review, 2026-12-05",
+        "license": "Included in this project with the repository owner\u2019s permission; no separate standard artwork license specified.",
+        "note": "Artwork credited to KADHIRAVANEG, based on the repository owner\u2019s confirmation on 2026-12-05."
+      },
+      "fonts": {
+        "status": "verified",
+        "note": "Font-family licenses documented and notices bundled: IBM Plex Mono. Historical PF2 conversion ancestry is not independently verified.",
+        "source": "https://github.com/google/fonts",
+        "license": "OFL-1.1",
+        "files": [
+          {
+            "file": "synth/fonts/IBMPlexMono-16.pf2",
+            "family": "IBM Plex Mono",
+            "license": "OFL-1.1",
+            "notice": "synth/fonts/licenses/IBMPlexMono-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/ibmplexmono/OFL.txt"
+          },
+          {
+            "file": "synth/fonts/IBMPlexMono-20.pf2",
+            "family": "IBM Plex Mono",
+            "license": "OFL-1.1",
+            "notice": "synth/fonts/licenses/IBMPlexMono-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/ibmplexmono/OFL.txt"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "amber",
+    "title": "Amber 3270",
+    "tagline": "Vintage P3 phosphor CRT mainframe \u2014 scanlines, double-line frame, oscilloscope trace, and inverted block.",
+    "background": "./amber/background.png",
+    "palette": [
+      "#0a0703",
+      "#ffb000",
+      "#cc8c00",
+      "#7a5200"
+    ],
+    "tags": [
+      "amber",
+      "crt",
+      "terminal",
+      "dark",
+      "retro"
+    ],
+    "menu": {
+      "title": "IBM-3270 // BOOT MONITOR",
+      "timeout": "15s",
+      "entries": [
+        "Arch Linux",
+        "Advanced options",
+        "Ubuntu 24.04 LTS",
+        "Windows Boot Manager",
+        "UEFI Firmware"
+      ],
+      "selected": 0
+    },
+    "attribution": {
+      "artwork": {
+        "status": "owner-confirmed",
+        "author": "KADHIRAVANEG",
+        "source": "Repository owner confirmation during project review, 2026-12-05",
+        "license": "Included in this project with the repository owner\u2019s permission; no separate standard artwork license specified.",
+        "note": "Artwork credited to KADHIRAVANEG, based on the repository owner\u2019s confirmation on 2026-12-05."
+      },
+      "fonts": {
+        "status": "verified",
+        "note": "Font-family licenses documented and notices bundled: IBM Plex Mono, Share Tech Mono. Historical PF2 conversion ancestry is not independently verified.",
+        "source": "https://github.com/google/fonts",
+        "license": "OFL-1.1",
+        "files": [
+          {
+            "file": "amber/fonts/IBMPlexMono-16.pf2",
+            "family": "IBM Plex Mono",
+            "license": "OFL-1.1",
+            "notice": "amber/fonts/licenses/IBMPlexMono-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/ibmplexmono/OFL.txt"
+          },
+          {
+            "file": "amber/fonts/ShareTechMono-20.pf2",
+            "family": "Share Tech Mono",
+            "license": "OFL-1.1",
+            "notice": "amber/fonts/licenses/ShareTechMono-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/sharetechmono/OFL.txt"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "kyoto",
+    "title": "Kyoto",
+    "tagline": "Washi paper editorial \u2014 sumi-e bamboo scroll, vertical kanji calligraphy, and vermilion hanko seal.",
+    "background": "./kyoto/background.png",
+    "palette": [
+      "#f2ece0",
+      "#171614",
+      "#c73a26",
+      "#c9c0ad"
+    ],
+    "tags": [
+      "kyoto",
+      "japanese",
+      "light",
+      "editorial"
+    ],
+    "menu": {
+      "title": "KYOTO // SYSTEM ENTRY",
+      "timeout": "15s",
+      "entries": [
+        "Arch Linux",
+        "Advanced options",
+        "Ubuntu 24.04 LTS",
+        "Windows Boot Manager",
+        "UEFI Firmware"
+      ],
+      "selected": 0
+    },
+    "attribution": {
+      "artwork": {
+        "status": "owner-confirmed",
+        "author": "KADHIRAVANEG",
+        "source": "Repository owner confirmation during project review, 2026-12-05",
+        "license": "Included in this project with the repository owner\u2019s permission; no separate standard artwork license specified.",
+        "note": "Artwork credited to KADHIRAVANEG, based on the repository owner\u2019s confirmation on 2026-12-05."
+      },
+      "fonts": {
+        "status": "verified",
+        "note": "Font-family licenses documented and notices bundled: Cinzel, IBM Plex Mono. Historical PF2 conversion ancestry is not independently verified.",
+        "source": "https://github.com/google/fonts",
+        "license": "OFL-1.1",
+        "files": [
+          {
+            "file": "kyoto/fonts/Cinzel-20.pf2",
+            "family": "Cinzel",
+            "license": "OFL-1.1",
+            "notice": "kyoto/fonts/licenses/Cinzel-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/cinzel/OFL.txt"
+          },
+          {
+            "file": "kyoto/fonts/IBMPlexMono-16.pf2",
+            "family": "IBM Plex Mono",
+            "license": "OFL-1.1",
+            "notice": "kyoto/fonts/licenses/IBMPlexMono-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/ibmplexmono/OFL.txt"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "neobrutal",
+    "title": "Neo-Brutal",
+    "tagline": "Stacked OS window aesthetic \u2014 thick black borders, electric yellow titlebar, mint selector, and hard shadows.",
+    "background": "./neobrutal/background.png",
+    "palette": [
+      "#fff9ec",
+      "#0a0a0a",
+      "#ffe14d",
+      "#3ce6b1"
+    ],
+    "tags": [
+      "neobrutal",
+      "brutalist",
+      "light",
+      "pastel"
+    ],
+    "menu": {
+      "title": "SYSTEM_BOOT.EXE",
+      "timeout": "15s",
+      "entries": [
+        "Arch Linux",
+        "Advanced options",
+        "Ubuntu 24.04 LTS",
+        "Windows Boot Manager",
+        "UEFI Firmware"
+      ],
+      "selected": 0
+    },
+    "attribution": {
+      "artwork": {
+        "status": "owner-confirmed",
+        "author": "KADHIRAVANEG",
+        "source": "Repository owner confirmation during project review, 2026-12-05",
+        "license": "Included in this project with the repository owner\u2019s permission; no separate standard artwork license specified.",
+        "note": "Artwork credited to KADHIRAVANEG, based on the repository owner\u2019s confirmation on 2026-12-05."
+      },
+      "fonts": {
+        "status": "verified",
+        "note": "Font-family licenses documented and notices bundled: IBM Plex Mono, Space Grotesk. Historical PF2 conversion ancestry is not independently verified.",
+        "source": "https://github.com/google/fonts",
+        "license": "OFL-1.1",
+        "files": [
+          {
+            "file": "neobrutal/fonts/IBMPlexMono-16.pf2",
+            "family": "IBM Plex Mono",
+            "license": "OFL-1.1",
+            "notice": "neobrutal/fonts/licenses/IBMPlexMono-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/ibmplexmono/OFL.txt"
+          },
+          {
+            "file": "neobrutal/fonts/SpaceGrotesk-20.pf2",
+            "family": "Space Grotesk",
+            "license": "OFL-1.1",
+            "notice": "neobrutal/fonts/licenses/SpaceGrotesk-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/spacegrotesk/OFL.txt"
+          }
+        ]
+      }
+    }
+  }
+]

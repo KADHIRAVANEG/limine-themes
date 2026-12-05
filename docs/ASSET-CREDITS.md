@@ -1,0 +1,27 @@
+# Asset credits
+
+Artwork: **KADHIRAVANEG**, owner-confirmed attribution on 2026-12-05. All 32
+backgrounds are unchanged copies of the local grub-themes originals, distributed
+with owner permission. No separate standard artwork license was specified;
+project MIT licensing must not be presented as an invented artwork license.
+`themes.json` records original SHA-256 hashes and attribution per package.
+
+Code and website layout are adapted from the MIT-licensed
+[grub-themes](https://github.com/KADHIRAVANEG/grub-themes), local main revision
+`9bb2910ca41a8812a84431d5987e770c953b9ff1`. Its upstream LICENSE is the same owner's
+MIT notice and is retained at the repository root.
+
+The reference `docs/ASSET-CREDITS.md` and `fonts/licenses/index.json` were inspected.
+`tools/reference-metadata.json` retains the reference's theme metadata and font
+notice inventory for migration traceability; PF2 assets are **not** distributed
+or loaded. No historical PF2 conversion ancestry is claimed.
+
+Native font: built-in Limine 10.8.5 terminal font, provided by the existing
+bootloader, not an independently converted font asset. Each distributed theme
+contains `LIMINE-LICENSE` and `CREDITS.txt`. Limine binaries are downloaded only
+into ignored VM tooling artifacts; upstream license is retained there too.
+
+Website UI: Space Grotesk TTF copied unchanged from the local reference,
+SIL OFL 1.1, bundled notice at `fonts/licenses/SpaceGrotesk-OFL.txt`. Other reference
+TTF families are not needed or shipped. Browser terminal text uses the user's
+monospace fallback and remains labeled approximate.
