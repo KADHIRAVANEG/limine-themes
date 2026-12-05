@@ -1,0 +1,12 @@
+import {cp,mkdir,rm} from 'node:fs/promises';
+import {execFileSync} from 'node:child_process';
+import {fileURLToPath} from 'node:url';
+const root=fileURLToPath(new URL('../',import.meta.url));
+execFileSync('python3',['tools/validate.py'],{cwd:root,stdio:'inherit'});
+const output=root+'artifacts/site';
+await rm(output,{recursive:true,force:true});
+await mkdir(output,{recursive:true});
+for (const name of ['index.html','styles.css','app.js','catalog.generated.js','themes.json','themes','fonts']) await cp(root+name,output+'/'+name,{recursive:true});
+await mkdir(output+'/docs');
+for (const name of ['INSTALLER.md','NATIVE-LIMINE.md','ASSET-CREDITS.md','qemu-results.json','evidence']) await cp(root+'docs/'+name,output+'/docs/'+name,{recursive:true});
+console.log('Website staged at '+output);
