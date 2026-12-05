@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-05",
+  "fullSize": [
+    {
+      "screenshot": "artifacts/qemu/kyoto-uefi-1024x768.png",
+      "sha256": "a61b8d85d2125bf95e98e9beaf30aa5d885dc1ea8584332eb6fa3ca7c833406b",
+      "finding": "Menu and help readable; selection visible; no obvious clipping."
+    },
+    {
+      "screenshot": "artifacts/qemu/miku-bios-1024x768.png",
+      "sha256": "a48754bcb327bae99604ac5dbd116bff2b0ff34189106b3dcd2a49ef093a8b38",
+      "finding": "Menu and help readable; selection visible; no obvious clipping."
+    },
+    {
+      "screenshot": "artifacts/qemu/miku-bios-1024x768-scroll.png",
+      "sha256": "3d724998d613a53fe264e4ceb1acd3b373a6e6abf39aa32709841ea258c712e2",
+      "finding": "Menu and help readable; selection visible; no obvious clipping."
+    }
+  ],
+  "contactSheets": [
+    {
+      "path": "artifacts/qemu/contact-bios-1024x768.jpg",
+      "sha256": "5a1de5226d23c85213183dd765baf1703bd087170be6877fb623110d994afdd6",
+      "scope": "All 32 frames reviewed as an overview; small text not audited at full size."
+    },
+    {
+      "path": "artifacts/qemu/contact-bios-1920x1080.jpg",
+      "sha256": "efc906bf60f1308b66005149e79ccaeb0b414c07788f3bbb6f6b466821f8f5cf",
+      "scope": "All 32 frames reviewed as an overview; small text not audited at full size."
+    },
+    {
+      "path": "artifacts/qemu/contact-uefi-1024x768.jpg",
+      "sha256": "1608a8b64b76153e487d562fff443f9a83132d1fc799ed7a251f1c71c031795f",
+      "scope": "All 32 frames reviewed as an overview; small text not audited at full size."
+    },
+    {
+      "path": "artifacts/qemu/contact-uefi-1920x1080.jpg",
+      "sha256": "e9ad402f52d9920a6a1cfc161be75d2f19310a0c6ca0870f4190acee56d0d199",
+      "scope": "All 32 frames reviewed as an overview; small text not audited at full size."
+    }
+  ]
+}

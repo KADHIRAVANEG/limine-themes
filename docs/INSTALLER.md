@@ -47,7 +47,8 @@ options; original appearance lines are restored before each replacement.
 Unrelated entries and settings retain their original text. Config publication
 uses a same-directory temporary file, fsync, and atomic rename. Assets are copied
 and byte-verified before activation; existing modified generations fail closed.
-Free space is checked for staging and recovery. Symlink paths, config hard links,
+Free space is checked for staging and recovery. Package values, duplicate options,
+wallpaper hashes and required notices are checked before activation. Symlink paths, config hard links,
 unsafe IDs, invalid arguments and non-appearance package options are rejected.
 Run from a trusted checkout and a trusted, administrator-controlled boot tree;
 this is not a defense against another privileged process modifying files.

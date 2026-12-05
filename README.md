@@ -1,99 +1,130 @@
 # Limine Themes
 
-A collection of themes and visual customizations for the [Limine bootloader](https://github.com/Limine-Bootloader/Limine), inspired by [grub-themes](https://github.com/KADHIRAVANEG/grub-themes).
+32 native themes for **Limine 10.8.5**, with a lightweight gallery, interactive
+browser approximations, transactional appearance installer, and isolated QEMU
+evidence. Artwork by **KADHIRAVANEG**; all backgrounds are preserved unchanged.
 
-Make the first screen of your machine feel like your own. This project will bring a consistent workflow for creating, previewing, testing, and installing native Limine themes.
+**For reference, look at [grub-themes](https://github.com/KADHIRAVANEG/grub-themes).**
+This collection adapts all 32 themes from its local main checkout, including
+improvements not yet published there. Its split hero, monitor frame, artwork
+cards and preview workflow are the design reference. Native Limine menus replace
+GRUB widgets/PF2 typography; see [capabilities and differences](docs/NATIVE-LIMINE.md).
 
-> **Status: initial repository setup.** Theme packages, the preview website, installer, and automated tests are planned. No installable themes are included yet.
+## Preview the collection
 
-## Reference project
-
-**For reference, look at [grub-themes](https://github.com/KADHIRAVANEG/grub-themes).** It is the reference for this repository's organization, theme gallery, preview interactions, installer safeguards, and QEMU testing workflow.
-
-The local reference checkout is `~/Projects/grub-themes`; this repository lives at `~/Projects/limine-themes`.
-
-Use that project as a design and engineering reference. Limine themes must use Limine's own configuration and supported styling options; GRUB's `theme.txt` files are not drop-in Limine themes. Adapt each composition to the bootloader instead of promising identical layouts.
-
-## Planned features
-
-- **Native theme packages:** Limine configurations, backgrounds, color palettes, and any required supporting assets.
-- **Preview gallery:** search, style filters, light/dark website modes, and theme details.
-- **Interactive previews:** keyboard navigation, a rotating featured theme, and a clear distinction between browser approximations and actual bootloader output.
-- **Safe installation:** preflight checks, configuration backups, staged file updates, rollback on failure, and restore/uninstall support.
-- **QEMU testing:** isolated bootloader rendering and navigation checks at multiple resolutions, covering BIOS and UEFI where supported.
-- **Validation:** configuration checks, asset references, readability, catalog freshness, and license notices.
-
-## Development principles
-
-1. Treat native Limine configuration as the source of truth for each theme.
-2. Keep supplied background artwork unchanged; add supporting artwork separately when the bootloader supports it.
-3. Check actual Limine output in QEMU before claiming a browser preview is faithful.
-4. Keep text and selection states readable at the resolutions a theme claims to support.
-5. Test installers against disposable filesystems before touching a host bootloader.
-6. Preserve unrelated boot entries and user configuration.
-7. Bundle font and artwork attribution and applicable notices with distributed assets.
-8. Describe implemented behavior honestly; do not label planned features as working.
-
-## Getting started
-
-Clone the repository:
-
-```bash
-git clone https://github.com/KADHIRAVANEG/limine-themes.git
-cd limine-themes
+```sh
+npm ci
+python3 -m http.server 8000 --bind 127.0.0.1
+# Open http://127.0.0.1:8000
 ```
 
-For the reference implementation:
+You can also open `index.html` directly while offline: the generated catalog
+bundles the native configuration text and all artwork/UI assets are local.
+Search by name/style, filter artwork styles, and open any theme. The featured
+monitor cycles through every theme at 10-second intervals, pauses when hidden
+or a dialog is open, and offers pause/resume. Reduced-motion preferences pause
+autoplay initially. The monitor always opens its currently displayed theme.
 
-```bash
-git clone https://github.com/KADHIRAVANEG/grub-themes.git
+Light/dark mode follows the system initially and remembers explicit choices when
+storage is available. Dark mode uses neutral `#242424`, `#2e2e2e`, and `#383838`.
+Site mode does not change theme artwork or preview colors.
+
+The preview receives keyboard focus immediately. Up/Down, Home/End, Enter/Space/
+Right and number-key activation approximate Limine's flat menu behavior. Click
+entries or accessible selection buttons, try 1024×768/1280×720/1920×1080, simulate
+a boot and reset, or enter fullscreen. Copy/Close keep their normal keyboard
+behavior. Simulation starts no OS and does not emulate the native config editor,
+firmware setup, or nested directories. Browser fonts and firmware help differ:
+**these are approximations, not pixel-identical bootloader screenshots**.
+
+## Install a theme
+
+Use an existing supported Limine installation and read
+[installation/recovery](docs/INSTALLER.md) before running as root:
+
+```sh
+./install.sh --list
+sudo ./install.sh miku
+# If discovery finds multiple configs, select the one Limine actually loads:
+sudo ./install.sh --config /boot/limine/limine.conf kyoto
+sudo ./install.sh --uninstall       # restore appearance; keep later entry edits
+sudo ./install.sh --restore         # restore exact original config, including entries
 ```
 
-There is no installation command for this project yet. Theme and installer instructions will be added when their implementations have been tested.
+The installer changes appearance options in the selected native configuration
+and copies a versioned asset directory beside it. It preserves unrelated entries,
+settings and the original backup; stages and verifies asset copies; atomically
+activates the config; and rolls back failures. Failed rollback retains recovery
+snapshots and assets. `--purge` is explicit and reference-aware. It never installs
+bootloader binaries, writes boot sectors, changes firmware, or enrolls config
+hashes. Secure Boot/hash-enrolled and macro/SMBIOS configs require manual handling.
+No real installer invocation was used during development or tests.
 
-## Planned repository structure
+## Development and verification
 
-The following is the intended structure, not a list of files already implemented:
+Requires Node.js 22+, Python 3.10+, and development dependencies:
 
-```text
-limine-themes/
-├── README.md
-├── LICENSE
-├── themes.json                 # Theme metadata and attribution
-├── themes/
-│   └── <theme>/                # Native configuration and theme assets
-├── index.html                  # Preview gallery
-├── styles.css
-├── app.js
-├── tools/                      # Catalog, preview, and QEMU tooling
-├── tests/                      # Configuration, asset, and installer checks
-└── docs/                       # Authoring, installation, and test guidance
+```sh
+python3 -m venv .venv
+.venv/bin/pip install -r requirements-dev.txt
+source .venv/bin/activate
+npm ci
+npx playwright install chromium
+npm run catalog                    # after changing manifests/native configs
+npm test                           # static validation + isolated installer tests
+npm run test:browser
+npm run snapshot -- miku 1024x768   # complete browser menu, not background-only
+npm run build                      # validates, then stages artifacts/site only
 ```
 
-## Roadmap
+An existing Chromium-family browser can be selected with
+`BROWSER_EXECUTABLE=/path/to/browser`; the test helper also recognizes common local
+Chromium, Chrome and Brave paths. Browser tests include file:// operation,
+slideshow full-loop virtual timing, immediate keys, copy/close, fullscreen,
+resolution, color-mode persistence/storage failure, unchanged artwork pixels,
+and 320/390/768/1440-pixel layouts.
 
-- [ ] Verify native styling capabilities against the targeted Limine version.
-- [ ] Build and test one reference theme in an isolated QEMU VM.
-- [ ] Establish a theme manifest and document the package format.
-- [ ] Adapt selected backgrounds and compositions from `grub-themes`.
-- [ ] Build the source-driven preview website.
-- [ ] Add asset validation and reproducible VM screenshots.
-- [ ] Implement and test installer backup, rollback, and restore behavior.
-- [ ] Publish a tested initial theme collection.
+For actual bootloader output (QEMU, xorriso, make/C compiler and OVMF required):
 
-## Contributing
+```sh
+bash tools/setup-qemu.sh            # pinned official binaries in ignored artifacts/
+python3 tools/qemu-test.py all       # BIOS + UEFI, both requested resolutions
+python3 tools/qemu-test.py miku --entries 70
+python3 tools/contact-sheets.py
+python3 tools/verify-qemu.py
+npm run catalog
+```
 
-Bug reports, theme ideas, and contributions are welcome. Include the Limine version, firmware mode, display resolution, and screenshots when reporting rendering issues. For new artwork or fonts, include source and license information.
+The harness creates temporary hybrid ISOs and supplies **no host disks**. Tests
+capture menus at 1920×1080 and 1024×768 and verify changed selection, dimensions
+and hashes. 128 collection capture pairs plus four long-list pairs were captured.
+All four contact sheets were inspected; selected full-size screenshots received
+closer review. [Evidence index](docs/qemu-results.json) and
+[review record](docs/visual-review.json) distinguish capture from review.
+Menu rendering is **not proof of an installed OS boot**. Logs, screenshots and
+contact sheets remain locally in `artifacts/qemu/`; representative native images
+are committed in [docs/evidence](docs/evidence).
 
-Start by reviewing the [grub-themes reference](https://github.com/KADHIRAVANEG/grub-themes) and the [official Limine documentation](https://github.com/Limine-Bootloader/Limine).
+See [testing details](docs/TESTING.md), [theme authoring](docs/THEME-AUTHORING.md),
+and [asset/font credits](docs/ASSET-CREDITS.md). The compact built-in 8×16 font
+avoids help collisions at 1024×768 but appears small at 1080p. Unchanged artwork
+can contain decorative GRUB wording. Real hardware and real OS boot are untested.
 
-## Author
+## CI and publication
 
-**KADHIRAVANEG** — Kadhiravan E.G.
+Every push/PR validates all packages and assets, runs isolated installer/browser
+checks, and stages a website artifact. No path filter skips artwork changes.
+A manual QEMU workflow retains VM evidence. Website publication is a separate
+manual workflow requiring the literal `publish` approval input; its deployment
+job depends on successful static, installer, browser and staging checks. Configure
+the GitHub Pages environment's required reviewers for an additional review gate.
+No merge, push, workflow dispatch or publication is performed by local builds.
 
-- [GitHub](https://github.com/KADHIRAVANEG)
-- [GRUB theme collection](https://github.com/KADHIRAVANEG/grub-themes)
+## Licensing
 
-## License
-
-Project code and documentation are available under the [MIT License](LICENSE). Artwork, fonts, and other third-party assets retain their applicable licenses and must include their own notices when added.
+Project code/docs: [MIT](LICENSE). Artwork: KADHIRAVANEG, **owner-confirmed**,
+included with owner permission; no separate standard artwork license specified.
+Native font is provided by Limine, with upstream notices copied into each theme.
+Website Space Grotesk uses SIL OFL 1.1 with bundled notice. See
+[credits](docs/ASSET-CREDITS.md); do not treat the project MIT license as a separate
+artwork license.
