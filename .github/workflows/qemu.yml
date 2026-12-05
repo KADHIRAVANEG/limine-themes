@@ -1,0 +1,28 @@
+name: Manual native QEMU evidence
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  qemu:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: sudo apt-get update && sudo apt-get install -y qemu-system-x86 xorriso ovmf build-essential
+      - run: pip install -r requirements-dev.txt
+      - run: bash tools/setup-qemu.sh
+      - run: python3 tools/qemu-test.py all
+      - run: python3 tools/qemu-test.py miku --entries 70
+      - run: python3 tools/contact-sheets.py
+      - run: python3 tools/verify-qemu.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: native-qemu-evidence
+          path: |
+            artifacts/qemu
+            docs/qemu-results.json

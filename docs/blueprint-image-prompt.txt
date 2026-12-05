@@ -1,0 +1,2 @@
+Tool: built-in imagegen (edit mode). Original: themes/blueprint/background.png. Output: themes/blueprint/native-wallpaper.png.
+Prompt: Recompose the cobalt engineering blueprint as a centered motherboard drawing. Remove GRUB labels, title blocks, dimensions, and the old right-hand menu. Keep grid, pale technical lines, and thin border. Put a clear empty CPU socket at the exact center for real native menu text. Keep upper area quiet for native help. No fake boot entries or navigation text. Preserve original as a separate file.

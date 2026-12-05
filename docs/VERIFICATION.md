@@ -1,0 +1,34 @@
+# Local verification — 2026-12-05
+
+VERDICT: PASS — functional checks; original-art readability limitations remain.
+
+- `npm test`: 21 themes, both native presets, manifest mutation checks and 24
+  isolated installer tests passed, including original-art tint installation,
+  switching back to an untinted theme and exact restoration.
+- Browser: 113 assertions passed against file://. Five native previews use the
+  configured approximately 15% black tint; all others remain transparent.
+- QEMU: 88 exact-resolution framebuffer/changed-selection pairs verified using
+  Limine 10.8.5, BIOS/UEFI and both 1920×1080 / 1024×768 presets. The five restored
+  original-art themes were recaptured after their last changes. Evidence now
+  includes wallpaper hashes as well as configuration hashes.
+- Full-size BIOS 1080p screenshots reviewed for all five restored originals and
+  the retained Street/Nimbus scenes. Original scenes overlap some text; subtle
+  tint does not guarantee readability. Native captures are not OS boot proof.
+  Current contact sheets are retained but not marked as newly visually reviewed.
+- Contrast sampling includes configured tint. Sixteen theme/resolution
+  combinations remain below 4.5:1 in at least one sample rectangle: the five
+  original-art themes and three previously owner-deferred superhero themes.
+  These are recorded warnings, not readability passes. All other samples pass.
+- Original artwork matches the read-only local grub-themes reference byte for
+  byte. Gas Station, BMW, Road King, BMW GTR and YoRHa select original bitmaps;
+  their generated replacements were removed. Street/Nimbus retain their full
+  scenes. Omnitrix, Celebrate and Blueprint remain unchanged.
+- Complete browser snapshots were refreshed at both exact resolutions for all
+  affected themes. Browser rendering remains approximate.
+- Static site build and Git whitespace checks passed. No host bootloader writes,
+  real installation, push, merge or publication took place.
+
+Website: http://127.0.0.1:8000/ (local only).
+Native screenshots, logs and contact sheets remain in artifacts/qemu.
+Built-in imagegen prompt records for retained adaptations are in
+native-artwork-prompts.json; active five restored originals have no AI edits.

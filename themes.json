@@ -1,0 +1,2370 @@
+[
+  {
+    "slug": "miku",
+    "title": "Miku",
+    "tagline": "Cyan Vocaloid silhouette against a black canvas.",
+    "tags": [
+      "anime",
+      "neon",
+      "illustration"
+    ],
+    "layoutLabel": "Native centered terminal",
+    "background": "themes/miku/native-wallpaper.png",
+    "backgroundSha256": "d5550e564790609036f50a1d0c5dec149e07a233ea853c6a9b7823e190dfddc5",
+    "menu": {
+      "entries": [
+        "Arch Linux",
+        "Advanced options",
+        "Ubuntu 24.04 LTS",
+        "Windows Boot Manager",
+        "UEFI Firmware"
+      ],
+      "selected": 0
+    },
+    "attribution": {
+      "artwork": {
+        "author": "KADHIRAVANEG",
+        "status": "owner-confirmed",
+        "date": "2026-12-05",
+        "license": "Owner permission; no separate standard artwork license specified."
+      },
+      "font": {
+        "family": "Limine built-in 8x16",
+        "notice": "themes/miku/LIMINE-LICENSE"
+      },
+      "adaptation": {
+        "status": "AI-assisted composition",
+        "tool": "built-in imagegen",
+        "date": "2026-12-05",
+        "originalPreserved": true,
+        "promptRecord": "docs/native-artwork-prompts.json"
+      }
+    },
+    "testing": {
+      "runs": [
+        {
+          "slug": "miku",
+          "firmware": "bios",
+          "resolution": "1920x1080",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": true,
+          "configFile": "themes/miku/theme.conf",
+          "configSha256": "dd0f428de7d7b16f3449d477848997ef922d00616c6d913752e4693e92d22506",
+          "screenshot": "artifacts/qemu/miku-bios-1920x1080.png",
+          "sha256": "dfc5caa3243d5c5e09439e9d4657b26452e02771a36718cd1b839ff6c2767d29",
+          "wallpaperSha256": "d5550e564790609036f50a1d0c5dec149e07a233ea853c6a9b7823e190dfddc5",
+          "selectedSha256": "5b6c40b504a8cc0008e9f0454e54332bc098d202cd1b05220a4237fd8ac85b5d",
+          "visualFindings": [
+            "White silhouette moved left, leaving large native menu/help unobstructed on black; no tint."
+          ],
+          "reviewScope": "full-size screenshot"
+        },
+        {
+          "slug": "miku",
+          "firmware": "uefi",
+          "resolution": "1920x1080",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/miku/theme.conf",
+          "configSha256": "dd0f428de7d7b16f3449d477848997ef922d00616c6d913752e4693e92d22506",
+          "screenshot": "artifacts/qemu/miku-uefi-1920x1080.png",
+          "sha256": "840e6109ccf63bd2dcda2b1a89955f40e87657d8b746f694d66eb3ba6872cdf2",
+          "wallpaperSha256": "d5550e564790609036f50a1d0c5dec149e07a233ea853c6a9b7823e190dfddc5",
+          "selectedSha256": "36cc08b05ad3044af249834520afa2404ee7371492187b953ca1d691473dd17e",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        },
+        {
+          "slug": "miku",
+          "firmware": "bios",
+          "resolution": "1024x768",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/miku/compact.conf",
+          "configSha256": "ed297f85f12750de5e7afcc740171606b794e7bc17e8adf793ab3d58295848cf",
+          "screenshot": "artifacts/qemu/miku-bios-1024x768.png",
+          "sha256": "e3cb5e31719c0736b89dc3430abbfdf2150f0dbdc81d25b26ee7297a83986fd4",
+          "wallpaperSha256": "d5550e564790609036f50a1d0c5dec149e07a233ea853c6a9b7823e190dfddc5",
+          "selectedSha256": "c41b69ccceab738bf9b2415a2725f85e9025eb7a0e041f26b5cc77562f31ff03",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        },
+        {
+          "slug": "miku",
+          "firmware": "uefi",
+          "resolution": "1024x768",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/miku/compact.conf",
+          "configSha256": "ed297f85f12750de5e7afcc740171606b794e7bc17e8adf793ab3d58295848cf",
+          "screenshot": "artifacts/qemu/miku-uefi-1024x768.png",
+          "sha256": "a5b882d9ccc3e179428557d6191a133a981677680f3ad58a622a231ff5f2dd3a",
+          "wallpaperSha256": "d5550e564790609036f50a1d0c5dec149e07a233ea853c6a9b7823e190dfddc5",
+          "selectedSha256": "89e3ec10f32cd9e99789f1a7f5115da2aeb7511fad9d6e90d43cb2291d691918",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        }
+      ]
+    },
+    "originalBackground": "themes/miku/background.png",
+    "originalBackgroundSha256": "e03eb3bc26f963f43f6da7fa3d207178194ae3c9f44d5aa2b5c7e36673afc33d",
+    "backgroundSource": "AI-assisted native subject-placement adaptation; original retained unchanged.",
+    "subjectPlacement": "left"
+  },
+  {
+    "slug": "penguin",
+    "title": "Penguin",
+    "tagline": "Tux illustration with a warm amber accent.",
+    "tags": [
+      "tux",
+      "classic",
+      "terminal"
+    ],
+    "layoutLabel": "Native centered terminal",
+    "background": "themes/penguin/native-wallpaper.png",
+    "backgroundSha256": "5d4ff73383837855fbea6eb288b675d615e59cf7372d7299ed2d222f86456ae6",
+    "menu": {
+      "entries": [
+        "Arch Linux",
+        "Advanced options",
+        "Ubuntu 24.04 LTS",
+        "Windows Boot Manager",
+        "UEFI Firmware"
+      ],
+      "selected": 0
+    },
+    "attribution": {
+      "artwork": {
+        "author": "KADHIRAVANEG",
+        "status": "owner-confirmed",
+        "date": "2026-12-05",
+        "license": "Owner permission; no separate standard artwork license specified."
+      },
+      "font": {
+        "family": "Limine built-in 8x16",
+        "notice": "themes/penguin/LIMINE-LICENSE"
+      },
+      "adaptation": {
+        "status": "AI-assisted composition",
+        "tool": "built-in imagegen",
+        "date": "2026-12-05",
+        "originalPreserved": true,
+        "promptRecord": "docs/native-artwork-prompts.json"
+      }
+    },
+    "testing": {
+      "runs": [
+        {
+          "slug": "penguin",
+          "firmware": "bios",
+          "resolution": "1920x1080",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/penguin/theme.conf",
+          "configSha256": "29ea6ddb012424aef3cd0bb3098c2b4bc074dc2f2eaeefb2d552816d86dcd6ec",
+          "screenshot": "artifacts/qemu/penguin-bios-1920x1080.png",
+          "sha256": "f326179528b5b6ba0312717f129aebfaa31a69d32fb4680a5421a0965b8e3a78",
+          "wallpaperSha256": "5d4ff73383837855fbea6eb288b675d615e59cf7372d7299ed2d222f86456ae6",
+          "selectedSha256": "10639dfaec4a301bd9971c81554fd0893254d1acc2b19278d63222d2def900d0",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        },
+        {
+          "slug": "penguin",
+          "firmware": "uefi",
+          "resolution": "1920x1080",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/penguin/theme.conf",
+          "configSha256": "29ea6ddb012424aef3cd0bb3098c2b4bc074dc2f2eaeefb2d552816d86dcd6ec",
+          "screenshot": "artifacts/qemu/penguin-uefi-1920x1080.png",
+          "sha256": "121302ea4afc484f20794c9affb434680b80d33b0948ab580a20be55d96493c9",
+          "wallpaperSha256": "5d4ff73383837855fbea6eb288b675d615e59cf7372d7299ed2d222f86456ae6",
+          "selectedSha256": "7e243bab1aacface1b070be3b63e9b10aff6a2a4fc74443355faec6d258e0046",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        },
+        {
+          "slug": "penguin",
+          "firmware": "bios",
+          "resolution": "1024x768",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/penguin/compact.conf",
+          "configSha256": "d2e0ac2486102f126151590df837ebd95aa1e0f108eecd5b2ec5f59a29abb44c",
+          "screenshot": "artifacts/qemu/penguin-bios-1024x768.png",
+          "sha256": "b2d6fc98e4aef6a23e31eccb13d2f0918b1f154c86208a3927838dcf98ffb6dc",
+          "wallpaperSha256": "5d4ff73383837855fbea6eb288b675d615e59cf7372d7299ed2d222f86456ae6",
+          "selectedSha256": "d6a9c8011fb126262dc07cf62d9f5e47632154c926f68659e51d770a600ccbf5",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        },
+        {
+          "slug": "penguin",
+          "firmware": "uefi",
+          "resolution": "1024x768",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/penguin/compact.conf",
+          "configSha256": "d2e0ac2486102f126151590df837ebd95aa1e0f108eecd5b2ec5f59a29abb44c",
+          "screenshot": "artifacts/qemu/penguin-uefi-1024x768.png",
+          "sha256": "6638dee1fc8a72101b88a1ba415ebc5a97aeca76be42e2825954baa96e5e3997",
+          "wallpaperSha256": "5d4ff73383837855fbea6eb288b675d615e59cf7372d7299ed2d222f86456ae6",
+          "selectedSha256": "a83664da2e2e99da75a18f3a611e8d521c12698a78b117c9da6af8946ff0daa4",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        }
+      ]
+    },
+    "originalBackground": "themes/penguin/background.png",
+    "originalBackgroundSha256": "7f779de07df1901ca20fb7da0c6018dca36546c869702bc092c5fc3cd4ca49ee",
+    "backgroundSource": "AI-assisted native subject-placement adaptation; original retained unchanged.",
+    "subjectPlacement": "right"
+  },
+  {
+    "slug": "nes",
+    "title": "NES",
+    "tagline": "Red and charcoal artwork inspired by an 8-bit console.",
+    "tags": [
+      "8bit",
+      "retro",
+      "pixel",
+      "gaming"
+    ],
+    "layoutLabel": "Native centered terminal",
+    "background": "themes/nes/native-wallpaper.png",
+    "backgroundSha256": "56ce518f83e8821003c07b24dbc0229a7be3b1ce5fd4c9db60625cd6bb6bfa30",
+    "menu": {
+      "entries": [
+        "Arch Linux",
+        "Advanced options",
+        "Ubuntu 24.04 LTS",
+        "Windows Boot Manager",
+        "UEFI Firmware"
+      ],
+      "selected": 0
+    },
+    "attribution": {
+      "artwork": {
+        "author": "KADHIRAVANEG",
+        "status": "owner-confirmed",
+        "date": "2026-12-05",
+        "license": "Owner permission; no separate standard artwork license specified."
+      },
+      "font": {
+        "family": "Limine built-in 8x16",
+        "notice": "themes/nes/LIMINE-LICENSE"
+      },
+      "adaptation": {
+        "status": "AI-assisted composition",
+        "tool": "built-in imagegen",
+        "date": "2026-12-05",
+        "originalPreserved": true,
+        "promptRecord": "docs/native-artwork-prompts.json"
+      }
+    },
+    "testing": {
+      "runs": [
+        {
+          "slug": "nes",
+          "firmware": "bios",
+          "resolution": "1920x1080",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/nes/theme.conf",
+          "configSha256": "485b7037be6ec7af820e3481651c755ab8eadbb549afc58b84c2b1aa36e15e7f",
+          "screenshot": "artifacts/qemu/nes-bios-1920x1080.png",
+          "sha256": "e1fb4ef1d34bb026842bd1bc33db6ee0cad135a21a61f03557094df148d66f07",
+          "wallpaperSha256": "56ce518f83e8821003c07b24dbc0229a7be3b1ce5fd4c9db60625cd6bb6bfa30",
+          "selectedSha256": "5252a2c3774d15c451e2392b0b01f36fb21b9faf0d90422dee28fe3bd6240354",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        },
+        {
+          "slug": "nes",
+          "firmware": "uefi",
+          "resolution": "1920x1080",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/nes/theme.conf",
+          "configSha256": "485b7037be6ec7af820e3481651c755ab8eadbb549afc58b84c2b1aa36e15e7f",
+          "screenshot": "artifacts/qemu/nes-uefi-1920x1080.png",
+          "sha256": "601753b800f698cc156405187409cef26d0ccccd588a72ddcf1cc8579dbae411",
+          "wallpaperSha256": "56ce518f83e8821003c07b24dbc0229a7be3b1ce5fd4c9db60625cd6bb6bfa30",
+          "selectedSha256": "a6d2251737ea3adf17a59953ce8bba723e32bd70413ed77dac0b6ae79b6a795c",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        },
+        {
+          "slug": "nes",
+          "firmware": "bios",
+          "resolution": "1024x768",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/nes/compact.conf",
+          "configSha256": "15ac86f3e6634a31eeda4eb8ca9e854726ec77d65934f65ef594919c1a2f3105",
+          "screenshot": "artifacts/qemu/nes-bios-1024x768.png",
+          "sha256": "ffb8c1aaeec707c001480161ffcc0f4347f02343195e2787027fbded754a0cb0",
+          "wallpaperSha256": "56ce518f83e8821003c07b24dbc0229a7be3b1ce5fd4c9db60625cd6bb6bfa30",
+          "selectedSha256": "ccbaaf6dbaf3dc36c9d269d72d196669171702d582dd11996ab150b924047ae6",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        },
+        {
+          "slug": "nes",
+          "firmware": "uefi",
+          "resolution": "1024x768",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/nes/compact.conf",
+          "configSha256": "15ac86f3e6634a31eeda4eb8ca9e854726ec77d65934f65ef594919c1a2f3105",
+          "screenshot": "artifacts/qemu/nes-uefi-1024x768.png",
+          "sha256": "9f4c95826c4cae0bd08a80a6e8609d0f0c0c221c79ec2903d1b583e750804be1",
+          "wallpaperSha256": "56ce518f83e8821003c07b24dbc0229a7be3b1ce5fd4c9db60625cd6bb6bfa30",
+          "selectedSha256": "8879ca018b4e1dd26e2774b1d2682f3bdbdd3d30e0bcf5f995bb16d239beac7b",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        }
+      ]
+    },
+    "originalBackground": "themes/nes/background.jpg",
+    "originalBackgroundSha256": "d2ea5b2f5ac8a50d0f9bff2eb33e0a5321348b2ed641fe291d07ea99463f4afd",
+    "subjectPlacement": "right",
+    "backgroundSource": "AI-assisted native subject-placement adaptation; original retained unchanged."
+  },
+  {
+    "slug": "nimbus",
+    "title": "Nimbus",
+    "tagline": "Purple skies and a softly lit illustrated room.",
+    "tags": [
+      "ambient",
+      "cozy",
+      "minimal"
+    ],
+    "layoutLabel": "Native centered terminal",
+    "background": "themes/nimbus/native-wallpaper.png",
+    "backgroundSha256": "c0b81d3d6f26a801eddd73641047703f115a31bfe866c521ee7289c63cff3745",
+    "menu": {
+      "entries": [
+        "Arch Linux",
+        "Advanced options",
+        "Ubuntu 24.04 LTS",
+        "Windows Boot Manager",
+        "UEFI Firmware"
+      ],
+      "selected": 0
+    },
+    "attribution": {
+      "artwork": {
+        "author": "KADHIRAVANEG",
+        "status": "owner-confirmed",
+        "date": "2026-12-05",
+        "license": "Owner permission; no separate standard artwork license specified."
+      },
+      "font": {
+        "family": "Limine built-in 8x16",
+        "notice": "themes/nimbus/LIMINE-LICENSE"
+      },
+      "adaptation": {
+        "status": "AI-assisted composition",
+        "tool": "built-in imagegen",
+        "date": "2026-12-05",
+        "originalPreserved": true,
+        "promptRecord": "docs/native-artwork-prompts.json"
+      }
+    },
+    "testing": {
+      "runs": [
+        {
+          "slug": "nimbus",
+          "firmware": "bios",
+          "resolution": "1920x1080",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": true,
+          "configFile": "themes/nimbus/theme.conf",
+          "configSha256": "2cf21ac09be64035653904725b9be856d29fca7e1e3e08d71ce06c9201d98ec2",
+          "screenshot": "artifacts/qemu/nimbus-bios-1920x1080.png",
+          "sha256": "8dc22c4fd4373cb9ee4885782ed98e26d30d23147cfcf6ca5e19539d358b347e",
+          "wallpaperSha256": "c0b81d3d6f26a801eddd73641047703f115a31bfe866c521ee7289c63cff3745",
+          "selectedSha256": "dc408811f6ea0a1eae2f4e693e0e59d67372ac86ddf50c59062db53f040f4e02",
+          "visualFindings": [
+            "Connected full-scene composition retained by owner; native sample menu sits in central dark window, no tint."
+          ],
+          "reviewScope": "full-size screenshot"
+        },
+        {
+          "slug": "nimbus",
+          "firmware": "uefi",
+          "resolution": "1920x1080",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/nimbus/theme.conf",
+          "configSha256": "2cf21ac09be64035653904725b9be856d29fca7e1e3e08d71ce06c9201d98ec2",
+          "screenshot": "artifacts/qemu/nimbus-uefi-1920x1080.png",
+          "sha256": "6d16d4f56e0d689f5e4ef0b224b6a1789ca5a6a3dd27712496384f75f5b723b4",
+          "wallpaperSha256": "c0b81d3d6f26a801eddd73641047703f115a31bfe866c521ee7289c63cff3745",
+          "selectedSha256": "bb5e781286c4072ac3b2313ee776604e5b02709d8f528a8ed0e1728b97c98e6a",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        },
+        {
+          "slug": "nimbus",
+          "firmware": "bios",
+          "resolution": "1024x768",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/nimbus/compact.conf",
+          "configSha256": "29662cb5ddb63f00bc563f1a01d75105c692a21f3a80d04aaff526f86ed8e238",
+          "screenshot": "artifacts/qemu/nimbus-bios-1024x768.png",
+          "sha256": "a48fc480b80d5af8de5c72937159f06c151f0a6128a17a7119cdcf803c78f034",
+          "wallpaperSha256": "c0b81d3d6f26a801eddd73641047703f115a31bfe866c521ee7289c63cff3745",
+          "selectedSha256": "ace7c786d4006146712bb7d69fccc2a488afe7578a154ad5828ede9689b1a4ec",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        },
+        {
+          "slug": "nimbus",
+          "firmware": "uefi",
+          "resolution": "1024x768",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/nimbus/compact.conf",
+          "configSha256": "29662cb5ddb63f00bc563f1a01d75105c692a21f3a80d04aaff526f86ed8e238",
+          "screenshot": "artifacts/qemu/nimbus-uefi-1024x768.png",
+          "sha256": "61bca770ade705aa5da25f5efda0877c02e8eda0ecdbe667cdb64f1cea3aa060",
+          "wallpaperSha256": "c0b81d3d6f26a801eddd73641047703f115a31bfe866c521ee7289c63cff3745",
+          "selectedSha256": "3bde7331d7b1c9a48eb99ac2fe24ee0e2cc026aca4fc5c40e3d364db939120ac",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        }
+      ]
+    },
+    "originalBackground": "themes/nimbus/background.png",
+    "originalBackgroundSha256": "8723c9fa8ad5a730a8bf0a5a7933a4f3a9eebab94ba9801258d3bd1dc1a68f6d",
+    "subjectPlacement": "center-clear full scene",
+    "backgroundSource": "AI-assisted connected full-scene adaptation with localized central menu clearance; original retained unchanged."
+  },
+  {
+    "slug": "street",
+    "title": "Street",
+    "tagline": "A neon city street with a cyan accent.",
+    "tags": [
+      "cyberpunk",
+      "neon",
+      "lofi"
+    ],
+    "layoutLabel": "Native centered terminal",
+    "background": "themes/street/native-wallpaper.png",
+    "backgroundSha256": "26138c1d8dbdfbaec41e2dbadeccceada42fc328129e1c81c7d3b937f79feb61",
+    "menu": {
+      "entries": [
+        "Arch Linux",
+        "Advanced options",
+        "Ubuntu 24.04 LTS",
+        "Windows Boot Manager",
+        "UEFI Firmware"
+      ],
+      "selected": 0
+    },
+    "attribution": {
+      "artwork": {
+        "author": "KADHIRAVANEG",
+        "status": "owner-confirmed",
+        "date": "2026-12-05",
+        "license": "Owner permission; no separate standard artwork license specified."
+      },
+      "font": {
+        "family": "Limine built-in 8x16",
+        "notice": "themes/street/LIMINE-LICENSE"
+      },
+      "adaptation": {
+        "status": "AI-assisted composition",
+        "tool": "built-in imagegen",
+        "date": "2026-12-05",
+        "originalPreserved": true,
+        "promptRecord": "docs/native-artwork-prompts.json"
+      }
+    },
+    "testing": {
+      "runs": [
+        {
+          "slug": "street",
+          "firmware": "bios",
+          "resolution": "1920x1080",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": true,
+          "configFile": "themes/street/theme.conf",
+          "configSha256": "7c346f5224cc96ff245a27c6ce265efe2073c0bd6e196b38c1effb42d6d51c28",
+          "screenshot": "artifacts/qemu/street-bios-1920x1080.png",
+          "sha256": "8aeb002f845af206687f86c79fb838314ae362c821a77d0bcd422b2becd21e3b",
+          "wallpaperSha256": "26138c1d8dbdfbaec41e2dbadeccceada42fc328129e1c81c7d3b937f79feb61",
+          "selectedSha256": "98a410e8a184099a543a18122241b2ccd883f0d5e86535d6f6a537395c170b9f",
+          "visualFindings": [
+            "Connected full-scene composition retained by owner; native sample menu sits in central dark window, no tint."
+          ],
+          "reviewScope": "full-size screenshot"
+        },
+        {
+          "slug": "street",
+          "firmware": "uefi",
+          "resolution": "1920x1080",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/street/theme.conf",
+          "configSha256": "7c346f5224cc96ff245a27c6ce265efe2073c0bd6e196b38c1effb42d6d51c28",
+          "screenshot": "artifacts/qemu/street-uefi-1920x1080.png",
+          "sha256": "5db1e874c685ba3c9f0ce8389d72b0ad9ea6989aad3ada9bd6550dcd611bb97c",
+          "wallpaperSha256": "26138c1d8dbdfbaec41e2dbadeccceada42fc328129e1c81c7d3b937f79feb61",
+          "selectedSha256": "0cd602c6bdd888eb3728b751777be3f32fa37639f259b3fa4e96d709fb647a5f",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        },
+        {
+          "slug": "street",
+          "firmware": "bios",
+          "resolution": "1024x768",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/street/compact.conf",
+          "configSha256": "190da757e8062be7ef19d66bbe1d447abbb2a8bd3feae3650389649805f0d450",
+          "screenshot": "artifacts/qemu/street-bios-1024x768.png",
+          "sha256": "acfa0c4428fdefcc1da7da6caa9610ac58242af8515717aa8ab9e74dc04d56e8",
+          "wallpaperSha256": "26138c1d8dbdfbaec41e2dbadeccceada42fc328129e1c81c7d3b937f79feb61",
+          "selectedSha256": "864a6dfb1a04d06d459ccea356aed8758770012662426475509d8de4f5e5dd3a",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        },
+        {
+          "slug": "street",
+          "firmware": "uefi",
+          "resolution": "1024x768",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/street/compact.conf",
+          "configSha256": "190da757e8062be7ef19d66bbe1d447abbb2a8bd3feae3650389649805f0d450",
+          "screenshot": "artifacts/qemu/street-uefi-1024x768.png",
+          "sha256": "d8ab29c84fd144d052d5cf99c800715d8160d7b3206e6fbf759990aec1acaff0",
+          "wallpaperSha256": "26138c1d8dbdfbaec41e2dbadeccceada42fc328129e1c81c7d3b937f79feb61",
+          "selectedSha256": "239f29cfe361e1ad6727389adb89624c59a7bdd0fa0392d429cdfebdf84a36df",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        }
+      ]
+    },
+    "originalBackground": "themes/street/background_ui.png",
+    "originalBackgroundSha256": "5027e8c5298c0edf1f1ce887fc68b72da65618638248460e0b2fdc86d953dcac",
+    "backgroundSource": "AI-assisted connected full-scene adaptation with localized central menu clearance; original retained unchanged.",
+    "subjectPlacement": "center-clear full scene"
+  },
+  {
+    "slug": "gas_station",
+    "title": "Gas Station",
+    "tagline": "A retro gas station at night with warm amber details.",
+    "tags": [
+      "ambient",
+      "lofi",
+      "cozy"
+    ],
+    "layoutLabel": "Native centered terminal",
+    "background": "themes/gas_station/background.png",
+    "backgroundSha256": "3602ec9ad2e5333c8b78b67c7cde18cd620293e525419d78d421c2a70c5ec402",
+    "menu": {
+      "entries": [
+        "Arch Linux",
+        "Advanced options",
+        "Ubuntu 24.04 LTS",
+        "Windows Boot Manager",
+        "UEFI Firmware"
+      ],
+      "selected": 0
+    },
+    "attribution": {
+      "artwork": {
+        "author": "KADHIRAVANEG",
+        "status": "owner-confirmed",
+        "date": "2026-12-05",
+        "license": "Owner permission; no separate standard artwork license specified."
+      },
+      "font": {
+        "family": "Limine built-in 8x16",
+        "notice": "themes/gas_station/LIMINE-LICENSE"
+      }
+    },
+    "testing": {
+      "runs": [
+        {
+          "slug": "gas_station",
+          "firmware": "bios",
+          "resolution": "1920x1080",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": true,
+          "configFile": "themes/gas_station/theme.conf",
+          "configSha256": "6678d8f1d1f6becb96d6ffc7bb32a16161a72e2712ae3994c90293828ef97b09",
+          "screenshot": "artifacts/qemu/gas_station-bios-1920x1080.png",
+          "sha256": "53df212a4693bc187efd9f2107f1adbbbf7a3c60ac690df40edeac2ae39afec8",
+          "wallpaperSha256": "3602ec9ad2e5333c8b78b67c7cde18cd620293e525419d78d421c2a70c5ec402",
+          "selectedSha256": "dc87ab64b1064240c1dd5bf95f277c853093c9a6125ccb25ea581611e1683c7c",
+          "visualFindings": [
+            "Unchanged original artwork with approximately 15% native black tint. Artwork remains full frame; bright/detail overlap and low contrast persist. This is not a readability pass."
+          ],
+          "reviewScope": "full-size screenshot"
+        },
+        {
+          "slug": "gas_station",
+          "firmware": "uefi",
+          "resolution": "1920x1080",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/gas_station/theme.conf",
+          "configSha256": "6678d8f1d1f6becb96d6ffc7bb32a16161a72e2712ae3994c90293828ef97b09",
+          "screenshot": "artifacts/qemu/gas_station-uefi-1920x1080.png",
+          "sha256": "2c9edc9d1580f6c456f8b8f013b158b9878fd26fa0b9e58f7b47fd6e3011935f",
+          "wallpaperSha256": "3602ec9ad2e5333c8b78b67c7cde18cd620293e525419d78d421c2a70c5ec402",
+          "selectedSha256": "6c5c3e3330d106173cf5a0b1fa9ff8a3a8b932181f371e54a3d193346382b5e4",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        },
+        {
+          "slug": "gas_station",
+          "firmware": "bios",
+          "resolution": "1024x768",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/gas_station/compact.conf",
+          "configSha256": "9fc7c863c9ae81fa778f47a43ed4712e6dcc5a22ab6a909a22142275a750b904",
+          "screenshot": "artifacts/qemu/gas_station-bios-1024x768.png",
+          "sha256": "e872998fe70aaf27a2d81fa70e56dd21bde364c17773882f726b12b1d579c6db",
+          "wallpaperSha256": "3602ec9ad2e5333c8b78b67c7cde18cd620293e525419d78d421c2a70c5ec402",
+          "selectedSha256": "31db989c5a8679ae2887b7981d90cea1dbc0419b9ba7f4cfc426d4b0da5a160a",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        },
+        {
+          "slug": "gas_station",
+          "firmware": "uefi",
+          "resolution": "1024x768",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/gas_station/compact.conf",
+          "configSha256": "9fc7c863c9ae81fa778f47a43ed4712e6dcc5a22ab6a909a22142275a750b904",
+          "screenshot": "artifacts/qemu/gas_station-uefi-1024x768.png",
+          "sha256": "30e03a60daf1fd2ec590d4a5000948ba0f810fb9f47d65766683d59e02bb4930",
+          "wallpaperSha256": "3602ec9ad2e5333c8b78b67c7cde18cd620293e525419d78d421c2a70c5ec402",
+          "selectedSha256": "c696d8437a99447863c7dccbdabaa53a172a39954af1126399de24f077986029",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        }
+      ]
+    },
+    "originalBackground": "themes/gas_station/background_ui.png",
+    "originalBackgroundSha256": "3af8e79376b9c6192ad9b741c2cd9d01a1d3eba0fd76554f9bf5da5dd021f62c",
+    "backgroundSource": "Owner original artwork, unchanged; subtle native black terminal tint.",
+    "subjectPlacement": "original",
+    "terminalTint": {
+      "colour": "000000",
+      "transparency": "d9",
+      "opacityPercent": 14.9,
+      "reason": "Owner requested minimal black tint on unchanged original artwork."
+    }
+  },
+  {
+    "slug": "bmw",
+    "title": "BMW",
+    "tagline": "Monochrome BMW photography.",
+    "tags": [
+      "automotive",
+      "cinematic",
+      "hud"
+    ],
+    "layoutLabel": "Native centered terminal",
+    "background": "themes/bmw/background.jpg",
+    "backgroundSha256": "f188f36d649f751f5315d402614a7405e20e8f8668aa2ba237904bf2b7f3fa29",
+    "menu": {
+      "entries": [
+        "Arch Linux",
+        "Advanced options",
+        "Ubuntu 24.04 LTS",
+        "Windows Boot Manager",
+        "UEFI Firmware"
+      ],
+      "selected": 0
+    },
+    "attribution": {
+      "artwork": {
+        "author": "KADHIRAVANEG",
+        "status": "owner-confirmed",
+        "date": "2026-12-05",
+        "license": "Owner permission; no separate standard artwork license specified."
+      },
+      "font": {
+        "family": "Limine built-in 8x16",
+        "notice": "themes/bmw/LIMINE-LICENSE"
+      }
+    },
+    "testing": {
+      "runs": [
+        {
+          "slug": "bmw",
+          "firmware": "bios",
+          "resolution": "1920x1080",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": true,
+          "configFile": "themes/bmw/theme.conf",
+          "configSha256": "440d6e24e25833c240cdfff4e3c9bfc8eef944bd71b6a66bca342ce3bf591c9a",
+          "screenshot": "artifacts/qemu/bmw-bios-1920x1080.png",
+          "sha256": "c025f3650ecb721b4efa7cb536454302367be4a8e9175e82c6717279dcd0ff99",
+          "wallpaperSha256": "f188f36d649f751f5315d402614a7405e20e8f8668aa2ba237904bf2b7f3fa29",
+          "selectedSha256": "7f253ba0b2d286d5c1bf7977462adbb1ab8a1af5f3251f65eafffa9d3f51c7f0",
+          "visualFindings": [
+            "Unchanged original artwork with approximately 15% native black tint. Artwork remains full frame; bright/detail overlap and low contrast persist. This is not a readability pass."
+          ],
+          "reviewScope": "full-size screenshot"
+        },
+        {
+          "slug": "bmw",
+          "firmware": "uefi",
+          "resolution": "1920x1080",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/bmw/theme.conf",
+          "configSha256": "440d6e24e25833c240cdfff4e3c9bfc8eef944bd71b6a66bca342ce3bf591c9a",
+          "screenshot": "artifacts/qemu/bmw-uefi-1920x1080.png",
+          "sha256": "cde1e5a5f41825620760ef45669ec788dacc94e9b863fbe2fa77a0a1bb664df6",
+          "wallpaperSha256": "f188f36d649f751f5315d402614a7405e20e8f8668aa2ba237904bf2b7f3fa29",
+          "selectedSha256": "f5c2c08fb80bc2fcb49f1195eeca8db716d9acfd091c80280c54fbb7127e2af2",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        },
+        {
+          "slug": "bmw",
+          "firmware": "bios",
+          "resolution": "1024x768",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/bmw/compact.conf",
+          "configSha256": "1278fca30b8ba2d7abdcb2854993303b6f24f2098bd630230654c2ce16374e05",
+          "screenshot": "artifacts/qemu/bmw-bios-1024x768.png",
+          "sha256": "015625b16c0df858475438abfaaaaf4fb3343632d30be87b38127753b1031c93",
+          "wallpaperSha256": "f188f36d649f751f5315d402614a7405e20e8f8668aa2ba237904bf2b7f3fa29",
+          "selectedSha256": "1e494aada5d2f7451d5d177362ab9834c2a38a3aa2b6d5c52a09a31d3dfad277",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        },
+        {
+          "slug": "bmw",
+          "firmware": "uefi",
+          "resolution": "1024x768",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/bmw/compact.conf",
+          "configSha256": "1278fca30b8ba2d7abdcb2854993303b6f24f2098bd630230654c2ce16374e05",
+          "screenshot": "artifacts/qemu/bmw-uefi-1024x768.png",
+          "sha256": "8fdda208589161a26eafdeed5e4ba4f38771ba00e38ba2548cbce735742bb465",
+          "wallpaperSha256": "f188f36d649f751f5315d402614a7405e20e8f8668aa2ba237904bf2b7f3fa29",
+          "selectedSha256": "0d84b728fc856641baac2c00034a263d454d6fedc9a5e3abeeb592623c0c0535",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        }
+      ]
+    },
+    "originalBackground": "themes/bmw/background.jpg",
+    "originalBackgroundSha256": "f188f36d649f751f5315d402614a7405e20e8f8668aa2ba237904bf2b7f3fa29",
+    "subjectPlacement": "original",
+    "backgroundSource": "Owner original artwork, unchanged; subtle native black terminal tint.",
+    "terminalTint": {
+      "colour": "000000",
+      "transparency": "d9",
+      "opacityPercent": 14.9,
+      "reason": "Owner requested minimal black tint on unchanged original artwork."
+    }
+  },
+  {
+    "slug": "celebrate",
+    "title": "Celebrate",
+    "tagline": "Hand-drawn figures and a quiet celebration.",
+    "tags": [
+      "minimal",
+      "illustration",
+      "editorial",
+      "light"
+    ],
+    "layoutLabel": "Native centered terminal",
+    "background": "themes/celebrate/native-wallpaper.png",
+    "backgroundSha256": "5d0753a7a641a2d0accdf8e160fc168cee488ae7133031aacac07988f4136976",
+    "menu": {
+      "entries": [
+        "Arch Linux",
+        "Advanced options",
+        "Ubuntu 24.04 LTS",
+        "Windows Boot Manager",
+        "UEFI Firmware"
+      ],
+      "selected": 0
+    },
+    "attribution": {
+      "artwork": {
+        "author": "KADHIRAVANEG",
+        "status": "owner-confirmed",
+        "date": "2026-12-05",
+        "license": "Owner permission; no separate standard artwork license specified."
+      },
+      "font": {
+        "family": "Limine built-in 8x16",
+        "notice": "themes/celebrate/LIMINE-LICENSE"
+      },
+      "adaptation": {
+        "status": "AI-assisted composition",
+        "tool": "built-in imagegen",
+        "date": "2026-12-05",
+        "originalPreserved": true,
+        "promptRecord": "docs/native-artwork-prompts.json"
+      }
+    },
+    "testing": {
+      "runs": [
+        {
+          "slug": "celebrate",
+          "firmware": "bios",
+          "resolution": "1920x1080",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": true,
+          "configFile": "themes/celebrate/theme.conf",
+          "configSha256": "6cc674c41f9a57a72838a32c287e96b94ccdaf4d03891d096d24ccc4887e827b",
+          "screenshot": "artifacts/qemu/celebrate-bios-1920x1080.png",
+          "sha256": "bc0e4942d6bf117a92e72c1fd89fc5a2c6cc13613aba85bbf6cd4645196ab38b",
+          "wallpaperSha256": "5d0753a7a641a2d0accdf8e160fc168cee488ae7133031aacac07988f4136976",
+          "selectedSha256": "6d9cda980883dc2e51ed3d7487d4b6bcc0bd672959e02e3514aa9bb9a3ea8ab1",
+          "visualFindings": [
+            "32-pixel native menu is clear; bottles and caption below it with a gap; no tint."
+          ],
+          "reviewScope": "full-size screenshot"
+        },
+        {
+          "slug": "celebrate",
+          "firmware": "uefi",
+          "resolution": "1920x1080",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/celebrate/theme.conf",
+          "configSha256": "6cc674c41f9a57a72838a32c287e96b94ccdaf4d03891d096d24ccc4887e827b",
+          "screenshot": "artifacts/qemu/celebrate-uefi-1920x1080.png",
+          "sha256": "bff13de005bb332fa47e530ed557eb66821a84f411b4cd116830836b01e88458",
+          "wallpaperSha256": "5d0753a7a641a2d0accdf8e160fc168cee488ae7133031aacac07988f4136976",
+          "selectedSha256": "721146272796a96b80e653b8e19ffbb490791bda18736b1ddb12445b542581aa",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        },
+        {
+          "slug": "celebrate",
+          "firmware": "bios",
+          "resolution": "1024x768",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/celebrate/compact.conf",
+          "configSha256": "365fb16d08212a10e90056e9717cd8375ed8cd0688b45fd894cf37e11f41b949",
+          "screenshot": "artifacts/qemu/celebrate-bios-1024x768.png",
+          "sha256": "e38af5164c9720797fee90396bf80bd45cda5255d7dda74b2f52aea11b9ad989",
+          "wallpaperSha256": "5d0753a7a641a2d0accdf8e160fc168cee488ae7133031aacac07988f4136976",
+          "selectedSha256": "79fbf66aa26ed0bab29a02f401e34071abad51363908fa1b9e27097df22ce332",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        },
+        {
+          "slug": "celebrate",
+          "firmware": "uefi",
+          "resolution": "1024x768",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/celebrate/compact.conf",
+          "configSha256": "365fb16d08212a10e90056e9717cd8375ed8cd0688b45fd894cf37e11f41b949",
+          "screenshot": "artifacts/qemu/celebrate-uefi-1024x768.png",
+          "sha256": "64c198c325bbb41acf6424afa2285b0fac18d8312158fbd0cd9c611960ab5aa0",
+          "wallpaperSha256": "5d0753a7a641a2d0accdf8e160fc168cee488ae7133031aacac07988f4136976",
+          "selectedSha256": "c33a2ecfd65c1b90bcb2556aa8b7f7103b062e075d420e34f2e4749ccd066de4",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        }
+      ]
+    },
+    "originalBackground": "themes/celebrate/background.jpg",
+    "originalBackgroundSha256": "58c1c8f10102e0360b3594e45734ecf4590ff250e3882596b875afa679b7695d",
+    "backgroundSource": "AI-assisted native subject-placement adaptation; original retained unchanged.",
+    "subjectPlacement": "bottom"
+  },
+  {
+    "slug": "ben",
+    "title": "Omnitrix",
+    "tagline": "Omnitrix character artwork with electric green accents.",
+    "tags": [
+      "cartoon",
+      "neon",
+      "gaming",
+      "circular"
+    ],
+    "layoutLabel": "Native centered terminal",
+    "background": "themes/ben/native-wallpaper.png",
+    "backgroundSha256": "6954a9c282f87fdab4923003a1bbe0cd3e4a7b365323d8abdd29f9680668eb0a",
+    "menu": {
+      "entries": [
+        "Arch Linux",
+        "Advanced options",
+        "Ubuntu 24.04 LTS",
+        "Windows Boot Manager",
+        "UEFI Firmware"
+      ],
+      "selected": 0
+    },
+    "attribution": {
+      "artwork": {
+        "author": "KADHIRAVANEG",
+        "status": "owner-confirmed",
+        "date": "2026-12-05",
+        "license": "Owner permission; no separate standard artwork license specified."
+      },
+      "font": {
+        "family": "Limine built-in 8x16",
+        "notice": "themes/ben/LIMINE-LICENSE"
+      },
+      "adaptation": {
+        "status": "AI-assisted composition",
+        "tool": "built-in imagegen",
+        "date": "2026-12-05",
+        "originalPreserved": true,
+        "promptRecord": "docs/native-artwork-prompts.json"
+      }
+    },
+    "testing": {
+      "runs": [
+        {
+          "slug": "ben",
+          "firmware": "bios",
+          "resolution": "1920x1080",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/ben/theme.conf",
+          "configSha256": "cb174b9bb79aa7bd1500ed11e4b799588d8003eb461e7a93d3e82fddd68a82a0",
+          "screenshot": "artifacts/qemu/ben-bios-1920x1080.png",
+          "sha256": "45a9af46aed1cf31b15bffbb00263f39def8956024487692776da863602f0538",
+          "wallpaperSha256": "6954a9c282f87fdab4923003a1bbe0cd3e4a7b365323d8abdd29f9680668eb0a",
+          "selectedSha256": "e98d03df393215e8437cbfb285c2ceb65a5b4be8335f8e40a02e475bab3a4874",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        },
+        {
+          "slug": "ben",
+          "firmware": "uefi",
+          "resolution": "1920x1080",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/ben/theme.conf",
+          "configSha256": "cb174b9bb79aa7bd1500ed11e4b799588d8003eb461e7a93d3e82fddd68a82a0",
+          "screenshot": "artifacts/qemu/ben-uefi-1920x1080.png",
+          "sha256": "daf123035e9a075e093fddc30c45b5a4ebbb18a2c5ffb0a21a0e6652096fe4bd",
+          "wallpaperSha256": "6954a9c282f87fdab4923003a1bbe0cd3e4a7b365323d8abdd29f9680668eb0a",
+          "selectedSha256": "0cfa28a54c38aeaa1ad9e6de91a2a230978e292a47b4de86e4ad785f0557b378",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        },
+        {
+          "slug": "ben",
+          "firmware": "bios",
+          "resolution": "1024x768",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/ben/compact.conf",
+          "configSha256": "4939693787bbc72bda8f55594cc4b82a13bad6c068b86a8d9bead0b8fad302d4",
+          "screenshot": "artifacts/qemu/ben-bios-1024x768.png",
+          "sha256": "66ce86d57f885f9ab353ad8fba28840a44119e877da7f0995ccf41e60a83b342",
+          "wallpaperSha256": "6954a9c282f87fdab4923003a1bbe0cd3e4a7b365323d8abdd29f9680668eb0a",
+          "selectedSha256": "60f7f7f8c35a4fecec987ac2b92775d5f6ba17fb773b4e6e2605d9de61327360",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        },
+        {
+          "slug": "ben",
+          "firmware": "uefi",
+          "resolution": "1024x768",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/ben/compact.conf",
+          "configSha256": "4939693787bbc72bda8f55594cc4b82a13bad6c068b86a8d9bead0b8fad302d4",
+          "screenshot": "artifacts/qemu/ben-uefi-1024x768.png",
+          "sha256": "e03d90cd775c3006e384308b9226776b4a35b0c17f288b7e0f2916e79ff66be3",
+          "wallpaperSha256": "6954a9c282f87fdab4923003a1bbe0cd3e4a7b365323d8abdd29f9680668eb0a",
+          "selectedSha256": "9f8665913101ef71232c35ddff48ea6cfd58a03fcb0e9d24537fe702f8dcf497",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        }
+      ]
+    },
+    "originalBackground": "themes/ben/background_ui.png",
+    "originalBackgroundSha256": "aeeebfe0cba34b088a5720ab1533409ee522d4b56327e074cb1201fb055486eb",
+    "backgroundSource": "AI-assisted native subject-placement adaptation; original retained unchanged.",
+    "subjectPlacement": "left"
+  },
+  {
+    "slug": "noir",
+    "title": "Noir",
+    "tagline": "Monochrome comic artwork with a stark silhouette.",
+    "tags": [
+      "noir",
+      "comic",
+      "monochrome",
+      "editorial"
+    ],
+    "layoutLabel": "Native centered terminal",
+    "background": "themes/noir/native-wallpaper.png",
+    "backgroundSha256": "442ae81d417e5d6140593649a5c8a90631a398ebd4273b1d79254eca5aff4822",
+    "menu": {
+      "entries": [
+        "Arch Linux",
+        "Advanced options",
+        "Ubuntu 24.04 LTS",
+        "Windows Boot Manager",
+        "UEFI Firmware"
+      ],
+      "selected": 0
+    },
+    "attribution": {
+      "artwork": {
+        "author": "KADHIRAVANEG",
+        "status": "owner-confirmed",
+        "date": "2026-12-05",
+        "license": "Owner permission; no separate standard artwork license specified."
+      },
+      "font": {
+        "family": "Limine built-in 8x16",
+        "notice": "themes/noir/LIMINE-LICENSE"
+      },
+      "adaptation": {
+        "status": "AI-assisted composition",
+        "tool": "built-in imagegen",
+        "date": "2026-12-05",
+        "originalPreserved": true,
+        "promptRecord": "docs/native-artwork-prompts.json"
+      }
+    },
+    "testing": {
+      "runs": [
+        {
+          "slug": "noir",
+          "firmware": "bios",
+          "resolution": "1920x1080",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/noir/theme.conf",
+          "configSha256": "a630b01f65adf0d18bfa330bcdc48dc6fa097cf0ae88ae4d670fd0ce0b697d26",
+          "screenshot": "artifacts/qemu/noir-bios-1920x1080.png",
+          "sha256": "550e84e6953d25d70f5600617cf94258c2e8bd6ac1591397a7a97e823f4b64a0",
+          "wallpaperSha256": "442ae81d417e5d6140593649a5c8a90631a398ebd4273b1d79254eca5aff4822",
+          "selectedSha256": "6192ac26f14b3866d6a45ed2fab7ffe4addeeec49c2d5d773002be45b0ec2be8",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        },
+        {
+          "slug": "noir",
+          "firmware": "uefi",
+          "resolution": "1920x1080",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/noir/theme.conf",
+          "configSha256": "a630b01f65adf0d18bfa330bcdc48dc6fa097cf0ae88ae4d670fd0ce0b697d26",
+          "screenshot": "artifacts/qemu/noir-uefi-1920x1080.png",
+          "sha256": "5d4f3aa56ff1b26c7afb9a80aeed87edcc26b2378cff73cec9cab73135c2dffd",
+          "wallpaperSha256": "442ae81d417e5d6140593649a5c8a90631a398ebd4273b1d79254eca5aff4822",
+          "selectedSha256": "7648045311621dd75fe5e9b570c478c9b47a791260b64350912f766f6d3bad59",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        },
+        {
+          "slug": "noir",
+          "firmware": "bios",
+          "resolution": "1024x768",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/noir/compact.conf",
+          "configSha256": "63547c5155268029c26ca5ae0adf50c87046ca546c78b2b63093426490ff34f0",
+          "screenshot": "artifacts/qemu/noir-bios-1024x768.png",
+          "sha256": "81bd96346b2dc080b03dfb84d41077e58322de68acb399d756da48427f7f7ffe",
+          "wallpaperSha256": "442ae81d417e5d6140593649a5c8a90631a398ebd4273b1d79254eca5aff4822",
+          "selectedSha256": "30951d75f72d22d701d4e177a070d016fdd3643c58a7556c15b6f3a7ababb520",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        },
+        {
+          "slug": "noir",
+          "firmware": "uefi",
+          "resolution": "1024x768",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/noir/compact.conf",
+          "configSha256": "63547c5155268029c26ca5ae0adf50c87046ca546c78b2b63093426490ff34f0",
+          "screenshot": "artifacts/qemu/noir-uefi-1024x768.png",
+          "sha256": "c65cec03a34f29da072f9bb22a57e9304b304e1a0f5d6db7c6c93f39b3de27f4",
+          "wallpaperSha256": "442ae81d417e5d6140593649a5c8a90631a398ebd4273b1d79254eca5aff4822",
+          "selectedSha256": "2d1cd7349f4eacc15349d17d81ba4f7a75de4281a8023aa632680df2cd7df585",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        }
+      ]
+    },
+    "originalBackground": "themes/noir/background.jpg",
+    "originalBackgroundSha256": "d2f1a458b869066cb0af9182bb8eb65072c89c764728e96129f7de9e0822c937",
+    "subjectPlacement": "left",
+    "backgroundSource": "AI-assisted native subject-placement adaptation; original retained unchanged."
+  },
+  {
+    "slug": "motorcycle",
+    "title": "Road King",
+    "tagline": "Motorcycle photography in warm road tones.",
+    "tags": [
+      "motorcycle",
+      "automotive",
+      "photography"
+    ],
+    "layoutLabel": "Native centered terminal",
+    "background": "themes/motorcycle/background.jpg",
+    "backgroundSha256": "aff4f8c25549c9a4fbf52646ed5fa0fbb2c4fd5e4ba50d1ba1383184436e18a5",
+    "menu": {
+      "entries": [
+        "Arch Linux",
+        "Advanced options",
+        "Ubuntu 24.04 LTS",
+        "Windows Boot Manager",
+        "UEFI Firmware"
+      ],
+      "selected": 0
+    },
+    "attribution": {
+      "artwork": {
+        "author": "KADHIRAVANEG",
+        "status": "owner-confirmed",
+        "date": "2026-12-05",
+        "license": "Owner permission; no separate standard artwork license specified."
+      },
+      "font": {
+        "family": "Limine built-in 8x16",
+        "notice": "themes/motorcycle/LIMINE-LICENSE"
+      }
+    },
+    "testing": {
+      "runs": [
+        {
+          "slug": "motorcycle",
+          "firmware": "bios",
+          "resolution": "1920x1080",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": true,
+          "configFile": "themes/motorcycle/theme.conf",
+          "configSha256": "2835ac77eef14e76ef712f10886c7790f3ee56fa209e9403fef537c5f07ec0e4",
+          "screenshot": "artifacts/qemu/motorcycle-bios-1920x1080.png",
+          "sha256": "6f71d2a4c8ea3d624905a528a03139903a5ac176a3120571856f599cd1f93a17",
+          "wallpaperSha256": "aff4f8c25549c9a4fbf52646ed5fa0fbb2c4fd5e4ba50d1ba1383184436e18a5",
+          "selectedSha256": "0785c92e55bf6cfa1ce071ada15ace972f5916a2c5d2a053e124c8ae883edb87",
+          "visualFindings": [
+            "Unchanged original artwork with approximately 15% native black tint. Artwork remains full frame; bright/detail overlap and low contrast persist. This is not a readability pass."
+          ],
+          "reviewScope": "full-size screenshot"
+        },
+        {
+          "slug": "motorcycle",
+          "firmware": "uefi",
+          "resolution": "1920x1080",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/motorcycle/theme.conf",
+          "configSha256": "2835ac77eef14e76ef712f10886c7790f3ee56fa209e9403fef537c5f07ec0e4",
+          "screenshot": "artifacts/qemu/motorcycle-uefi-1920x1080.png",
+          "sha256": "88470694faf432f78b09400071cb0d2b51d0315eb4efb502155b32f0554c22a7",
+          "wallpaperSha256": "aff4f8c25549c9a4fbf52646ed5fa0fbb2c4fd5e4ba50d1ba1383184436e18a5",
+          "selectedSha256": "b57ef023a7f667fd2f9283e5daa40d3d061f7e91cd6e64d1dd7546f470791134",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        },
+        {
+          "slug": "motorcycle",
+          "firmware": "bios",
+          "resolution": "1024x768",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/motorcycle/compact.conf",
+          "configSha256": "b9b43da039f3b53334abe91b8b09f359fc896c7f17ff826a8075ee4e8311655d",
+          "screenshot": "artifacts/qemu/motorcycle-bios-1024x768.png",
+          "sha256": "4ae45756a013a52e759c0174e91de3fcdabc8dc087d5a8f68cf1990f19b4b4fe",
+          "wallpaperSha256": "aff4f8c25549c9a4fbf52646ed5fa0fbb2c4fd5e4ba50d1ba1383184436e18a5",
+          "selectedSha256": "a63a65ee2350f66c149a8a9cd512719b323bd194058ed3513848a22717e48f97",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        },
+        {
+          "slug": "motorcycle",
+          "firmware": "uefi",
+          "resolution": "1024x768",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/motorcycle/compact.conf",
+          "configSha256": "b9b43da039f3b53334abe91b8b09f359fc896c7f17ff826a8075ee4e8311655d",
+          "screenshot": "artifacts/qemu/motorcycle-uefi-1024x768.png",
+          "sha256": "f9286bd2dbcb5dfa27a883f73d11868e4ac95c5aff9b42e7fafa49c91581af37",
+          "wallpaperSha256": "aff4f8c25549c9a4fbf52646ed5fa0fbb2c4fd5e4ba50d1ba1383184436e18a5",
+          "selectedSha256": "ff3eb2b33ca0a076a0ebb5124ddface7d3291a24167bddb4b1ae2dbb657fdd8b",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        }
+      ]
+    },
+    "originalBackground": "themes/motorcycle/background.jpg",
+    "originalBackgroundSha256": "aff4f8c25549c9a4fbf52646ed5fa0fbb2c4fd5e4ba50d1ba1383184436e18a5",
+    "subjectPlacement": "original",
+    "backgroundSource": "Owner original artwork, unchanged; subtle native black terminal tint.",
+    "terminalTint": {
+      "colour": "000000",
+      "transparency": "d9",
+      "opacityPercent": 14.9,
+      "reason": "Owner requested minimal black tint on unchanged original artwork."
+    }
+  },
+  {
+    "slug": "spider",
+    "title": "Spider",
+    "tagline": "Red and blue Spider-Man artwork.",
+    "tags": [
+      "superhero",
+      "cinematic",
+      "dark"
+    ],
+    "layoutLabel": "Native centered terminal",
+    "background": "themes/spider/background.jpg",
+    "backgroundSha256": "bc5d3045fe3d48ab78e80b4c303a21192b1f9d68177b24f41e2cd5380407c8fa",
+    "menu": {
+      "entries": [
+        "Arch Linux",
+        "Advanced options",
+        "Ubuntu 24.04 LTS",
+        "Windows Boot Manager",
+        "UEFI Firmware"
+      ],
+      "selected": 0
+    },
+    "attribution": {
+      "artwork": {
+        "author": "KADHIRAVANEG",
+        "status": "owner-confirmed",
+        "date": "2026-12-05",
+        "license": "Owner permission; no separate standard artwork license specified."
+      },
+      "font": {
+        "family": "Limine built-in 8x16",
+        "notice": "themes/spider/LIMINE-LICENSE"
+      }
+    },
+    "testing": {
+      "runs": [
+        {
+          "slug": "spider",
+          "firmware": "bios",
+          "resolution": "1920x1080",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/spider/theme.conf",
+          "configSha256": "789d88fcf150dff700fa70fad7a03750d886f68af0e6d35beeba4075de98de79",
+          "screenshot": "artifacts/qemu/spider-bios-1920x1080.png",
+          "sha256": "59a9902b5907d8345ceedc55cb753ecadba58e39644fa62e23d8198e17352449",
+          "wallpaperSha256": "bc5d3045fe3d48ab78e80b4c303a21192b1f9d68177b24f41e2cd5380407c8fa",
+          "selectedSha256": "e60e370aebc8585bd23365bdbc9c017725aa206a13ccbab4bbb6973670c1aade",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        },
+        {
+          "slug": "spider",
+          "firmware": "uefi",
+          "resolution": "1920x1080",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/spider/theme.conf",
+          "configSha256": "789d88fcf150dff700fa70fad7a03750d886f68af0e6d35beeba4075de98de79",
+          "screenshot": "artifacts/qemu/spider-uefi-1920x1080.png",
+          "sha256": "5178032d574f4180e452272859972aadf3d6198ff8db705f8cd91425e6cdee8e",
+          "wallpaperSha256": "bc5d3045fe3d48ab78e80b4c303a21192b1f9d68177b24f41e2cd5380407c8fa",
+          "selectedSha256": "1525e8055de82c6fdc7fc2b877b64cc702afd453988189e564de4e12416c7d55",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        },
+        {
+          "slug": "spider",
+          "firmware": "bios",
+          "resolution": "1024x768",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/spider/compact.conf",
+          "configSha256": "ef1ad13b075affad9be477177dda9cbee3e70063c874b3c859c1a135f9da0029",
+          "screenshot": "artifacts/qemu/spider-bios-1024x768.png",
+          "sha256": "82751c9c296db646320eac9edfdb653739c9209e78a9b4552e1b917232a0d6e8",
+          "wallpaperSha256": "bc5d3045fe3d48ab78e80b4c303a21192b1f9d68177b24f41e2cd5380407c8fa",
+          "selectedSha256": "59af76d4583759c6f209be75d402ece5dcf09a2f832ee7b2c157d6c633ffcdec",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        },
+        {
+          "slug": "spider",
+          "firmware": "uefi",
+          "resolution": "1024x768",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/spider/compact.conf",
+          "configSha256": "ef1ad13b075affad9be477177dda9cbee3e70063c874b3c859c1a135f9da0029",
+          "screenshot": "artifacts/qemu/spider-uefi-1024x768.png",
+          "sha256": "b0e457827f7708bf2e1df009133f0b192a33bdf21bb9e9878327032fbb7c0c80",
+          "wallpaperSha256": "bc5d3045fe3d48ab78e80b4c303a21192b1f9d68177b24f41e2cd5380407c8fa",
+          "selectedSha256": "4f56d19a2207bf2f0b66a11aa2c2c5a232754a04a31d7f35ced0a76a63158fc7",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "comic_spider",
+    "title": "Comic Spider",
+    "tagline": "Bold comic portrait on a black canvas.",
+    "tags": [
+      "superhero",
+      "comic",
+      "minimal"
+    ],
+    "layoutLabel": "Native centered terminal",
+    "background": "themes/comic_spider/background.jpg",
+    "backgroundSha256": "8007e843ef3dac36f5213bfda79acfb889e961c04bdeefbf5072b8f2e0f5e361",
+    "menu": {
+      "entries": [
+        "Arch Linux",
+        "Advanced options",
+        "Ubuntu 24.04 LTS",
+        "Windows Boot Manager",
+        "UEFI Firmware"
+      ],
+      "selected": 0
+    },
+    "attribution": {
+      "artwork": {
+        "author": "KADHIRAVANEG",
+        "status": "owner-confirmed",
+        "date": "2026-12-05",
+        "license": "Owner permission; no separate standard artwork license specified."
+      },
+      "font": {
+        "family": "Limine built-in 8x16",
+        "notice": "themes/comic_spider/LIMINE-LICENSE"
+      }
+    },
+    "testing": {
+      "runs": [
+        {
+          "slug": "comic_spider",
+          "firmware": "bios",
+          "resolution": "1920x1080",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/comic_spider/theme.conf",
+          "configSha256": "e84fbc8182728c1baf155101b8a474dea0d6be028bb7fc8ebf1297a7ba110158",
+          "screenshot": "artifacts/qemu/comic_spider-bios-1920x1080.png",
+          "sha256": "55bfee3fdbebb16d5586e7ae31cde66d267bd104b60d44124e5bb5d647eb5129",
+          "wallpaperSha256": "8007e843ef3dac36f5213bfda79acfb889e961c04bdeefbf5072b8f2e0f5e361",
+          "selectedSha256": "13cf5f0f792b563090699e0ba6b4beac39eee7115577b1026ce3f9e862e79b21",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        },
+        {
+          "slug": "comic_spider",
+          "firmware": "uefi",
+          "resolution": "1920x1080",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/comic_spider/theme.conf",
+          "configSha256": "e84fbc8182728c1baf155101b8a474dea0d6be028bb7fc8ebf1297a7ba110158",
+          "screenshot": "artifacts/qemu/comic_spider-uefi-1920x1080.png",
+          "sha256": "2789e7ca0d0c98866536d556ad679139457ae7448da15121acf7b0729280c706",
+          "wallpaperSha256": "8007e843ef3dac36f5213bfda79acfb889e961c04bdeefbf5072b8f2e0f5e361",
+          "selectedSha256": "07086cd479da0c5b18863383ff912fcda381b5f98b6ce07fda60f8b01be1e43a",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        },
+        {
+          "slug": "comic_spider",
+          "firmware": "bios",
+          "resolution": "1024x768",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/comic_spider/compact.conf",
+          "configSha256": "81f4b99412cd4265d868d88733ea10d6d75421da030c169eef954cbcf4fb149e",
+          "screenshot": "artifacts/qemu/comic_spider-bios-1024x768.png",
+          "sha256": "9ac79c49819f35f24fcea500e83ffd49c73115f008baa61f7e56932891d4c937",
+          "wallpaperSha256": "8007e843ef3dac36f5213bfda79acfb889e961c04bdeefbf5072b8f2e0f5e361",
+          "selectedSha256": "bb4aa2107fb8e991dd530fd63bfb979ae93b6bf9d04fe54a25386af473405f96",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        },
+        {
+          "slug": "comic_spider",
+          "firmware": "uefi",
+          "resolution": "1024x768",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/comic_spider/compact.conf",
+          "configSha256": "81f4b99412cd4265d868d88733ea10d6d75421da030c169eef954cbcf4fb149e",
+          "screenshot": "artifacts/qemu/comic_spider-uefi-1024x768.png",
+          "sha256": "e159edf0f445c4b4e421c85941471883f820e6b5fb47a7b29fb6beda4d6bb6f5",
+          "wallpaperSha256": "8007e843ef3dac36f5213bfda79acfb889e961c04bdeefbf5072b8f2e0f5e361",
+          "selectedSha256": "f295a8e393417e30e0ad38b33572367327a3e6c4faf90cf4a6a6cadc8d14b321",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "bmw_gtr",
+    "title": "BMW GTR",
+    "tagline": "BMW GTR garage photography with blue accents.",
+    "tags": [
+      "automotive",
+      "motorsport",
+      "photography"
+    ],
+    "layoutLabel": "Native centered terminal",
+    "background": "themes/bmw_gtr/background.jpg",
+    "backgroundSha256": "f6ecec1ee27428f32e1c99f5b17f411a05674ea8383e843dd68ea20221745e98",
+    "menu": {
+      "entries": [
+        "Arch Linux",
+        "Advanced options",
+        "Ubuntu 24.04 LTS",
+        "Windows Boot Manager",
+        "UEFI Firmware"
+      ],
+      "selected": 0
+    },
+    "attribution": {
+      "artwork": {
+        "author": "KADHIRAVANEG",
+        "status": "owner-confirmed",
+        "date": "2026-12-05",
+        "license": "Owner permission; no separate standard artwork license specified."
+      },
+      "font": {
+        "family": "Limine built-in 8x16",
+        "notice": "themes/bmw_gtr/LIMINE-LICENSE"
+      }
+    },
+    "testing": {
+      "runs": [
+        {
+          "slug": "bmw_gtr",
+          "firmware": "bios",
+          "resolution": "1920x1080",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": true,
+          "configFile": "themes/bmw_gtr/theme.conf",
+          "configSha256": "241805889064933e0d5e48e4d58d61d5afd59f1469c52a9d940e2e1e12bc139c",
+          "screenshot": "artifacts/qemu/bmw_gtr-bios-1920x1080.png",
+          "sha256": "c57581335dc7cd697fc49636234a8873adfe00dfc00f53bc58ca10a94bfb38ed",
+          "wallpaperSha256": "f6ecec1ee27428f32e1c99f5b17f411a05674ea8383e843dd68ea20221745e98",
+          "selectedSha256": "ba0292f4a8edf7b10082a0f6c614b64bf884ce535f27eff5ce963e304c796ba5",
+          "visualFindings": [
+            "Unchanged original artwork with approximately 15% native black tint. Artwork remains full frame; bright/detail overlap and low contrast persist. This is not a readability pass."
+          ],
+          "reviewScope": "full-size screenshot"
+        },
+        {
+          "slug": "bmw_gtr",
+          "firmware": "uefi",
+          "resolution": "1920x1080",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/bmw_gtr/theme.conf",
+          "configSha256": "241805889064933e0d5e48e4d58d61d5afd59f1469c52a9d940e2e1e12bc139c",
+          "screenshot": "artifacts/qemu/bmw_gtr-uefi-1920x1080.png",
+          "sha256": "986dac795417e86bdde2cbe4642973e6c1cc9336bf2d46e1c21371bad4a9a438",
+          "wallpaperSha256": "f6ecec1ee27428f32e1c99f5b17f411a05674ea8383e843dd68ea20221745e98",
+          "selectedSha256": "a109598226d63d0d773fbeaa6fc1aa440b42a1758d14cc84f169d94dfbd9b5e3",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        },
+        {
+          "slug": "bmw_gtr",
+          "firmware": "bios",
+          "resolution": "1024x768",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/bmw_gtr/compact.conf",
+          "configSha256": "bcde024bdbb5e8b381d987dc183f956d6ae1c512d665f8f700422f5632312fac",
+          "screenshot": "artifacts/qemu/bmw_gtr-bios-1024x768.png",
+          "sha256": "99cd97029420d2d9997217d808623ed5aaf7b35127f7c9d531819f0184df722a",
+          "wallpaperSha256": "f6ecec1ee27428f32e1c99f5b17f411a05674ea8383e843dd68ea20221745e98",
+          "selectedSha256": "09e31ae25355c2168e581c1c095127af2cdcfb24d1a308ee623f9ce9cac48bd0",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        },
+        {
+          "slug": "bmw_gtr",
+          "firmware": "uefi",
+          "resolution": "1024x768",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/bmw_gtr/compact.conf",
+          "configSha256": "bcde024bdbb5e8b381d987dc183f956d6ae1c512d665f8f700422f5632312fac",
+          "screenshot": "artifacts/qemu/bmw_gtr-uefi-1024x768.png",
+          "sha256": "6d845ac57b0dc6e6a47de35678028d3bef65dec223ed65db4df585a336997d0d",
+          "wallpaperSha256": "f6ecec1ee27428f32e1c99f5b17f411a05674ea8383e843dd68ea20221745e98",
+          "selectedSha256": "72f1d955441114be904f2e4af24953d2f58a9fcf57df3995697d323e7dc4b203",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        }
+      ]
+    },
+    "originalBackground": "themes/bmw_gtr/background.jpg",
+    "originalBackgroundSha256": "f6ecec1ee27428f32e1c99f5b17f411a05674ea8383e843dd68ea20221745e98",
+    "subjectPlacement": "original",
+    "backgroundSource": "Owner original artwork, unchanged; subtle native black terminal tint.",
+    "terminalTint": {
+      "colour": "000000",
+      "transparency": "d9",
+      "opacityPercent": 14.9,
+      "reason": "Owner requested minimal black tint on unchanged original artwork."
+    }
+  },
+  {
+    "slug": "money",
+    "title": "Fortune",
+    "tagline": "Currency illustration with a warm gold palette.",
+    "tags": [
+      "editorial",
+      "minimal",
+      "dark"
+    ],
+    "layoutLabel": "Native centered terminal",
+    "background": "themes/money/native-wallpaper.png",
+    "backgroundSha256": "3d4baee76d9966d28096989158498f8a809d21485d8dc7affbecba009341ed9e",
+    "menu": {
+      "entries": [
+        "Arch Linux",
+        "Advanced options",
+        "Ubuntu 24.04 LTS",
+        "Windows Boot Manager",
+        "UEFI Firmware"
+      ],
+      "selected": 0
+    },
+    "attribution": {
+      "artwork": {
+        "author": "KADHIRAVANEG",
+        "status": "owner-confirmed",
+        "date": "2026-12-05",
+        "license": "Owner permission; no separate standard artwork license specified."
+      },
+      "font": {
+        "family": "Limine built-in 8x16",
+        "notice": "themes/money/LIMINE-LICENSE"
+      },
+      "adaptation": {
+        "status": "AI-assisted composition",
+        "tool": "built-in imagegen",
+        "date": "2026-12-05",
+        "originalPreserved": true,
+        "promptRecord": "docs/native-artwork-prompts.json"
+      }
+    },
+    "testing": {
+      "runs": [
+        {
+          "slug": "money",
+          "firmware": "bios",
+          "resolution": "1920x1080",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/money/theme.conf",
+          "configSha256": "e62043a364db26c122b20099420d6f272e1e61afffd5f1c46a0fb35ff3518e31",
+          "screenshot": "artifacts/qemu/money-bios-1920x1080.png",
+          "sha256": "daf647c549690454374cac8ae1035bf31d688cffc4d14751ebab895a12a60134",
+          "wallpaperSha256": "3d4baee76d9966d28096989158498f8a809d21485d8dc7affbecba009341ed9e",
+          "selectedSha256": "07d18ceb92e2f34651025bbbc53fe61b706ae055edf21f9635df3f38342f9c36",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        },
+        {
+          "slug": "money",
+          "firmware": "uefi",
+          "resolution": "1920x1080",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/money/theme.conf",
+          "configSha256": "e62043a364db26c122b20099420d6f272e1e61afffd5f1c46a0fb35ff3518e31",
+          "screenshot": "artifacts/qemu/money-uefi-1920x1080.png",
+          "sha256": "9998d375d238973b4f42b9c7671764c0fc3990cd563ffb449b5231f011963bd1",
+          "wallpaperSha256": "3d4baee76d9966d28096989158498f8a809d21485d8dc7affbecba009341ed9e",
+          "selectedSha256": "128640bd43ee72d4f4d74ca7924e3f6cde71d9ef9c501b2241c4e3d27da05824",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        },
+        {
+          "slug": "money",
+          "firmware": "bios",
+          "resolution": "1024x768",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/money/compact.conf",
+          "configSha256": "83604ba7368a5118f2cb9d74951ef6e161ab60af6e324977f269b1dbcad9dd32",
+          "screenshot": "artifacts/qemu/money-bios-1024x768.png",
+          "sha256": "ca21532869ebb9cbf497d77139dc0170aba04ac801045ecd1f08c3c6e8d0073f",
+          "wallpaperSha256": "3d4baee76d9966d28096989158498f8a809d21485d8dc7affbecba009341ed9e",
+          "selectedSha256": "6803fba0ce345bc5c2575da980b9218c93151514af8ac14c7f1ebedbd369df6b",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        },
+        {
+          "slug": "money",
+          "firmware": "uefi",
+          "resolution": "1024x768",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/money/compact.conf",
+          "configSha256": "83604ba7368a5118f2cb9d74951ef6e161ab60af6e324977f269b1dbcad9dd32",
+          "screenshot": "artifacts/qemu/money-uefi-1024x768.png",
+          "sha256": "571ec8d0aff04661a061824da7aeaa2de1bdce0f8975fcc933be6a013d414c42",
+          "wallpaperSha256": "3d4baee76d9966d28096989158498f8a809d21485d8dc7affbecba009341ed9e",
+          "selectedSha256": "2523d82453db928c2b322dbb05f15aa2d6d094166f70d54ff423791a61f113d1",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        }
+      ]
+    },
+    "originalBackground": "themes/money/background.jpg",
+    "originalBackgroundSha256": "e2e0285133b56dfcaa9dd95877965fdd3bee8513c5c58d0736e8656202c7c799",
+    "subjectPlacement": "right",
+    "backgroundSource": "AI-assisted native subject-placement adaptation; original retained unchanged."
+  },
+  {
+    "slug": "yorha",
+    "title": "YoRHa",
+    "tagline": "Monochrome android battlefield artwork.",
+    "tags": [
+      "anime",
+      "monochrome",
+      "gaming"
+    ],
+    "layoutLabel": "Native centered terminal",
+    "background": "themes/yorha/background.jpg",
+    "backgroundSha256": "3dd587ad18d8e90f45c68b398f4ac3d87ca2f924c083bd9df4fdec59478fbaf7",
+    "menu": {
+      "entries": [
+        "Arch Linux",
+        "Advanced options",
+        "Ubuntu 24.04 LTS",
+        "Windows Boot Manager",
+        "UEFI Firmware"
+      ],
+      "selected": 0
+    },
+    "attribution": {
+      "artwork": {
+        "author": "KADHIRAVANEG",
+        "status": "owner-confirmed",
+        "date": "2026-12-05",
+        "license": "Owner permission; no separate standard artwork license specified."
+      },
+      "font": {
+        "family": "Limine built-in 8x16",
+        "notice": "themes/yorha/LIMINE-LICENSE"
+      }
+    },
+    "testing": {
+      "runs": [
+        {
+          "slug": "yorha",
+          "firmware": "bios",
+          "resolution": "1920x1080",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": true,
+          "configFile": "themes/yorha/theme.conf",
+          "configSha256": "82e04fd17810dd8b31202b368f8dc59bfc5a7c7cb1873b7768cb3d32deb0a471",
+          "screenshot": "artifacts/qemu/yorha-bios-1920x1080.png",
+          "sha256": "f9209acfaf074963e2c5e2bb346ec308f38082ef2201e8a51be6cb1f33fa3a2a",
+          "wallpaperSha256": "3dd587ad18d8e90f45c68b398f4ac3d87ca2f924c083bd9df4fdec59478fbaf7",
+          "selectedSha256": "f9945c271a4bd725c5899c04ec2158b6e7242a12d5f7855834f57834ce5a0971",
+          "visualFindings": [
+            "Unchanged original artwork with approximately 15% native black tint. Artwork remains full frame; bright/detail overlap and low contrast persist. This is not a readability pass."
+          ],
+          "reviewScope": "full-size screenshot"
+        },
+        {
+          "slug": "yorha",
+          "firmware": "uefi",
+          "resolution": "1920x1080",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/yorha/theme.conf",
+          "configSha256": "82e04fd17810dd8b31202b368f8dc59bfc5a7c7cb1873b7768cb3d32deb0a471",
+          "screenshot": "artifacts/qemu/yorha-uefi-1920x1080.png",
+          "sha256": "854e8cd829b1fda5bba5d024458d076dfdfe64ecd16d2b343f456dc186f97d3e",
+          "wallpaperSha256": "3dd587ad18d8e90f45c68b398f4ac3d87ca2f924c083bd9df4fdec59478fbaf7",
+          "selectedSha256": "11c495fba96ec40c4c3e3ab58650a312f24f6a0e901acdcca9c13511cf0c9133",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        },
+        {
+          "slug": "yorha",
+          "firmware": "bios",
+          "resolution": "1024x768",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/yorha/compact.conf",
+          "configSha256": "77121d09c4a39b8329b72f37e658a1c5c70157d96b3002f8e1c548f1fcd889ae",
+          "screenshot": "artifacts/qemu/yorha-bios-1024x768.png",
+          "sha256": "766211a6a229798bc02243e51e2e2aabf2720a8eaa01a6eea5b48e68a7f46372",
+          "wallpaperSha256": "3dd587ad18d8e90f45c68b398f4ac3d87ca2f924c083bd9df4fdec59478fbaf7",
+          "selectedSha256": "495d7d41c9a2977b2260e2fa71b323ee17fddc9507058532d92ba918aaa67767",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        },
+        {
+          "slug": "yorha",
+          "firmware": "uefi",
+          "resolution": "1024x768",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/yorha/compact.conf",
+          "configSha256": "77121d09c4a39b8329b72f37e658a1c5c70157d96b3002f8e1c548f1fcd889ae",
+          "screenshot": "artifacts/qemu/yorha-uefi-1024x768.png",
+          "sha256": "eb3c848ae5a75d2ed4e78ce031c71914f0cf21b47b0ede63b1757bb35b96a58d",
+          "wallpaperSha256": "3dd587ad18d8e90f45c68b398f4ac3d87ca2f924c083bd9df4fdec59478fbaf7",
+          "selectedSha256": "fe2380d46771305a9ddfccbbb66efc73aca65bf3d357819717a4c4e015c6d0b4",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        }
+      ]
+    },
+    "originalBackground": "themes/yorha/background.jpg",
+    "originalBackgroundSha256": "3dd587ad18d8e90f45c68b398f4ac3d87ca2f924c083bd9df4fdec59478fbaf7",
+    "subjectPlacement": "original",
+    "backgroundSource": "Owner original artwork, unchanged; subtle native black terminal tint.",
+    "terminalTint": {
+      "colour": "000000",
+      "transparency": "d9",
+      "opacityPercent": 14.9,
+      "reason": "Owner requested minimal black tint on unchanged original artwork."
+    }
+  },
+  {
+    "slug": "batman_signal",
+    "title": "Gotham Signal",
+    "tagline": "An amber signal over the Gotham skyline.",
+    "tags": [
+      "superhero",
+      "minimal",
+      "orange"
+    ],
+    "layoutLabel": "Native centered terminal",
+    "background": "themes/batman_signal/background.jpg",
+    "backgroundSha256": "856e41092db0c7eb57035242c9b70e5dbb345e9a939d0d3306b6e022bfeace16",
+    "menu": {
+      "entries": [
+        "Arch Linux",
+        "Advanced options",
+        "Ubuntu 24.04 LTS",
+        "Windows Boot Manager",
+        "UEFI Firmware"
+      ],
+      "selected": 0
+    },
+    "attribution": {
+      "artwork": {
+        "author": "KADHIRAVANEG",
+        "status": "owner-confirmed",
+        "date": "2026-12-05",
+        "license": "Owner permission; no separate standard artwork license specified."
+      },
+      "font": {
+        "family": "Limine built-in 8x16",
+        "notice": "themes/batman_signal/LIMINE-LICENSE"
+      }
+    },
+    "testing": {
+      "runs": [
+        {
+          "slug": "batman_signal",
+          "firmware": "bios",
+          "resolution": "1920x1080",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/batman_signal/theme.conf",
+          "configSha256": "9b8d1a496cd88e79bad21eda0d2be25f77a396a327ca129f42b2263297e5aa30",
+          "screenshot": "artifacts/qemu/batman_signal-bios-1920x1080.png",
+          "sha256": "b1dcd3648dbfc3ad9c7ea4ccbad9f735e0bf477a696b3f1ae552fe4c196029ee",
+          "wallpaperSha256": "856e41092db0c7eb57035242c9b70e5dbb345e9a939d0d3306b6e022bfeace16",
+          "selectedSha256": "6b831332e8f22490850a2f8bc8d5237df38d0bf142175ea8ffea786ec0ad9d36",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        },
+        {
+          "slug": "batman_signal",
+          "firmware": "uefi",
+          "resolution": "1920x1080",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/batman_signal/theme.conf",
+          "configSha256": "9b8d1a496cd88e79bad21eda0d2be25f77a396a327ca129f42b2263297e5aa30",
+          "screenshot": "artifacts/qemu/batman_signal-uefi-1920x1080.png",
+          "sha256": "7f5d39116b7961658b885d8138f1f8bdf1a0599323698273885bc5bfc294b5cc",
+          "wallpaperSha256": "856e41092db0c7eb57035242c9b70e5dbb345e9a939d0d3306b6e022bfeace16",
+          "selectedSha256": "bdfa6265059497cb2935524113bf134b0f0b6d108a75a4d3a8d1aab6a3c97156",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        },
+        {
+          "slug": "batman_signal",
+          "firmware": "bios",
+          "resolution": "1024x768",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/batman_signal/compact.conf",
+          "configSha256": "f63fce7a8409e689d50139026aa4804e8bc21e95665a41e05fc13f1a46386504",
+          "screenshot": "artifacts/qemu/batman_signal-bios-1024x768.png",
+          "sha256": "e46c9780cd9d4e62b3692a7401f541d67f8fa5a9d24f69ccb0d8689f2bcd9a0a",
+          "wallpaperSha256": "856e41092db0c7eb57035242c9b70e5dbb345e9a939d0d3306b6e022bfeace16",
+          "selectedSha256": "28731cfba928c8870cc3bef4dd1f469145c940df2b2c585d1b76b19664ffc627",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        },
+        {
+          "slug": "batman_signal",
+          "firmware": "uefi",
+          "resolution": "1024x768",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/batman_signal/compact.conf",
+          "configSha256": "f63fce7a8409e689d50139026aa4804e8bc21e95665a41e05fc13f1a46386504",
+          "screenshot": "artifacts/qemu/batman_signal-uefi-1024x768.png",
+          "sha256": "3cdbb00d6bfdf42f318329a4756c3335530065cb929b9a8708917646b3c68cf6",
+          "wallpaperSha256": "856e41092db0c7eb57035242c9b70e5dbb345e9a939d0d3306b6e022bfeace16",
+          "selectedSha256": "0dde855a833b74939fc339637adcd90094d08cd2b1299f6922984a2917624221",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "whisky",
+    "title": "Reserve",
+    "tagline": "Warm whisky photography on a dark canvas.",
+    "tags": [
+      "photography",
+      "warm",
+      "minimal"
+    ],
+    "layoutLabel": "Native centered terminal",
+    "background": "themes/whisky/native-wallpaper.png",
+    "backgroundSha256": "449cf316b5b86aec18bb286aacbc1a671934527641dded967569ed56336bd4fe",
+    "menu": {
+      "entries": [
+        "Arch Linux",
+        "Advanced options",
+        "Ubuntu 24.04 LTS",
+        "Windows Boot Manager",
+        "UEFI Firmware"
+      ],
+      "selected": 0
+    },
+    "attribution": {
+      "artwork": {
+        "author": "KADHIRAVANEG",
+        "status": "owner-confirmed",
+        "date": "2026-12-05",
+        "license": "Owner permission; no separate standard artwork license specified."
+      },
+      "font": {
+        "family": "Limine built-in 8x16",
+        "notice": "themes/whisky/LIMINE-LICENSE"
+      },
+      "adaptation": {
+        "status": "AI-assisted composition",
+        "tool": "built-in imagegen",
+        "date": "2026-12-05",
+        "originalPreserved": true,
+        "promptRecord": "docs/native-artwork-prompts.json"
+      }
+    },
+    "testing": {
+      "runs": [
+        {
+          "slug": "whisky",
+          "firmware": "bios",
+          "resolution": "1920x1080",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/whisky/theme.conf",
+          "configSha256": "6bce8ff20c40c63d586b0d01a97e64f47feb999dc930b7202553d1151892577f",
+          "screenshot": "artifacts/qemu/whisky-bios-1920x1080.png",
+          "sha256": "7649165eb778cca462a6871a12c89981041e869ae191b598fa2f73a5979c67bf",
+          "wallpaperSha256": "449cf316b5b86aec18bb286aacbc1a671934527641dded967569ed56336bd4fe",
+          "selectedSha256": "a73f2bad7fb7c00e5b74fab47007807b67e0f55fff632e614d82a459bb2050a6",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        },
+        {
+          "slug": "whisky",
+          "firmware": "uefi",
+          "resolution": "1920x1080",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/whisky/theme.conf",
+          "configSha256": "6bce8ff20c40c63d586b0d01a97e64f47feb999dc930b7202553d1151892577f",
+          "screenshot": "artifacts/qemu/whisky-uefi-1920x1080.png",
+          "sha256": "40f438576989e7213e9b744ee70cee1e963d59159e17b589fa3703e7b1f27adf",
+          "wallpaperSha256": "449cf316b5b86aec18bb286aacbc1a671934527641dded967569ed56336bd4fe",
+          "selectedSha256": "435f68301e6d3484a05375fc384750e2530aabae5184e63d3ff100015ed483a4",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        },
+        {
+          "slug": "whisky",
+          "firmware": "bios",
+          "resolution": "1024x768",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/whisky/compact.conf",
+          "configSha256": "46ca603ce323d91d1f16123fc398097bb8f3f924ac37ecc027684d0f0edbcdae",
+          "screenshot": "artifacts/qemu/whisky-bios-1024x768.png",
+          "sha256": "2e14deb76a4b610d0ccb59190c4dc804db6846b563550ccc232aa05bce1b573c",
+          "wallpaperSha256": "449cf316b5b86aec18bb286aacbc1a671934527641dded967569ed56336bd4fe",
+          "selectedSha256": "f1065f67c12de995fa1e5acd067b72ca516e936d2c25123f58ce1046f0106e55",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        },
+        {
+          "slug": "whisky",
+          "firmware": "uefi",
+          "resolution": "1024x768",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/whisky/compact.conf",
+          "configSha256": "46ca603ce323d91d1f16123fc398097bb8f3f924ac37ecc027684d0f0edbcdae",
+          "screenshot": "artifacts/qemu/whisky-uefi-1024x768.png",
+          "sha256": "43c2889148ddfe8fc5bf34b18f4b9c60131acd5e7ac52358ffb6da21c888c436",
+          "wallpaperSha256": "449cf316b5b86aec18bb286aacbc1a671934527641dded967569ed56336bd4fe",
+          "selectedSha256": "f99ee3f97c780c679b3f009ce532f36bae09d89c3528a341dfdcf5868d985e52",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        }
+      ]
+    },
+    "originalBackground": "themes/whisky/background.jpg",
+    "originalBackgroundSha256": "75feb6a5b56dfafc34787a8b42ba0492c472077ab081505617412f7f5d4e27ca",
+    "subjectPlacement": "right",
+    "backgroundSource": "AI-assisted native subject-placement adaptation; original retained unchanged."
+  },
+  {
+    "slug": "batman_city",
+    "title": "Dark City",
+    "tagline": "A monochrome city watched by a silent guardian.",
+    "tags": [
+      "superhero",
+      "monochrome",
+      "city"
+    ],
+    "layoutLabel": "Native centered terminal",
+    "background": "themes/batman_city/background.jpg",
+    "backgroundSha256": "b898a5609d99e261b54227066e436809088fcfdd00582c9b9e4d0300cb7bf658",
+    "menu": {
+      "entries": [
+        "Arch Linux",
+        "Advanced options",
+        "Ubuntu 24.04 LTS",
+        "Windows Boot Manager",
+        "UEFI Firmware"
+      ],
+      "selected": 0
+    },
+    "attribution": {
+      "artwork": {
+        "author": "KADHIRAVANEG",
+        "status": "owner-confirmed",
+        "date": "2026-12-05",
+        "license": "Owner permission; no separate standard artwork license specified."
+      },
+      "font": {
+        "family": "Limine built-in 8x16",
+        "notice": "themes/batman_city/LIMINE-LICENSE"
+      }
+    },
+    "testing": {
+      "runs": [
+        {
+          "slug": "batman_city",
+          "firmware": "bios",
+          "resolution": "1920x1080",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/batman_city/theme.conf",
+          "configSha256": "1d7baa9d108443359ed0dd822ed730222b9a57f68f36347f78ba9a3c551da820",
+          "screenshot": "artifacts/qemu/batman_city-bios-1920x1080.png",
+          "sha256": "70d8fc9fdf5171204ca7ccdaa947e88f3409e58d4836fec1c9d55eaed852f9bb",
+          "wallpaperSha256": "b898a5609d99e261b54227066e436809088fcfdd00582c9b9e4d0300cb7bf658",
+          "selectedSha256": "81e13c6cd006dbc43c67b4858b4c76c747b327f55b0616df95d222070f387a2a",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        },
+        {
+          "slug": "batman_city",
+          "firmware": "uefi",
+          "resolution": "1920x1080",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/batman_city/theme.conf",
+          "configSha256": "1d7baa9d108443359ed0dd822ed730222b9a57f68f36347f78ba9a3c551da820",
+          "screenshot": "artifacts/qemu/batman_city-uefi-1920x1080.png",
+          "sha256": "a9859ea9f22bbda9e9a72c587e7d75d322856568fd3cb1858a9d724d10a85568",
+          "wallpaperSha256": "b898a5609d99e261b54227066e436809088fcfdd00582c9b9e4d0300cb7bf658",
+          "selectedSha256": "896d34adfd767398bdf90ac17dd4d3037e3a3515dceaba9c800e4153b546308e",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        },
+        {
+          "slug": "batman_city",
+          "firmware": "bios",
+          "resolution": "1024x768",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/batman_city/compact.conf",
+          "configSha256": "28cbe646d3ca4a3052696a0bcb003af81c9d3e994db5609fc7bdf50954fa894b",
+          "screenshot": "artifacts/qemu/batman_city-bios-1024x768.png",
+          "sha256": "9de6b13ed6b667f8cf75f046e812471e724436f63a89c2742fe18b32ce1e53e8",
+          "wallpaperSha256": "b898a5609d99e261b54227066e436809088fcfdd00582c9b9e4d0300cb7bf658",
+          "selectedSha256": "b94375c930edc6c8c14637dab4313d607b012501af1eb2a3d6c46dcb788186c1",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        },
+        {
+          "slug": "batman_city",
+          "firmware": "uefi",
+          "resolution": "1024x768",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/batman_city/compact.conf",
+          "configSha256": "28cbe646d3ca4a3052696a0bcb003af81c9d3e994db5609fc7bdf50954fa894b",
+          "screenshot": "artifacts/qemu/batman_city-uefi-1024x768.png",
+          "sha256": "50612760b54229fbcde998cc83f013ab35f8f1355c88b865bf0f40fba0a3e407",
+          "wallpaperSha256": "b898a5609d99e261b54227066e436809088fcfdd00582c9b9e4d0300cb7bf658",
+          "selectedSha256": "614ef4ebcf647120d3b4673c0bbbfff0707b747e31e281f467b3a04d9ef76593",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "thugs",
+    "title": "Afterlife",
+    "tagline": "An illustrated skeleton with muted purple accents.",
+    "tags": [
+      "illustration",
+      "dark",
+      "minimal"
+    ],
+    "layoutLabel": "Native centered terminal",
+    "background": "themes/thugs/native-wallpaper.png",
+    "backgroundSha256": "d0ba3b71a63bc9c9b67539394e5e00d8716ad83e6c6d6427e2698a3de052cd5f",
+    "menu": {
+      "entries": [
+        "Arch Linux",
+        "Advanced options",
+        "Ubuntu 24.04 LTS",
+        "Windows Boot Manager",
+        "UEFI Firmware"
+      ],
+      "selected": 0
+    },
+    "attribution": {
+      "artwork": {
+        "author": "KADHIRAVANEG",
+        "status": "owner-confirmed",
+        "date": "2026-12-05",
+        "license": "Owner permission; no separate standard artwork license specified."
+      },
+      "font": {
+        "family": "Limine built-in 8x16",
+        "notice": "themes/thugs/LIMINE-LICENSE"
+      },
+      "adaptation": {
+        "status": "AI-assisted composition",
+        "tool": "built-in imagegen",
+        "date": "2026-12-05",
+        "originalPreserved": true,
+        "promptRecord": "docs/native-artwork-prompts.json"
+      }
+    },
+    "testing": {
+      "runs": [
+        {
+          "slug": "thugs",
+          "firmware": "bios",
+          "resolution": "1920x1080",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/thugs/theme.conf",
+          "configSha256": "3d7b1b065192ee82680d4d5ee28f2cdc432059ea9d172b8c2539d9c19911d8af",
+          "screenshot": "artifacts/qemu/thugs-bios-1920x1080.png",
+          "sha256": "0b187ca8c4dda23985f062f833d0e6b7b557f84bd5c0b490652064f445dffb7a",
+          "wallpaperSha256": "d0ba3b71a63bc9c9b67539394e5e00d8716ad83e6c6d6427e2698a3de052cd5f",
+          "selectedSha256": "d0a18edf439b13d0c7e5f3f924f4a2cd6c49d6ca5deb7b2d26b31f21c440bc0f",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        },
+        {
+          "slug": "thugs",
+          "firmware": "uefi",
+          "resolution": "1920x1080",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/thugs/theme.conf",
+          "configSha256": "3d7b1b065192ee82680d4d5ee28f2cdc432059ea9d172b8c2539d9c19911d8af",
+          "screenshot": "artifacts/qemu/thugs-uefi-1920x1080.png",
+          "sha256": "d1371cd13f1cf2be0548cde1262b1f2e69a64bad794803dcb301a4ff0730d698",
+          "wallpaperSha256": "d0ba3b71a63bc9c9b67539394e5e00d8716ad83e6c6d6427e2698a3de052cd5f",
+          "selectedSha256": "87b390332b0cce32cf8f164330d89b5e5cc3dabe3dd9e4332417ce12bbace77c",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        },
+        {
+          "slug": "thugs",
+          "firmware": "bios",
+          "resolution": "1024x768",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/thugs/compact.conf",
+          "configSha256": "fc9a27570340e4c1ea3b0d92c4fcd94f2dfed9c8d50be6fa3a937926bd52ea59",
+          "screenshot": "artifacts/qemu/thugs-bios-1024x768.png",
+          "sha256": "84854479b755e52daa1190ed5b34243bffd49928fd808fd82254ce27487d2752",
+          "wallpaperSha256": "d0ba3b71a63bc9c9b67539394e5e00d8716ad83e6c6d6427e2698a3de052cd5f",
+          "selectedSha256": "dd1b59a29e5411315bbed639ba128af0bbbaaa18944d1eec33170369153bdf29",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        },
+        {
+          "slug": "thugs",
+          "firmware": "uefi",
+          "resolution": "1024x768",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/thugs/compact.conf",
+          "configSha256": "fc9a27570340e4c1ea3b0d92c4fcd94f2dfed9c8d50be6fa3a937926bd52ea59",
+          "screenshot": "artifacts/qemu/thugs-uefi-1024x768.png",
+          "sha256": "5b35112d612b14c6a3c372b6f1d07d1daf951cbf10a89f56be3477661b2e28d0",
+          "wallpaperSha256": "d0ba3b71a63bc9c9b67539394e5e00d8716ad83e6c6d6427e2698a3de052cd5f",
+          "selectedSha256": "6d86a264b72d729f4d9475ab97c2f266dcf43244b77b2aefe6db268f83b2204d",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        }
+      ]
+    },
+    "originalBackground": "themes/thugs/background.png",
+    "originalBackgroundSha256": "eb6e08570c453533772565f890ef44d8635aaf14a100b08a5dc35b8e8ab8b5d7",
+    "subjectPlacement": "right",
+    "backgroundSource": "AI-assisted native subject-placement adaptation; original retained unchanged."
+  },
+  {
+    "slug": "blueprint",
+    "title": "Blueprint",
+    "tagline": "A centered motherboard drawing with a clear CPU socket for the native menu.",
+    "tags": [
+      "blueprint",
+      "cad",
+      "engineering",
+      "technical",
+      "blue"
+    ],
+    "layoutLabel": "Native centered terminal",
+    "background": "themes/blueprint/native-wallpaper.png",
+    "backgroundSha256": "fc046157fb300ce396befbca8be726d4a4334d2dc86ef78f233ab2a47db493e6",
+    "menu": {
+      "entries": [
+        "Arch Linux",
+        "Advanced options",
+        "Ubuntu 24.04 LTS",
+        "Windows Boot Manager",
+        "UEFI Firmware"
+      ],
+      "selected": 0
+    },
+    "attribution": {
+      "artwork": {
+        "author": "KADHIRAVANEG",
+        "status": "owner-confirmed",
+        "date": "2026-12-05",
+        "license": "Owner permission; no separate standard artwork license specified."
+      },
+      "font": {
+        "family": "Limine built-in 8x16",
+        "notice": "themes/blueprint/LIMINE-LICENSE"
+      },
+      "adaptation": {
+        "status": "AI-assisted composition",
+        "tool": "built-in imagegen",
+        "date": "2026-12-05",
+        "originalPreserved": true,
+        "promptRecord": "docs/blueprint-image-prompt.txt"
+      }
+    },
+    "testing": {
+      "runs": [
+        {
+          "slug": "blueprint",
+          "firmware": "bios",
+          "resolution": "1920x1080",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/blueprint/theme.conf",
+          "configSha256": "ac7996d0c03ac841758baf5dfa0f2ea77bb549998e08389b26c10e1318cb0cb5",
+          "screenshot": "artifacts/qemu/blueprint-bios-1920x1080.png",
+          "sha256": "2bcfc94ca522eac3232be060c76b2d1036bf84fee7ba4333867549eedf943376",
+          "wallpaperSha256": "fc046157fb300ce396befbca8be726d4a4334d2dc86ef78f233ab2a47db493e6",
+          "selectedSha256": "4aa86c3f737e67a10f911229366e2333900b2a165b16df5dc2270a6d7106e9f9",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        },
+        {
+          "slug": "blueprint",
+          "firmware": "uefi",
+          "resolution": "1920x1080",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/blueprint/theme.conf",
+          "configSha256": "ac7996d0c03ac841758baf5dfa0f2ea77bb549998e08389b26c10e1318cb0cb5",
+          "screenshot": "artifacts/qemu/blueprint-uefi-1920x1080.png",
+          "sha256": "94f0ccaacc5f4d6420a201fb67fabe440e9f10746135b26c9c14e2cfaf9156b8",
+          "wallpaperSha256": "fc046157fb300ce396befbca8be726d4a4334d2dc86ef78f233ab2a47db493e6",
+          "selectedSha256": "c2177dc54ade33d232479fd9c0f1cc92b4c920c0abaa6ae663596c0984d533fe",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        },
+        {
+          "slug": "blueprint",
+          "firmware": "bios",
+          "resolution": "1024x768",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/blueprint/compact.conf",
+          "configSha256": "7ab5f9f4536bf5fc2a9a668128cbfa79f68cb085c29ffd99779994a560960148",
+          "screenshot": "artifacts/qemu/blueprint-bios-1024x768.png",
+          "sha256": "6a49a2e0c58332cecd86396e630a87599cb639549ffcce65c3b4472720fb6b6f",
+          "wallpaperSha256": "fc046157fb300ce396befbca8be726d4a4334d2dc86ef78f233ab2a47db493e6",
+          "selectedSha256": "561dcf5c16c1516a94ae51f53311eed42493fa15cb81a3e28ab8ff1fe95e8a5b",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        },
+        {
+          "slug": "blueprint",
+          "firmware": "uefi",
+          "resolution": "1024x768",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/blueprint/compact.conf",
+          "configSha256": "7ab5f9f4536bf5fc2a9a668128cbfa79f68cb085c29ffd99779994a560960148",
+          "screenshot": "artifacts/qemu/blueprint-uefi-1024x768.png",
+          "sha256": "6fc4152b5cf5cd2480739e8f099d94b6a68d8fb9fc0a2450f082e6e27f29c9da",
+          "wallpaperSha256": "fc046157fb300ce396befbca8be726d4a4334d2dc86ef78f233ab2a47db493e6",
+          "selectedSha256": "b96a9629eaa5ced22e90316a5b7c180d13dee2f4707de6579b192de466018a68",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        }
+      ]
+    },
+    "originalBackground": "themes/blueprint/background.png",
+    "originalBackgroundSha256": "c2f8573b3bd7dc7ca8d76348a501be002f89742e64f6e4fe4d8085428b09c4ba",
+    "backgroundSource": "Native centered adaptation generated with built-in imagegen from the owner-confirmed original; original retained unchanged."
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "name": "limine-themes",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "test": "bash tools/test-env.sh check",
+    "test:browser": "node tests/browser.cjs",
+    "snapshot": "node tools/snapshot.cjs",
+    "catalog": "node tools/generate-catalog.mjs",
+    "build": "node tools/build-site.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.58.2"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "themeCount": 21,
+  "removed": [
+    "brutalist",
+    "wiz",
+    "epaper",
+    "blocks",
+    "win95",
+    "cassette",
+    "nothing",
+    "synth",
+    "amber",
+    "kyoto",
+    "neobrutal"
+  ],
+  "retainedException": "blueprint",
+  "reason": "Owner requested removal from Brutalist through Neo-Brutal, then explicitly retained Blueprint with a centered composition.",
+  "unchangedArtworkByOwnerRequest": [
+    "spider",
+    "batman_signal",
+    "batman_city"
+  ],
+  "unchangedArtworkReason": "Image generation rejected these three composition edits. Owner explicitly chose to keep their artwork unchanged for now.",
+  "originalArtworkWithMinimalTint": [
+    "gas_station",
+    "bmw",
+    "motorcycle",
+    "bmw_gtr",
+    "yorha"
+  ],
+  "retainedCurrentCompositionsByOwnerRequest": [
+    "ben",
+    "street",
+    "nimbus"
+  ]
+}

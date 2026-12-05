@@ -1,0 +1,5 @@
+Artwork: KADHIRAVANEG (owner-confirmed, 2026-12-05).
+Original background bytes preserved from local grub-themes. Included with owner permission; no separate standard artwork license specified.
+Font: built-in Limine 10.8.5 terminal font; no GRUB PF2 files distributed.
+See LIMINE-LICENSE for upstream license.
+Native connected full-scene composition with central menu clearance: AI-assisted edit with built-in imagegen, 2026-12-05. Original assets retained unchanged. No standard artwork license added. See docs/native-artwork-prompts.json.
