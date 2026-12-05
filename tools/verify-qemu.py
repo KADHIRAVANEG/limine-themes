@@ -8,6 +8,7 @@ from PIL import Image, ImageChops
 ROOT=Path(__file__).resolve().parents[1]
 themes=json.loads((ROOT/'themes.json').read_text())
 runs=json.loads((ROOT/'artifacts/qemu/runs.json').read_text())
+runs=[r for r in runs if r['slug'] in {t['slug'] for t in themes}]
 expected={(t['slug'],fw,res,5) for t in themes for fw in ['bios','uefi'] for res in ['1024x768','1920x1080']}
 expected|={('miku',fw,res,70) for fw in ['bios','uefi'] for res in ['1024x768','1920x1080']}
 assert {(r['slug'],r['firmware'],r['resolution'],r['entries']) for r in runs}==expected,'Incomplete capture matrix'
@@ -28,7 +29,7 @@ for run in runs:
     run['reviewScope']='full-size screenshot' if run['visualReview'] else 'contact-sheet overview (not full-size text review)'
 review=json.loads((ROOT/'docs/visual-review.json').read_text())
 reviewed_sheets=[item for item in review['contactSheets'] if (ROOT/item['path']).exists() and hashlib.sha256((ROOT/item['path']).read_bytes()).hexdigest()==item['sha256']]
-report={'limine':'10.8.5','binaryCommit':'7a9013f305de0bea1f6310e76e7baba30499fef0','meaning':'Native menus and changed selections; no installed OS boot certified.','qemu':subprocess.check_output(['qemu-system-x86_64','--version'],text=True).splitlines()[0],'graphics':'std VGA; TCG; temporary hybrid ISO; no host disks; networking disabled','captureCount':len(runs),'contactSheetReview':{'matchingReviewedSheets':len(reviewed_sheets),'date':'2026-12-05','scope':'Hash-matched sheets were inspected for missing menus, obvious clipping and contrast; unmatched recaptures need review. Small contact-sheet text is not a full-size readability audit.','findings':'Native help and reverse selection visible. Fixed 8x16 text occupies a small area at 1080p. Preserved artwork may contain decorative text from the original GRUB design.'},'runs':runs}
+report={'limine':'10.8.5','binaryCommit':'7a9013f305de0bea1f6310e76e7baba30499fef0','meaning':'Native menus and changed selections; no installed OS boot certified.','qemu':subprocess.check_output(['qemu-system-x86_64','--version'],text=True).splitlines()[0],'graphics':'std VGA; TCG; temporary hybrid ISO; no host disks; networking disabled','captureCount':len(runs),'contactSheetReview':{'matchingReviewedSheets':len(reviewed_sheets),'date':'2026-12-05','scope':'Hash-matched sheets were inspected for missing menus, obvious clipping and contrast; unmatched recaptures need review. Small contact-sheet text is not a full-size readability audit.','findings':'Native help and reverse selection visible. Fixed 8x16 text occupies a small area at 1080p. Clean originals replace GRUB UI variants; Blueprint has a centered native adaptation.'},'runs':runs}
 (ROOT/'docs/qemu-results.json').write_text(json.dumps(report,indent=2)+'\n')
 for theme in themes:
     theme['testing']['runs']=[r for r in runs if r['slug']==theme['slug'] and r['entries']==5]

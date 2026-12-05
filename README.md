@@ -1,13 +1,15 @@
 # Limine Themes
 
-32 native themes for **Limine 10.8.5**, with a lightweight gallery, interactive
+21 native themes for **Limine 10.8.5**, with a lightweight gallery, interactive
 browser approximations, transactional appearance installer, and isolated QEMU
-evidence. Artwork by **KADHIRAVANEG**; all backgrounds are preserved unchanged.
+evidence. Original artwork by **KADHIRAVANEG**, preserved unchanged. Blueprint includes a separate centered native adaptation.
 
 **For reference, look at [grub-themes](https://github.com/KADHIRAVANEG/grub-themes).**
-This collection adapts all 32 themes from its local main checkout, including
+This collection retains 21 themes from its local main checkout, including
 improvements not yet published there. Its split hero, monitor frame, artwork
-cards and preview workflow are the design reference. Native Limine menus replace
+cards and preview workflow are the design reference. At the owner’s request, Brutalist through Neo-Brutal were removed, except Blueprint,
+which now has a centered composition. Gas Station, Street and Omnitrix use clean
+originals without baked-in GRUB panels. Native Limine menus replace
 GRUB widgets/PF2 typography; see [capabilities and differences](docs/NATIVE-LIMINE.md).
 
 ## Preview the collection
@@ -97,7 +99,7 @@ npm run catalog
 
 The harness creates temporary hybrid ISOs and supplies **no host disks**. Tests
 capture menus at 1920×1080 and 1024×768 and verify changed selection, dimensions
-and hashes. 128 collection capture pairs plus four long-list pairs were captured.
+and hashes. 84 collection capture pairs plus four long-list pairs were captured.
 All four contact sheets were inspected; selected full-size screenshots received
 closer review. [Evidence index](docs/qemu-results.json) and
 [review record](docs/visual-review.json) distinguish capture from review.

@@ -1,7 +1,7 @@
 # Reproducible checks and evidence
 
 Run commands from the repository root; README lists dependencies and commands.
-`npm test` checks 32 unique IDs, manifest/directory agreement, native appearance
+`npm test` checks 21 unique IDs, manifest/directory agreement, native appearance
 allowlist, duplicate keys, original artwork hashes, decoded image formats,
 selected indices, notices, font metrics/prefix padding, contrast, and generated
 catalog freshness. Mutation tests reject malformed manifests. Installer tests
@@ -12,7 +12,7 @@ rollback failure/recovery retention, and reference-safe purge.
 
 `npm run test:browser` uses Playwright against local file URLs by default;
 `PREVIEW_URL=http://127.0.0.1:8000` checks the HTTP version. Virtual time verifies
-9999ms without rotation then the 10000ms change through all 32 themes and a loop.
+9999ms without rotation then the 10000ms change through all 21 themes and a loop.
 Selection works immediately on dialog open and wraps. Long lists scroll.
 Fullscreen entry/exit, Copy/Close keyboard scoping, simulated boot/reset, styles,
 search, no results, resolutions, unavailable storage, system and persistent
@@ -36,7 +36,7 @@ and End to force scrolling. Default capture concurrency is two VMs.
 
 `artifacts/qemu/runs.json` is capture data, not a visual review. Each initial PNG
 has a matching `-selected.png`, log, dimensions and SHA-256. Verification requires
-all 128 collection pairs plus four long-list pairs, changed pixels inside the
+all 84 collection pairs plus four long-list pairs, changed pixels inside the
 central menu for normal captures, and hashes. It exports docs/qemu-results.json
 and theme evidence metadata; regenerate the catalog afterwards. Full-size review
 is associated with exact image hashes in docs/visual-review.json, not automatically
@@ -45,10 +45,11 @@ every glyph at full resolution. When reviewing new sheets, update review hashes
 and findings explicitly; never infer human review from successful capture.
 
 Current retained evidence: Limine 10.8.5 on local QEMU 11.1.4 (see report for exact
-runtime version), 132 capture pairs. All four contact sheets inspected; closer
-full-size checks include Miku BIOS 1024×768, Kyoto UEFI 1024×768, and Miku's scrolled
+runtime version), 88 capture pairs. All four contact sheets inspected; closer
+full-size checks include Gas Station BIOS 1024×768, Blueprint UEFI 1024×768,
+Celebrate BIOS 1024×768, and Miku's scrolled
 BIOS 1024×768 menu. Help/selection visible without obvious clipping; fixed font
-looks small at 1080p. See docs/evidence for two representative native captures.
+looks small at 1080p. See docs/evidence for representative native captures.
 No real installation, actual operating-system boot or physical display was tested.
 
 CI stages an allowlisted static site under artifacts/site, excluding VM media,

@@ -38,10 +38,10 @@ class InstallerTests(unittest.TestCase):
         self.assertIn('wallpaper: boot():/boot/limine/limine-themes/miku-',installed)
         self.assertIn('timeout: 4',installed)
         self.assertIn('cmdline: root=UUID=example rw',installed)
-        self.run_install('kyoto')
+        self.run_install('penguin')
         self.assertNotIn('wallpaper: boot():/boot/limine/limine-themes/miku-',self.config.read_text())
         self.assertEqual(self.config.read_text().count(installer.BEGIN),1)
-        self.run_install('kyoto')
+        self.run_install('penguin')
         self.assertEqual(len(list(self.assets.iterdir())),2)
         self.assertEqual(self.backup.read_bytes(),self.original)
         self.assertEqual(installer.unmanage(self.config.read_text()).encode(),self.original)
@@ -84,7 +84,7 @@ class InstallerTests(unittest.TestCase):
         self.run_install('miku')
         before=self.config.read_bytes()
         folders=list(self.assets.iterdir())
-        self.run_install('kyoto',fail=True,point='after-config')
+        self.run_install('penguin',fail=True,point='after-config')
         self.assertEqual(self.config.read_bytes(),before)
         self.assertEqual(list(self.assets.iterdir()),folders)
 
@@ -168,9 +168,25 @@ class InstallerTests(unittest.TestCase):
     def test_corrupt_package_values_refused(self):
         valid=(ROOT/'themes/miku/theme.conf').read_text()
         installer.validate_fragment(valid)
-        for changed in [valid+'term_margin: 32\n',valid.replace('term_foreground: eeeeee','term_foreground: nope'),valid.replace('term_font_scale: 1x1','term_font_scale: 8x8'),valid+'protocol: linux\n']:
+        for changed in [valid+'term_margin: 32\n',valid.replace('term_foreground: ffffff','term_foreground: nope'),valid.replace('term_font_scale: 1x1','term_font_scale: 8x8'),valid+'protocol: linux\n']:
             with self.assertRaises(ValueError):
                 installer.validate_fragment(changed)
+
+    def test_retired_themes_are_not_installable(self):
+        slugs=self.run_install('--list').stdout.splitlines()
+        self.assertEqual(len(slugs),21)
+        self.assertIn('blueprint',slugs)
+        removed=json.loads((ROOT/'docs/collection-selection.json').read_text())['removed']
+        for slug in removed:
+            self.assertNotIn(slug,slugs)
+            self.run_install(slug,fail=True)
+
+    def test_blueprint_installs_centered_native_wallpaper(self):
+        self.run_install('blueprint')
+        self.assertIn('/native-wallpaper.png',self.config.read_text())
+        generation=next(self.assets.iterdir())
+        self.assertTrue((generation/'native-wallpaper.png').is_file())
+        self.assertTrue((generation/'background.png').is_file())
 
     def test_mocked_disk_full_preflight(self):
         with patch('sys.argv',['install.py','--root',str(self.root),'miku']),patch.object(installer.shutil,'disk_usage',return_value=type('Usage',(),{'free':0})()):

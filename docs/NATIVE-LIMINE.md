@@ -20,11 +20,22 @@ protocols, kernels, command lines, timeout, default entry, editor settings,
 firmware files, and every other unrelated setting.
 
 Limine accepts PNG, JPEG and BMP wallpapers. This collection retains original
-PNG/JPEG bytes and uses stretched wallpaper. Some original artwork includes
-text, panels, or GRUB wording baked into the pixels; those remain artwork,
-not interactive controls. The native terminal adds a dark translucent surface
-inside a 32-pixel margin for guaranteed text contrast. That shading is part of
-the boot theme and does not depend on the website's light/dark mode.
+PNG/JPEG bytes and uses stretched wallpaper. Gas Station, Street and Omnitrix use clean original artwork rather than the
+GRUB-specific `background_ui.png` variants. The previous UI variants remain
+unchanged in those packages for provenance. Blueprint has a separate centered
+native adaptation with no GRUB labels or off-center fake menu; its original
+background.png remains unchanged alongside native-wallpaper.png.
+
+The previous `18` transparency byte left a roughly 91%-opaque dark terminal
+surface. The current `70` byte retains about 44% of the artwork and limits the
+wash to about 56% opacity. This lighter wash meets the conservative contrast bound over arbitrary
+black/white artwork.
+Celebrate and YoRHa use a light surface with dark text rather than a black wash.
+Blueprint uses a fully transparent terminal instead: its generated artwork has
+quiet header regions and a central CPU socket for five sample entries. Validation
+checks the actual pixels behind those labels/help at both resolutions. Longer
+real entry lists can cross the board illustration and must be checked separately.
+Website color mode never changes any of these native theme colors.
 
 Limine's custom font format is a raw **CP437 set of 256 glyph bitmaps**, 8 bits
 per row; the default 8×16 format is 4096 bytes. PF2 and TTF files cannot be
@@ -36,9 +47,9 @@ approximation of the native font.
 
 ## Differences from grub-themes
 
-All 32 themes come from the owner's **local** grub-themes main at commit
+All 21 themes come from the owner's **local** grub-themes main at commit
 `9bb2910ca41a8812a84431d5987e770c953b9ff1` (read-only during this work).
-Backgrounds are unchanged. Colors are adapted to readable native palettes.
+Originals remain unchanged; Blueprint also bundles a distinct centered native wallpaper. Colors are adapted to readable native palettes.
 GRUB's arbitrary positioned widgets, nine-slice boxes, selected icons, custom
 PF2 typography, horizontal compositions, and rEFInd companions are not ported.
 All themes use Limine's centered vertical terminal menu and reverse-video

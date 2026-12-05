@@ -10,7 +10,7 @@
    kernel command lines, or firmware options to a theme fragment.
 4. Bundle CREDITS.txt and LIMINE-LICENSE, add the manifest metadata, original
    background SHA-256, entry examples, valid zero-based selected index and notices.
-   Collection size validation is currently pinned at 32; deliberately update it
+   Collection size validation is currently pinned at 21; deliberately update it
    and coverage expectations when extending the collection.
 5. Run `npm run catalog` then `npm test`. Change config, not preview-only CSS,
    to change native appearance. The browser parses the config in the catalog.
@@ -21,8 +21,11 @@
 Current metrics: 8×16 glyphs + one pixel cell spacing, 32-pixel margin. Native
 entries reserve three prefix cells and two padding cells; no icon slot. Rows
 available to the scrolling menu are terminal rows minus eight. Validation checks
-sample labels and worst-case text/help contrast over the brightest wallpaper
+sample labels and worst-case text/help contrast over both wallpaper extremes
 beneath the translucent surface (minimum 4.5:1), plus reversed selection contrast.
+Blueprint instead uses a fully transparent terminal with image-specific checks
+of its reserved five-entry CPU socket and native help/branding regions. Its
+long-list composition is not covered by the generic scrolling test.
 Changing font/scale/margins requires updating the renderer, validator, installer
 allowlist where applicable, and recapturing QEMU evidence.
 

@@ -42,10 +42,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "fc16deb3ea5c371c0424968692221ac1957440288675f93e4faf42474f08282d",
+          "configSha256": "46f1270d439d050fb54ed4faf8ee8b3d7b26487ba1239ed48ecffb06c884da16",
           "screenshot": "artifacts/qemu/miku-bios-1920x1080.png",
-          "sha256": "183f519a30783a82521a1112bd7e8ffb0500f7768b1d5cc02db7c90b1ff65582",
-          "selectedSha256": "e58b155f38768d92cdd056bb448020b1b311969c4cbff6a69a5e61b275a792c2",
+          "sha256": "ad657efecb4a9b6156ae9480ca3a5a74857822b6fbd50ffb4b35d30b3caad571",
+          "selectedSha256": "a8feaf88771e8e1a6991ff8b3a57cb4924bf807ab220b889bc5fb552b59e892e",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         },
         {
@@ -55,10 +55,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "fc16deb3ea5c371c0424968692221ac1957440288675f93e4faf42474f08282d",
+          "configSha256": "46f1270d439d050fb54ed4faf8ee8b3d7b26487ba1239ed48ecffb06c884da16",
           "screenshot": "artifacts/qemu/miku-uefi-1920x1080.png",
-          "sha256": "6030bfb413b5bce395f453c912bc4428f985ff52c4efec1ca6469386477dd6ba",
-          "selectedSha256": "4c62cc7048d55ec7fcfceb7d54124c9e99534bc0d239308770516204d931c58a",
+          "sha256": "d5f17be352b5f9096f53b32ec1f343d8a39c10af63b835b8762dd027943f1faf",
+          "selectedSha256": "f6199bdcd5c680d56e3f58ad116e2b4af4a2d5db75c88241dcbc38f019af2ac8",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         },
         {
@@ -67,12 +67,12 @@
           "resolution": "1024x768",
           "entries": 5,
           "status": "captured",
-          "visualReview": true,
-          "configSha256": "fc16deb3ea5c371c0424968692221ac1957440288675f93e4faf42474f08282d",
+          "visualReview": false,
+          "configSha256": "46f1270d439d050fb54ed4faf8ee8b3d7b26487ba1239ed48ecffb06c884da16",
           "screenshot": "artifacts/qemu/miku-bios-1024x768.png",
-          "sha256": "a48754bcb327bae99604ac5dbd116bff2b0ff34189106b3dcd2a49ef093a8b38",
-          "selectedSha256": "03c426bd728085599abd33afa52fac73f56d0eb71ac89cc75e526fabf7c8c514",
-          "reviewScope": "full-size screenshot"
+          "sha256": "047b48dc8e621bbc135bb1c8fed2958872b1aa1b850c098082004594e9061e8d",
+          "selectedSha256": "f4f4e697d5a8f51e3fac5e3d2ed622a4a378071bb4f8ebd048190ccd73a853e2",
+          "reviewScope": "contact-sheet overview (not full-size text review)"
         },
         {
           "slug": "miku",
@@ -81,10 +81,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "fc16deb3ea5c371c0424968692221ac1957440288675f93e4faf42474f08282d",
+          "configSha256": "46f1270d439d050fb54ed4faf8ee8b3d7b26487ba1239ed48ecffb06c884da16",
           "screenshot": "artifacts/qemu/miku-uefi-1024x768.png",
-          "sha256": "70130b564a59ad60d705a81b6d07e6ffd6375124f9356a27008d9db28852c2dc",
-          "selectedSha256": "4f267914f6e404ac543e17bc31cda932c34af3a2116a0f95cbfd5efa36edc7d2",
+          "sha256": "74c7c08e59305a88933378f71f01b52457b08301784ece95f803c5c5ea2a3531",
+          "selectedSha256": "c3b5176e5ba9028d0decd38b52d12e96bd80ec1fd7e8558b0511874b2ef3bb9a",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         }
       ]
@@ -133,10 +133,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "3e507a47746e172427e848295e676e919ba08797cf69e18ef9ddd3a857c790cd",
           "screenshot": "artifacts/qemu/penguin-bios-1920x1080.png",
-          "sha256": "4b4b32ade183cd82d9216552a78f702bf72dc26010ba9c7ccc61dae6d46659eb",
-          "configSha256": "536108a72e445680c74fd0abbdd0f3092dfc91905c2ee2d9ada2cd36459e7c75",
-          "selectedSha256": "8c0fb5a112b6967124c002785c842f71e613379abc75d9407b122fee670c69c8",
+          "sha256": "f7c54888da84a80d6f859811ce9c4ef2dfdc5a1e6926947733137d8ca3a1dcb7",
+          "selectedSha256": "1e8a69ad1998f4c729710cde47e68326789e47b4e5e6de8b27f796a9c157d5f3",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         },
         {
@@ -146,10 +146,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "3e507a47746e172427e848295e676e919ba08797cf69e18ef9ddd3a857c790cd",
           "screenshot": "artifacts/qemu/penguin-uefi-1920x1080.png",
-          "sha256": "3c2a918724c5ad9eae2175ddd1c121b70ff06e79bd75480f5505feb8daa7b1e6",
-          "configSha256": "536108a72e445680c74fd0abbdd0f3092dfc91905c2ee2d9ada2cd36459e7c75",
-          "selectedSha256": "99d6fd9025920f7132cd2324b2cbeec48f3162712799e786f12fdd16a956013f",
+          "sha256": "488613d5181e9b0fc4e9ff1f936d9c8faaf65a94db3d5f9ca013057d85ddfbe3",
+          "selectedSha256": "2a45af362184819ba7d5aa4bc3d369ad3687d3971ba70171629b479006eb01b8",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         },
         {
@@ -159,10 +159,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "3e507a47746e172427e848295e676e919ba08797cf69e18ef9ddd3a857c790cd",
           "screenshot": "artifacts/qemu/penguin-bios-1024x768.png",
-          "sha256": "ca860b68fcbf521b0ab449065a09fe0ffb868cb4d8e902b7fd2232a0a5df8271",
-          "configSha256": "536108a72e445680c74fd0abbdd0f3092dfc91905c2ee2d9ada2cd36459e7c75",
-          "selectedSha256": "b86ba5e95806319cfbefe51e1d08e65da83701e0eb980214bc97bd3c82a76279",
+          "sha256": "450eb9170db104acda23889a1e20064cb560274cfc02b03dc0805cdf57c3421f",
+          "selectedSha256": "076e0a56b23352b47c0f46d332445515a8319815b94766911116914aa26e5412",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         },
         {
@@ -172,10 +172,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "3e507a47746e172427e848295e676e919ba08797cf69e18ef9ddd3a857c790cd",
           "screenshot": "artifacts/qemu/penguin-uefi-1024x768.png",
-          "sha256": "358e8e4e5324995135f2b1766b919fecae0d467942e8452b1cff490e093af562",
-          "configSha256": "536108a72e445680c74fd0abbdd0f3092dfc91905c2ee2d9ada2cd36459e7c75",
-          "selectedSha256": "9b7e8f16e585ed4c8e74009d9ab577bdefe3812ce3280d45556699399ea7128d",
+          "sha256": "21e0b006319832fd2446307617795a4df7d854efd5c4f904fa0c2edda8a63590",
+          "selectedSha256": "146302f25758da235d12df5d490e21849d12a79b4586e1da626998bd827e5795",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         }
       ]
@@ -225,10 +225,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "4e4da0f4d688be822063959b59f625b2770c9f54c85b797a5f8e21c8ef653e91",
           "screenshot": "artifacts/qemu/nes-bios-1920x1080.png",
-          "sha256": "d881853b29b796d2a2b30eef441823118956bc3a3a4f961f9e981f6a87790c2e",
-          "configSha256": "d6004451aef6c937e6731a15c3b5ee38f606468620e32c32025cb116b96ec7d7",
-          "selectedSha256": "57831fe79c51cd4c84e847cf99fba589ffdf174e82b6e61c2105c7f7b71fa260",
+          "sha256": "973de69bf6ad1b07d6b21a131e15a308c52ff01935a3090bd582dbf0f259f667",
+          "selectedSha256": "b4b2698a7720c23101357f00915b5760eefeb8538ea2f677cffb66d7f313e161",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         },
         {
@@ -238,10 +238,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "4e4da0f4d688be822063959b59f625b2770c9f54c85b797a5f8e21c8ef653e91",
           "screenshot": "artifacts/qemu/nes-uefi-1920x1080.png",
-          "sha256": "03ac272d7330918ab52d93eeffa50dae8113af69dcca99ac80f9dfc3daaa3841",
-          "configSha256": "d6004451aef6c937e6731a15c3b5ee38f606468620e32c32025cb116b96ec7d7",
-          "selectedSha256": "3c92caa783ead27ac277d6ca93cac74857303618ea89d096333be20da9acedf9",
+          "sha256": "82bdbe9409e9ef337ed353bb7e8f5387cd7b53e42fb199a7b562a685f0f31ef4",
+          "selectedSha256": "ad865acb6ee7f53f4d693b253dedaf24716ecc0cd3404a09737fc61434777d3a",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         },
         {
@@ -251,10 +251,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "4e4da0f4d688be822063959b59f625b2770c9f54c85b797a5f8e21c8ef653e91",
           "screenshot": "artifacts/qemu/nes-bios-1024x768.png",
-          "sha256": "d032804da9d07cc2807fc052834e148c72039664cf23e932a23b3acb957edfde",
-          "configSha256": "d6004451aef6c937e6731a15c3b5ee38f606468620e32c32025cb116b96ec7d7",
-          "selectedSha256": "dcae5f8cb22ac2816faf16ac10e401489a34cb1345c1f85c54655288e20f1d0b",
+          "sha256": "69f30098e4d29eea323d820327b1df7bae5f65d1019488602e75c24bc5787997",
+          "selectedSha256": "a446133f73b30bab9752344a85330907ff72947dac125dc623a2f7116f1a69a7",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         },
         {
@@ -264,10 +264,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "4e4da0f4d688be822063959b59f625b2770c9f54c85b797a5f8e21c8ef653e91",
           "screenshot": "artifacts/qemu/nes-uefi-1024x768.png",
-          "sha256": "631888191fa33eb4ab998d50ca4805477907d9fdfef7de254e92861f39dce0fc",
-          "configSha256": "d6004451aef6c937e6731a15c3b5ee38f606468620e32c32025cb116b96ec7d7",
-          "selectedSha256": "41e9471bf787471ab9dc8edd2eb98eaf282c2da387c76a0b8e95fd9c5eb4603b",
+          "sha256": "efdd1dd4355b6fa69949fc7424c8ac8ef8d94af345eb4049422367074879089f",
+          "selectedSha256": "17617e919e71176a82f5712f7f8c42ac939c5e8e72ca9bc931832677da3b5b02",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         }
       ]
@@ -316,10 +316,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "325afd77fdd5e474f97a9118a44d5c7b6230dc30a54baf9c2ce0f448578fdc12",
           "screenshot": "artifacts/qemu/nimbus-bios-1920x1080.png",
-          "sha256": "c4f8c2955641d2b97bd577eedf63a1a8c2e7b27bf7bb7c7d7559e3fec61f66fe",
-          "configSha256": "89dc5466e79cc4a61906f195ff32e43297b9bb61fd7bf6a5efad1603ccf49e98",
-          "selectedSha256": "e98081d098e2c57045ef946ed1d2abf90c593f4d0019d5b490c55a9c5ad81b4c",
+          "sha256": "b324f09bdb28ab62e571feadc6ab73e6f29ad5551bc6bb94299888e59070bd85",
+          "selectedSha256": "1c4b7dead04d0693e53d0c47f97080b244e951a52ada1652edec0af6d1573563",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         },
         {
@@ -329,10 +329,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "325afd77fdd5e474f97a9118a44d5c7b6230dc30a54baf9c2ce0f448578fdc12",
           "screenshot": "artifacts/qemu/nimbus-uefi-1920x1080.png",
-          "sha256": "2681af517238c529cdfd83a357529e2fa01808854fb3bc39213fc8352ef3121d",
-          "configSha256": "89dc5466e79cc4a61906f195ff32e43297b9bb61fd7bf6a5efad1603ccf49e98",
-          "selectedSha256": "4bc9a11264c2b1df7ccedcfa49b8207d321e6e0a129d96ab38cf2e46dbb761d3",
+          "sha256": "77f6505a76fb07c1aa33395de2a4534d6ccae3a4d862ece77bfe0d85b1e2ef45",
+          "selectedSha256": "cb81bbf9f8876f916eeb69d2c25c0e8d8d9a565219c8cccc7f2534e64d4ce184",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         },
         {
@@ -342,10 +342,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "325afd77fdd5e474f97a9118a44d5c7b6230dc30a54baf9c2ce0f448578fdc12",
           "screenshot": "artifacts/qemu/nimbus-bios-1024x768.png",
-          "sha256": "37c5947dd122f7640ec53c0e4f73d6ff9be3e4c784f78d6fa83a27cb2cc03882",
-          "configSha256": "89dc5466e79cc4a61906f195ff32e43297b9bb61fd7bf6a5efad1603ccf49e98",
-          "selectedSha256": "266069d3dfacca91c7ee1e6722ee3732c4e6d11541098c70bd91b2177d36b844",
+          "sha256": "2fa3b5bfb3c93b336ad470b48dcc5d48b14dcc6250beb3a043cec3285d122dd0",
+          "selectedSha256": "6f4d0b057cc74bbe107ff7e92d916f81e44af8701ef0afc5ee40014bae445adc",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         },
         {
@@ -355,10 +355,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "325afd77fdd5e474f97a9118a44d5c7b6230dc30a54baf9c2ce0f448578fdc12",
           "screenshot": "artifacts/qemu/nimbus-uefi-1024x768.png",
-          "sha256": "160e306fd7ce7b3efcf91c3b1449a2169e7c9e1a82a53900a84696e7e1970620",
-          "configSha256": "89dc5466e79cc4a61906f195ff32e43297b9bb61fd7bf6a5efad1603ccf49e98",
-          "selectedSha256": "d91808a20af6b90fbcffe4d85715eef20d7e0d5f52ecb97109b0ac536e9d5b3c",
+          "sha256": "5001e884b84b0bcfc76168dc47cb1be52415c983eab30d04e1159144e2ce9f3c",
+          "selectedSha256": "2e9d2496dbd73d7048d084d0e2281a889d838f5220f287fcff6dbfbb7f50f9ef",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         }
       ]
@@ -374,8 +374,8 @@
       "lofi"
     ],
     "layoutLabel": "Native centered terminal",
-    "background": "themes/street/background_ui.png",
-    "backgroundSha256": "5027e8c5298c0edf1f1ce887fc68b72da65618638248460e0b2fdc86d953dcac",
+    "background": "themes/street/background.png",
+    "backgroundSha256": "927807e1c37ea40eae87e539b31a868c27a9d3991bb1bc3b634d275fbcc82581",
     "menu": {
       "entries": [
         "Arch Linux",
@@ -407,10 +407,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "b5bc6ed3aa93e0fe889a7dc14d06cf82129fd3da976ee05d216bc8a96ce59338",
           "screenshot": "artifacts/qemu/street-bios-1920x1080.png",
-          "sha256": "de09fa1020357f9de0eba75c3c408a1ded50f693b35bed6638f1e0f65923ea6c",
-          "configSha256": "ddd19b5171768e2895e521f857ef9d82190b1cb270d36d31320abae104121d59",
-          "selectedSha256": "b2203b4f15d4bd1bcc116ec8b23e13c1230f6606cce72b8e5a3a82bd0f0c87f1",
+          "sha256": "4dc8d1cceffdfc99704c97d3b538ef882b1a2e242d4269cecfd1af95e5b82494",
+          "selectedSha256": "6a378d2569d85f519086c1173cc38773bd7d9aec7cc5fa366b9b98e50c945c0d",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         },
         {
@@ -420,10 +420,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "b5bc6ed3aa93e0fe889a7dc14d06cf82129fd3da976ee05d216bc8a96ce59338",
           "screenshot": "artifacts/qemu/street-uefi-1920x1080.png",
-          "sha256": "369eaaf35fafd33fa40bcb9a882b4f3592c9942f819191450749b5b8aa95afbe",
-          "configSha256": "ddd19b5171768e2895e521f857ef9d82190b1cb270d36d31320abae104121d59",
-          "selectedSha256": "0a91d2e83ef9aff86924fabd0b92f55ae3759462297c52499e97531f8e8e1d1e",
+          "sha256": "66d0e9c02d9a85d47720d11a184858d79a37d0490351707f6a52077ccec571d7",
+          "selectedSha256": "1dc31829ea6cedf23b95f02f0dd49a3b69b67ea394750eef486814c91f79936a",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         },
         {
@@ -433,10 +433,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "b5bc6ed3aa93e0fe889a7dc14d06cf82129fd3da976ee05d216bc8a96ce59338",
           "screenshot": "artifacts/qemu/street-bios-1024x768.png",
-          "sha256": "de96a9ef9ca84714c38f09b9294cfa537c0d35c23278ba0855485c9c1e3e3025",
-          "configSha256": "ddd19b5171768e2895e521f857ef9d82190b1cb270d36d31320abae104121d59",
-          "selectedSha256": "65187adf975d8614b8cccab157a61e7a0c1b371d642d2ba610d582310be2e279",
+          "sha256": "bc56b5d8e3b0e7df649334ebf1421b317a52ae689d6c51d9d6b5a5199afa8bc3",
+          "selectedSha256": "cea310a7d687a0a33813c556782613e0e2a600a640cf2845fd9087af12431949",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         },
         {
@@ -446,14 +446,17 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "b5bc6ed3aa93e0fe889a7dc14d06cf82129fd3da976ee05d216bc8a96ce59338",
           "screenshot": "artifacts/qemu/street-uefi-1024x768.png",
-          "sha256": "db08656441c0659dc78fc8158c33179b7b9effa52c7be276fa8aa891f660fc2d",
-          "configSha256": "ddd19b5171768e2895e521f857ef9d82190b1cb270d36d31320abae104121d59",
-          "selectedSha256": "781bc27b870138aa4d06a9cfe8248c6df0059b6027fc2611104af8133d19eefc",
+          "sha256": "a0fcd09514d156c80a263a3a2020ac98e19e08a7e94feb3f9438c2fb72c9542b",
+          "selectedSha256": "26b58b827c15fe86ea7535ae278065dc44e31f399af4e5714d3aa4912666d628",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         }
       ]
-    }
+    },
+    "originalBackground": "themes/street/background_ui.png",
+    "originalBackgroundSha256": "5027e8c5298c0edf1f1ce887fc68b72da65618638248460e0b2fdc86d953dcac",
+    "backgroundSource": "grub-themes/street/background.png (clean original; no GRUB UI overlay)"
   },
   {
     "slug": "gas_station",
@@ -465,8 +468,8 @@
       "cozy"
     ],
     "layoutLabel": "Native centered terminal",
-    "background": "themes/gas_station/background_ui.png",
-    "backgroundSha256": "3af8e79376b9c6192ad9b741c2cd9d01a1d3eba0fd76554f9bf5da5dd021f62c",
+    "background": "themes/gas_station/background.png",
+    "backgroundSha256": "3602ec9ad2e5333c8b78b67c7cde18cd620293e525419d78d421c2a70c5ec402",
     "menu": {
       "entries": [
         "Arch Linux",
@@ -498,10 +501,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "dfa569186b6d040ff60a1b00eb6779ab599122458a1eec05c29f8f15687a2042",
           "screenshot": "artifacts/qemu/gas_station-bios-1920x1080.png",
-          "sha256": "f2cf83a212b94a6520f71dcb143cecd02a86d4edf1c4a453994a23f93c8836e6",
-          "configSha256": "e40264f6af3e4402eb167f5f6e846a33ece08644d5f07062632eb0bf348be7b8",
-          "selectedSha256": "455f43acab56a2217221b77dedcbf246be4994020a4ec57c18883dcd8c52712d",
+          "sha256": "b313e441d338028a6b5b8ebe5332aa66d734615d94f3e80fa5638ba423a2f353",
+          "selectedSha256": "222aca2487911fd6dfe29bc1ce49e0c981abdbf7170f298575595a44b0b66dce",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         },
         {
@@ -511,10 +514,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "dfa569186b6d040ff60a1b00eb6779ab599122458a1eec05c29f8f15687a2042",
           "screenshot": "artifacts/qemu/gas_station-uefi-1920x1080.png",
-          "sha256": "bcac8e01a6c3ebed7444cdd68953ec013a6161227d8b41f9e191082f21099f69",
-          "configSha256": "e40264f6af3e4402eb167f5f6e846a33ece08644d5f07062632eb0bf348be7b8",
-          "selectedSha256": "bc714926f9042b1e6a41197e983705180d93a41332ccf287396819bd76d046e3",
+          "sha256": "1f2cf8f8507aa4649062eb9cd1dccab7b30434cdae88e336aac6bf2b13fb4bf0",
+          "selectedSha256": "92b175657115a6040dedd0978eb0897954320973e74f563b3af0d0559767cc5b",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         },
         {
@@ -523,12 +526,12 @@
           "resolution": "1024x768",
           "entries": 5,
           "status": "captured",
-          "visualReview": false,
+          "visualReview": true,
+          "configSha256": "dfa569186b6d040ff60a1b00eb6779ab599122458a1eec05c29f8f15687a2042",
           "screenshot": "artifacts/qemu/gas_station-bios-1024x768.png",
-          "sha256": "9083c3b7cbc1d8d185a503af22f2bc7b052f52c05b734f678d6fc5376b5c3180",
-          "configSha256": "e40264f6af3e4402eb167f5f6e846a33ece08644d5f07062632eb0bf348be7b8",
-          "selectedSha256": "ab02b5c525c5485468ebd48ddbb50378b119867260298a61d8370acc6a8f12c6",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "45ddb6b287b70c4313b1f99b2183063123e141bfae20713188b10c899547da6b",
+          "selectedSha256": "5fbdf0c8edd95137e671029a6358c252263ef1ac2a6a98af6cf36c4bac9b3851",
+          "reviewScope": "full-size screenshot"
         },
         {
           "slug": "gas_station",
@@ -537,14 +540,17 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "dfa569186b6d040ff60a1b00eb6779ab599122458a1eec05c29f8f15687a2042",
           "screenshot": "artifacts/qemu/gas_station-uefi-1024x768.png",
-          "sha256": "57e2b1258704a6e17289b1e6682660e012bd50d8dd3b6d843e31af02c1ecab49",
-          "configSha256": "e40264f6af3e4402eb167f5f6e846a33ece08644d5f07062632eb0bf348be7b8",
-          "selectedSha256": "4aa8773610ef34754361db8e823785c4a5913e80259f7d83ba0dd4e99b7212d9",
+          "sha256": "2a2a3765fa1997b3cb40899e5ee7ac1a91f4a02e6ce54ae23707246f3f9c8ba8",
+          "selectedSha256": "10cde48cc7126e21f2a52f75be1f53b2f7a3d10dfd1fbbe6d0a5cb3a72e178cf",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         }
       ]
-    }
+    },
+    "originalBackground": "themes/gas_station/background_ui.png",
+    "originalBackgroundSha256": "3af8e79376b9c6192ad9b741c2cd9d01a1d3eba0fd76554f9bf5da5dd021f62c",
+    "backgroundSource": "grub-themes/gas_station/background.png (clean original; no GRUB UI overlay)"
   },
   {
     "slug": "bmw",
@@ -589,10 +595,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "3c5c7a23342b3ae85bbea8953ea2a6982572a0c4e4ccc441816a1300f35ff24e",
           "screenshot": "artifacts/qemu/bmw-bios-1920x1080.png",
-          "sha256": "8e1a1b4b2a3022fbfdb552321f79bff7d30505a9a8dd2048e06f8b6660e9526c",
-          "configSha256": "73cb580c71f7f201466c515160a122d8289fd03897429a7777b2ef5533b5cddf",
-          "selectedSha256": "8ec0429bd58458ee930fc47da6d67a55673b492c5f72a07fb1d60238c56160b7",
+          "sha256": "0da721a24f051620cc204b5b8f842562b20d4cf2796210d09e5f0acf730b6489",
+          "selectedSha256": "5739f409bbe2554b1716f862fb85bd5be2c32dde45d05a1364df1ba5553aa240",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         },
         {
@@ -602,10 +608,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "3c5c7a23342b3ae85bbea8953ea2a6982572a0c4e4ccc441816a1300f35ff24e",
           "screenshot": "artifacts/qemu/bmw-uefi-1920x1080.png",
-          "sha256": "ba391ccc8414a79a16ca8521b0057f3f8cf30fac98d08a4d4e6ca7c061648de0",
-          "configSha256": "73cb580c71f7f201466c515160a122d8289fd03897429a7777b2ef5533b5cddf",
-          "selectedSha256": "0b069f88e0a6455f073582640c523cb0a21a41ae95ceacc618890eec78d3dcf9",
+          "sha256": "a244a41fa8e7839629fcba9eae4901f59e60281ea29e7357c474d073828c0711",
+          "selectedSha256": "4ad87209b0a4341e8d9661ad0e48a5977e665c888d6f90ffc7bbfd0d6ff0fa2f",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         },
         {
@@ -615,10 +621,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "3c5c7a23342b3ae85bbea8953ea2a6982572a0c4e4ccc441816a1300f35ff24e",
           "screenshot": "artifacts/qemu/bmw-bios-1024x768.png",
-          "sha256": "f0ecdb1e188a147cccce68c336ab5cf0b22d1239b9573a8cb1d2c019923a75a2",
-          "configSha256": "73cb580c71f7f201466c515160a122d8289fd03897429a7777b2ef5533b5cddf",
-          "selectedSha256": "33f11576f74348a1844e97a07603ede158837ec7be2ec56675eedd864fbc4d75",
+          "sha256": "269f32aedd88541cbf1b00e8df67b719d651ba0c231d4b748ea8e39acd805b95",
+          "selectedSha256": "32581fae7b30b82b65726112dad3034c61e87fbfec5fcb258e8864fb7bb421d6",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         },
         {
@@ -628,10 +634,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "3c5c7a23342b3ae85bbea8953ea2a6982572a0c4e4ccc441816a1300f35ff24e",
           "screenshot": "artifacts/qemu/bmw-uefi-1024x768.png",
-          "sha256": "a773868b73d4b3b35751f3033381808b00ab6aa37a5840bb97da09bc22269327",
-          "configSha256": "73cb580c71f7f201466c515160a122d8289fd03897429a7777b2ef5533b5cddf",
-          "selectedSha256": "686fca515f5b7c7d4e7e810de756d131e6549b1a3bfda5088474285579d81793",
+          "sha256": "fdddcaf6a748bb0a61bb99cf0a809df9444be549021965c350c95722929328a4",
+          "selectedSha256": "c915666cd97a9d094e3f3053fffd38f6824cdb059c3a61a13c564d39ef3f6f29",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         }
       ]
@@ -681,10 +687,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "55a945cdd06d79f6148b010c8dc7f2bb025e3c8c6f3e3eb0e3adc085fb594c4e",
           "screenshot": "artifacts/qemu/celebrate-bios-1920x1080.png",
-          "sha256": "b3362da75e9d0615603a9effe5fef7b79e07b3d054a87bbb094678b0bb772af7",
-          "configSha256": "8338476cb2c6ffa89c4c6cd65e35d5f95c2bc0303f59da5fa3a6e531230b4d16",
-          "selectedSha256": "73c1e188a7c8335b6a4d4e41c7858ef25b84586111c22f1fdf72717fa7f7305c",
+          "sha256": "727478ec2d1db131607373478c012f1c748e2672591d684faa7ce553d40c9f57",
+          "selectedSha256": "5cdf079ad98abccb52eb6e90e8ccfa01d9d665f4d4a92f555939e30b5a743082",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         },
         {
@@ -694,10 +700,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "55a945cdd06d79f6148b010c8dc7f2bb025e3c8c6f3e3eb0e3adc085fb594c4e",
           "screenshot": "artifacts/qemu/celebrate-uefi-1920x1080.png",
-          "sha256": "5117e34902b68b18eadcac8879c84310e9c35f81d38a983f3ff2e330a2da362d",
-          "configSha256": "8338476cb2c6ffa89c4c6cd65e35d5f95c2bc0303f59da5fa3a6e531230b4d16",
-          "selectedSha256": "79cc113cff2a8e1d330d16c5c01c4fb6a6de29362a4f68867fe7a812ad632d35",
+          "sha256": "2d5c839c046573dff2ef3bedef0d76ca735b20bdd2519b5b193a285c51e51cd9",
+          "selectedSha256": "41dcfd393c84843c76ddc1600bbd2852bb96f131a4034e3f8060d59d226660a1",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         },
         {
@@ -706,12 +712,12 @@
           "resolution": "1024x768",
           "entries": 5,
           "status": "captured",
-          "visualReview": false,
+          "visualReview": true,
+          "configSha256": "55a945cdd06d79f6148b010c8dc7f2bb025e3c8c6f3e3eb0e3adc085fb594c4e",
           "screenshot": "artifacts/qemu/celebrate-bios-1024x768.png",
-          "sha256": "4500df09a1efcad4b88809ce83a692584b4ad7cd3d3b3ae4bd9b6ec8d3fc4e3b",
-          "configSha256": "8338476cb2c6ffa89c4c6cd65e35d5f95c2bc0303f59da5fa3a6e531230b4d16",
-          "selectedSha256": "be128b56b69be1e3177a7ffa06ccb859ab24bad00fd971ccc408e665dbbafc3b",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "0b335b90e99bd3eab77dbf641ad95e91f513349ec64a2366f5869c338713b1c3",
+          "selectedSha256": "c875dd7ff7cd7b5661f649a74a3fbfa817bf3c3ffdec0ceb73685167bd39264b",
+          "reviewScope": "full-size screenshot"
         },
         {
           "slug": "celebrate",
@@ -720,10 +726,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "55a945cdd06d79f6148b010c8dc7f2bb025e3c8c6f3e3eb0e3adc085fb594c4e",
           "screenshot": "artifacts/qemu/celebrate-uefi-1024x768.png",
-          "sha256": "c2b61feedaed493d4ead330d7bde070b5990a28fd1021d58b101f9b4eb743ef6",
-          "configSha256": "8338476cb2c6ffa89c4c6cd65e35d5f95c2bc0303f59da5fa3a6e531230b4d16",
-          "selectedSha256": "03cd5f119d7f3f32db2a2f5b1b75426cd636058fec43ed3794027c0ab44c79f7",
+          "sha256": "83a92c85eb190937c89f83a303b217457db5c30147d5c85c5d8bc2722c4b2ba3",
+          "selectedSha256": "df79f977f2d82ad139880d2fe95eb8616bb5e120d06db3aad85d3a53ea7fa5da",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         }
       ]
@@ -740,8 +746,8 @@
       "circular"
     ],
     "layoutLabel": "Native centered terminal",
-    "background": "themes/ben/background_ui.png",
-    "backgroundSha256": "aeeebfe0cba34b088a5720ab1533409ee522d4b56327e074cb1201fb055486eb",
+    "background": "themes/ben/background.jpg",
+    "backgroundSha256": "3582a1f0961890e3a8917348b409617dabb34df6e8514f4b9fbc57e5740136f5",
     "menu": {
       "entries": [
         "Arch Linux",
@@ -773,10 +779,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "23daf027d2e1a3d414e20f9d8af6f062ce090fa4f63de9ed01907a1eaa65e1bb",
           "screenshot": "artifacts/qemu/ben-bios-1920x1080.png",
-          "sha256": "870b7056625204a714af801331ebf0ac948f7d79ef612202bfee6512378416e8",
-          "configSha256": "eda38051a5984fd720189938dacd7f16aa28d13f12f82a5a73a5cf5e08f5c5fa",
-          "selectedSha256": "b8616e45fb6b24c63fd2ce7b43aa5de6657488410e927a49ef22360879028dbe",
+          "sha256": "f68f39284b35477dea06f160d576ba984834655ba54d96dd4fc8759e3b675d42",
+          "selectedSha256": "7214d55b8c84ff92756c588715fa69f4f332b79086f93c46a2bcd59eda8a7add",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         },
         {
@@ -786,10 +792,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "23daf027d2e1a3d414e20f9d8af6f062ce090fa4f63de9ed01907a1eaa65e1bb",
           "screenshot": "artifacts/qemu/ben-uefi-1920x1080.png",
-          "sha256": "97d0a5282d878bc4146f2720f7dea314244d5789a45b3564dbe15b8b90edf8a1",
-          "configSha256": "eda38051a5984fd720189938dacd7f16aa28d13f12f82a5a73a5cf5e08f5c5fa",
-          "selectedSha256": "d442990688cde0b4a79afd75a3d8cf50c11d781e27205a8df68f1a0553d2ede4",
+          "sha256": "fa38ee4ffa47a293cff3d839b4909c30a89c63baa85d53f325f4eefca3698607",
+          "selectedSha256": "a93feb8aca27d701d025c0289ff4ddbadbf7cae86db6f0366c16f137c0424c3f",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         },
         {
@@ -799,10 +805,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "23daf027d2e1a3d414e20f9d8af6f062ce090fa4f63de9ed01907a1eaa65e1bb",
           "screenshot": "artifacts/qemu/ben-bios-1024x768.png",
-          "sha256": "2531b964f568775fe114e5dafe5948fb88385c7e38a89546a95d76045db96f81",
-          "configSha256": "eda38051a5984fd720189938dacd7f16aa28d13f12f82a5a73a5cf5e08f5c5fa",
-          "selectedSha256": "6897e19c52fa085f4dc320b7a9358ce1616cbbd411335d6cb992cbf164b7c443",
+          "sha256": "9d3df8f503da0662acaf58688d07a087e9750a706a133819306c7cd247e9795d",
+          "selectedSha256": "dc6eb9c27b82147a980f5ac6d7317941a3da93a160f9c4f03945848e567afac1",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         },
         {
@@ -812,14 +818,17 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "23daf027d2e1a3d414e20f9d8af6f062ce090fa4f63de9ed01907a1eaa65e1bb",
           "screenshot": "artifacts/qemu/ben-uefi-1024x768.png",
-          "sha256": "07d656e9bdb042eff5815e7f3d69443e694c12252ece3916b68e2140eb28c1d8",
-          "configSha256": "eda38051a5984fd720189938dacd7f16aa28d13f12f82a5a73a5cf5e08f5c5fa",
-          "selectedSha256": "20493164daae5b4fa859abc7d42f3b182a7c00c65ed691b3a1bbc0d824f3af0f",
+          "sha256": "9884aebceea59015b3b4a99dd66a96b5cb1a3f7f1ee452f2ac52d333446d7ded",
+          "selectedSha256": "060f5a9f1d20afccc8d90d5d00aca86a36dd5a9019355e5e333d2b91c935314d",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         }
       ]
-    }
+    },
+    "originalBackground": "themes/ben/background_ui.png",
+    "originalBackgroundSha256": "aeeebfe0cba34b088a5720ab1533409ee522d4b56327e074cb1201fb055486eb",
+    "backgroundSource": "grub-themes/ben/background.jpg (clean original; no GRUB UI overlay)"
   },
   {
     "slug": "noir",
@@ -865,10 +874,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "14c8d9a7707563c030ef42fd95e1653c8817d8a69208b8882ec29cca63feb5f8",
           "screenshot": "artifacts/qemu/noir-bios-1920x1080.png",
-          "sha256": "bf55a1d0b7fd73397f7096afd3e9252bac000bd01b07042ee227ddc1fe53460b",
-          "configSha256": "f31cb05799d6f3bb460f84030a92e1d51204d5950d49e2459663591ffa8f09a5",
-          "selectedSha256": "3bac213e41a21f121a90581457ff36538aaa1e582bd6630c14cb8f4997905a02",
+          "sha256": "42ea139b56c466f9b1ef8f5f7566e77d1d3a37c287053cbf480470ea7ff01e21",
+          "selectedSha256": "a7cb9577ea54b212341f70d1e814ed40c394e2eb6797c664ba7ec53b1a53db8e",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         },
         {
@@ -878,10 +887,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "14c8d9a7707563c030ef42fd95e1653c8817d8a69208b8882ec29cca63feb5f8",
           "screenshot": "artifacts/qemu/noir-uefi-1920x1080.png",
-          "sha256": "b57310415a9ef179eb2eab80c3de3ee771d1ca7148442f915a93d8577399b10a",
-          "configSha256": "f31cb05799d6f3bb460f84030a92e1d51204d5950d49e2459663591ffa8f09a5",
-          "selectedSha256": "2f39bcb943655d0eae20aeb15e5bdc7369b6fb426021d93852bfc110e9ede7fd",
+          "sha256": "e87f4cc1911276d692c542b3e9e83d3c5b9f2f9f7b30703f6aab594d558be368",
+          "selectedSha256": "bb5a6793e7cd9be18d0dfd52bcb059a8a585bedba3894fc935b2b1b3f66e3813",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         },
         {
@@ -891,10 +900,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "14c8d9a7707563c030ef42fd95e1653c8817d8a69208b8882ec29cca63feb5f8",
           "screenshot": "artifacts/qemu/noir-bios-1024x768.png",
-          "sha256": "eb33f47915915d65135207fc540bd0504d3b7d2365e67b30b1c8430045efa8d4",
-          "configSha256": "f31cb05799d6f3bb460f84030a92e1d51204d5950d49e2459663591ffa8f09a5",
-          "selectedSha256": "488b79885d34e11bb46b6b2ef20d99220ff3066551327dcc1cb6114ee06bafea",
+          "sha256": "0b804a03a2943420f2af723dba6fde9e8f6c10ed0fd5985155982a3938ef9474",
+          "selectedSha256": "a0a6a0e55d745eeb094b7afd38e5c785c7349253c0d322f91656819b556046bc",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         },
         {
@@ -904,10 +913,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "14c8d9a7707563c030ef42fd95e1653c8817d8a69208b8882ec29cca63feb5f8",
           "screenshot": "artifacts/qemu/noir-uefi-1024x768.png",
-          "sha256": "442d82cddf225c4485eb8537e4d35bb375ca03abd4b98fac8967f8cc8cf43e43",
-          "configSha256": "f31cb05799d6f3bb460f84030a92e1d51204d5950d49e2459663591ffa8f09a5",
-          "selectedSha256": "a7ab7be76e1895caef68ab982986cba7e85ca0ff06726de520fd5684ca252b5a",
+          "sha256": "eb25e5dc121a1742aad2850bb052e1f1adc1364ea1dd5911a67b29cda3f0b79b",
+          "selectedSha256": "301aba979309cfca1a0b140d8db5963681f8a4b6fdcfd861d0c4a2a3680c0a06",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         }
       ]
@@ -956,10 +965,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "fd66654aef22d9b8971c75f56d026f66aec9d3dd156812ced1b92e904a5ea31e",
           "screenshot": "artifacts/qemu/motorcycle-bios-1920x1080.png",
-          "sha256": "465acb10091dc5da2a83a5b41d401826cc427f0ebfb0c6b9fc4cddc8dd752607",
-          "configSha256": "944a8a19cac0570dbaa6822308aaa8c247dffaa1a744c895fee654c497efc1bb",
-          "selectedSha256": "2e60c8b297aa6b9f01df83357ff1f35c6f07e5f90db8f2bd769607b4df64fa6a",
+          "sha256": "b78ccc10dc77640a0a19ea5d4585e1cf18f1ed4ccdb27857c223c9adecb80e01",
+          "selectedSha256": "5d32ac5f12577c14adc6e94b50346ba654e3cab7e02cbe1e74a72facb301d3d9",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         },
         {
@@ -969,10 +978,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "fd66654aef22d9b8971c75f56d026f66aec9d3dd156812ced1b92e904a5ea31e",
           "screenshot": "artifacts/qemu/motorcycle-uefi-1920x1080.png",
-          "sha256": "a3a494fd8b83c4e96f4bcf71c01548ac6d02496ea387906d70966b13a23df9d5",
-          "configSha256": "944a8a19cac0570dbaa6822308aaa8c247dffaa1a744c895fee654c497efc1bb",
-          "selectedSha256": "576f66151600fa450332a95672b3469e44b19c55d6cb54139b2a093fca281ec7",
+          "sha256": "339d85aebe17ae5ecaf7b1a523f61bed985a5ec276c902c966d20eb0b862d038",
+          "selectedSha256": "f2ab50477d901e18c7da28e6d18f66d666e4aac0af0d409cda9b36a067688e07",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         },
         {
@@ -982,10 +991,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "fd66654aef22d9b8971c75f56d026f66aec9d3dd156812ced1b92e904a5ea31e",
           "screenshot": "artifacts/qemu/motorcycle-bios-1024x768.png",
-          "sha256": "e948d3464f488bbdb6aacd62a9d50283158d109c14290cfb281b1920ea46f8bf",
-          "configSha256": "944a8a19cac0570dbaa6822308aaa8c247dffaa1a744c895fee654c497efc1bb",
-          "selectedSha256": "763d2eb4199da3676e2a3f2817a70b10aebf13f27697ac845043601f10c52911",
+          "sha256": "b98d1efb1c981d3abda5ce0a3503a85fc93ca1a0209085f1ba009746787017ba",
+          "selectedSha256": "6bd8e317365603337593cc0a2bbca5881cf50efc335b9a59c35b2fd208b0e806",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         },
         {
@@ -995,10 +1004,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "fd66654aef22d9b8971c75f56d026f66aec9d3dd156812ced1b92e904a5ea31e",
           "screenshot": "artifacts/qemu/motorcycle-uefi-1024x768.png",
-          "sha256": "4fff1de252909b7477dc09f102de14dc16863dc1a9a707913bc4153c00eca278",
-          "configSha256": "944a8a19cac0570dbaa6822308aaa8c247dffaa1a744c895fee654c497efc1bb",
-          "selectedSha256": "23077fc5257c854ac63c119f7071a060c839019b9aa35623ef337bf756ac4fb6",
+          "sha256": "a1ece72ca57ae65ae71cb1c98faa8927a80d9748669ce77a141096c935d02b26",
+          "selectedSha256": "65324612feb84471e4d8b04e762cc2a944d791d11c1e68989ddf6ab8f5cee34c",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         }
       ]
@@ -1047,10 +1056,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "6b2413c3bbc17fa82ac6fddba2e6ed7e307f82fd97e1feca56eec38183a2bb9e",
           "screenshot": "artifacts/qemu/spider-bios-1920x1080.png",
-          "sha256": "b71a4bbac89b27595e3541489722efc3797438e4fc052cf632c104c2d8b154a3",
-          "configSha256": "955baa8ff316592314efdaa6798c356e5c0be9b6508032fb6ba72e1f761eafaa",
-          "selectedSha256": "8b2ce42bc51554b9312fd6ebf116c277b34b2997c27e9d559928fac42cdaad2e",
+          "sha256": "314066b739ea8a3835dcf390189cb8e042fe17bf707f6525191093c6c23c819f",
+          "selectedSha256": "d4afad278379840da916b8ce113fba5f41a9dbd957c600de3dc9cbe7aaaaaaba",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         },
         {
@@ -1060,10 +1069,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "6b2413c3bbc17fa82ac6fddba2e6ed7e307f82fd97e1feca56eec38183a2bb9e",
           "screenshot": "artifacts/qemu/spider-uefi-1920x1080.png",
-          "sha256": "14f3bfbd81890674980851b18428371bc19a04f8c5cdd251f6c6578a77edab62",
-          "configSha256": "955baa8ff316592314efdaa6798c356e5c0be9b6508032fb6ba72e1f761eafaa",
-          "selectedSha256": "dd5df3389ca0ecb75d4277cda8350c26ba8eef12328a2fe9a2956cf6e86d5e26",
+          "sha256": "a86ca6be768982f60dad5038f501c29a51ba7e51217ccd32261cf7ece3bec243",
+          "selectedSha256": "d7b5f62e538039c8bde4a1c0ac67a25cc1020b4e85cd62bd055400d72d42701d",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         },
         {
@@ -1073,10 +1082,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "6b2413c3bbc17fa82ac6fddba2e6ed7e307f82fd97e1feca56eec38183a2bb9e",
           "screenshot": "artifacts/qemu/spider-bios-1024x768.png",
-          "sha256": "c2a5c6900a6c58b068475204b6458e6de85d3c8aeb3af8ef29d3bf319bde0797",
-          "configSha256": "955baa8ff316592314efdaa6798c356e5c0be9b6508032fb6ba72e1f761eafaa",
-          "selectedSha256": "6264c5b23bf80d949831bbe197f52ee26f12b5213b621f4b5b121ab318e4bee2",
+          "sha256": "337dff31bbf6281c80c922763d0501f69594a23d97ad30485b7d4a8f56e40297",
+          "selectedSha256": "e238ed5490fe6fe80cc5c26406ad98cc35117cd641e9a42b8eb5092b224c112b",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         },
         {
@@ -1086,10 +1095,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "6b2413c3bbc17fa82ac6fddba2e6ed7e307f82fd97e1feca56eec38183a2bb9e",
           "screenshot": "artifacts/qemu/spider-uefi-1024x768.png",
-          "sha256": "a4dfb22b5c5957f812150132760d8c60b71883231372b6ffd0a4a7ad460aecea",
-          "configSha256": "955baa8ff316592314efdaa6798c356e5c0be9b6508032fb6ba72e1f761eafaa",
-          "selectedSha256": "7c21d99baca46ff65af5d4a13eadd410d0946c7864072fb4dbe8ff0ace0b53cb",
+          "sha256": "fa59ff593429020aeed5f4b9cf81c778f38bbda609368e3343f284e9feadf8ce",
+          "selectedSha256": "888d6263689b51470cb88a6fb88555fdd156e38ef59afda8ced6d50a50fdac80",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         }
       ]
@@ -1138,10 +1147,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "3504af59066b51d940d8649147cad83f8a84432b6961390bc58e37138f24568e",
           "screenshot": "artifacts/qemu/comic_spider-bios-1920x1080.png",
-          "sha256": "c533e64eedf6a19a41b0955b65c39bf0563921672f3af377c5e7bf13ec701269",
-          "configSha256": "51b13f50b4516e3d013cd50f116a60bbaa350e0afe14856c0dfad5c2b37020e9",
-          "selectedSha256": "9ea8175cc8934ab87d42c3bceb00b48fb814706cd6d53f296696114fc33907ae",
+          "sha256": "0b0ed609be4023df4426cfb6398e456ce5c7170b86c387d5c620131394b78209",
+          "selectedSha256": "1e715843c3dc4877ec6f24b7a19218421087d9b11cc208ec99798b8a66f13360",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         },
         {
@@ -1151,10 +1160,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "3504af59066b51d940d8649147cad83f8a84432b6961390bc58e37138f24568e",
           "screenshot": "artifacts/qemu/comic_spider-uefi-1920x1080.png",
-          "sha256": "450d672b677ec99731a54ae33049be2541a47011652137a1e0e8aa46495f749f",
-          "configSha256": "51b13f50b4516e3d013cd50f116a60bbaa350e0afe14856c0dfad5c2b37020e9",
-          "selectedSha256": "fdb9b9bb8d5fd44b3f0c63cd42af0b32f48c579211b4772d18814bbb194354c3",
+          "sha256": "3a78d69eee4efe4c505837cce0c8bdf79f761d5bf37b0afde38fd0dbfa5bac7f",
+          "selectedSha256": "eab3f62bd00194a3b20795138a00d929555f94731f05ce32a2d4caabfeb1c4b8",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         },
         {
@@ -1164,10 +1173,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "3504af59066b51d940d8649147cad83f8a84432b6961390bc58e37138f24568e",
           "screenshot": "artifacts/qemu/comic_spider-bios-1024x768.png",
-          "sha256": "5be1e79a1c6b57ae2ca2080dfbe8c03c76a6d1ed1048b5d532c57dbdf1538b11",
-          "configSha256": "51b13f50b4516e3d013cd50f116a60bbaa350e0afe14856c0dfad5c2b37020e9",
-          "selectedSha256": "2e2ad0068bdb782b74173d29b3e713183f68a109a9ecdb775f0f0e98094a1e5c",
+          "sha256": "d6295edbfb41762a902e0eb3d4094d2cc97a5c58f362aae0ba97e8869f6ad9e8",
+          "selectedSha256": "0cbaf0082b0fc68a77d4367c9b824657d2cce9d3738a2e26f172f244e2dd7a75",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         },
         {
@@ -1177,10 +1186,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "3504af59066b51d940d8649147cad83f8a84432b6961390bc58e37138f24568e",
           "screenshot": "artifacts/qemu/comic_spider-uefi-1024x768.png",
-          "sha256": "806f8bcd450534b7e190c5c845aea34422311167ae702b8e193630f166b704f8",
-          "configSha256": "51b13f50b4516e3d013cd50f116a60bbaa350e0afe14856c0dfad5c2b37020e9",
-          "selectedSha256": "8ef82f8f62c805ad7d6bab3cc613745bc3420ca81a40af5f843a55c097bfc0c5",
+          "sha256": "fb409536ef73217e500940e726ab68dcd65f2efe6f7cfbbb2550dd116141d483",
+          "selectedSha256": "2499770b921eb05b7bd56b7fd2bddd52a3e2002fc298f7a6b06970cff869b837",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         }
       ]
@@ -1229,10 +1238,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "4b0b64dcdc7894cd3dc0a58c733adb70f168e0a9b68a097c240173f5b1ef94db",
           "screenshot": "artifacts/qemu/bmw_gtr-bios-1920x1080.png",
-          "sha256": "4338bb18650043388503594815e4f40127f8177bf00129e2b87f52076a977d9b",
-          "configSha256": "4c0acc647571049ce375b366324578eb5e284af85febb6f65393ddff44fe1b16",
-          "selectedSha256": "bc8e162b2d1a3da050cd08633c0411dc1219060ebb35190bfd987822b29a0077",
+          "sha256": "ae8d7d01b7cc2cd6660dff01b62cf1644382edf81f03520622928b45c7959c3e",
+          "selectedSha256": "072deb78abe556cfd9b5099431e2c7af23c34f1cbc0a91d9109d459058e9b69d",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         },
         {
@@ -1242,10 +1251,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "4b0b64dcdc7894cd3dc0a58c733adb70f168e0a9b68a097c240173f5b1ef94db",
           "screenshot": "artifacts/qemu/bmw_gtr-uefi-1920x1080.png",
-          "sha256": "811801313835f252187670212e9849c8091311d57833a8fb3a78f6df84f2a6ef",
-          "configSha256": "4c0acc647571049ce375b366324578eb5e284af85febb6f65393ddff44fe1b16",
-          "selectedSha256": "6fb7ddda792b4a84acf1bda638503e1f4b750e8788da49f031938847f7e9424d",
+          "sha256": "9b2c4860b5768419603e699e6b5d43c05a0a85982b47a55b64b3d6b403461f5e",
+          "selectedSha256": "bf680390172188dc23364b33805319b37ca8751293cff2208819fd2bc80c84bc",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         },
         {
@@ -1255,10 +1264,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "4b0b64dcdc7894cd3dc0a58c733adb70f168e0a9b68a097c240173f5b1ef94db",
           "screenshot": "artifacts/qemu/bmw_gtr-bios-1024x768.png",
-          "sha256": "7b851045af9de28b930fa4f1e1f14830ea47e1acada61b8f04335addc41400ce",
-          "configSha256": "4c0acc647571049ce375b366324578eb5e284af85febb6f65393ddff44fe1b16",
-          "selectedSha256": "98e77892e4b0356e29dc8e34ee084859774d74ed7c21cf677e7e4c9c3e6e744a",
+          "sha256": "95f2037e7705f0958cd0e389b43184b7353b48b5b3ae6ce740f6a15e78130b12",
+          "selectedSha256": "d4136b2d2d0e49686b81727f7ab814bbf5db578a19f91fd203d09a983b6a0445",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         },
         {
@@ -1268,10 +1277,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "4b0b64dcdc7894cd3dc0a58c733adb70f168e0a9b68a097c240173f5b1ef94db",
           "screenshot": "artifacts/qemu/bmw_gtr-uefi-1024x768.png",
-          "sha256": "7fe8f9d30f5100a5f2e731c1c9cda7fd4049d8569a1bcb347969057bf5c276b3",
-          "configSha256": "4c0acc647571049ce375b366324578eb5e284af85febb6f65393ddff44fe1b16",
-          "selectedSha256": "c7605882be4841a997382184869e5e72417a2c3cbb63133c33afca2715326e61",
+          "sha256": "7e3ee7213a594aa83e13437bacac6f3ac41f9f62d69c24b8f97c4b9c037959e2",
+          "selectedSha256": "65a8680fdd3be4d1c5375d2413b71e62403959208e7d8a79397c93b3c3d22d04",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         }
       ]
@@ -1320,10 +1329,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "c3b02ec7ba7607ad1342777431f207e26531e4599fb225b8eb44074b67a89080",
           "screenshot": "artifacts/qemu/money-bios-1920x1080.png",
-          "sha256": "f52464ba741c517d774ca2c19532fdd1d1fc888c87a6865987a67420821a3ff6",
-          "configSha256": "1f7a0ddd88c87bebf0b6794c76e8d516ec1c5551843dc5831acccec6b05b91d1",
-          "selectedSha256": "28395f7aef14dcdaf4bee9d4f023d7568e4273734d4676ea37f10f9f3227f5c8",
+          "sha256": "8cc9dfd0eb4c39f8ef1b70981012a10d9fc3b4c2f4db611e7ebd2f8d96cdf372",
+          "selectedSha256": "93a7065a13bc04aee167ecfcc3f050aa24702d51bf36a02b177503d8fc9bd3f3",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         },
         {
@@ -1333,10 +1342,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "c3b02ec7ba7607ad1342777431f207e26531e4599fb225b8eb44074b67a89080",
           "screenshot": "artifacts/qemu/money-uefi-1920x1080.png",
-          "sha256": "c96c5865edf96546355beddbc284907207319d6dc6706f9f1ffc37838b045d84",
-          "configSha256": "1f7a0ddd88c87bebf0b6794c76e8d516ec1c5551843dc5831acccec6b05b91d1",
-          "selectedSha256": "534f4ef477905a6e918b0b68fa43ae46d6148d24866f973a46a1120f5fda20e7",
+          "sha256": "a361d6bf06ad9d76074f1df19377de2f56c12bbafd634bc4ddf663f4f04f1130",
+          "selectedSha256": "1f58892ceaae7e76f39ab34571e82912359a067b9042f886a7b5fb2ba7c21d22",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         },
         {
@@ -1346,10 +1355,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "c3b02ec7ba7607ad1342777431f207e26531e4599fb225b8eb44074b67a89080",
           "screenshot": "artifacts/qemu/money-bios-1024x768.png",
-          "sha256": "ec0237b9bd86f3b06773a20b8faaaeb9047b704a5fbb5bbb70c5f04589b4fddd",
-          "configSha256": "1f7a0ddd88c87bebf0b6794c76e8d516ec1c5551843dc5831acccec6b05b91d1",
-          "selectedSha256": "8105cb2237bc240e9a9ffa839053f3cee5776e8af716c3c24559ea9df28d93f0",
+          "sha256": "9e146b80eb86b83ff2199b9a038bb347f1beefd4fbaf5e0c6d022242ba08e165",
+          "selectedSha256": "f7dba8ea19711ca105f5746e555d3868507b790f74adb7d34142d831bf4118a2",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         },
         {
@@ -1359,10 +1368,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "c3b02ec7ba7607ad1342777431f207e26531e4599fb225b8eb44074b67a89080",
           "screenshot": "artifacts/qemu/money-uefi-1024x768.png",
-          "sha256": "02c3cdcfc76881de5403b115661c569bff8f811ef8ac37927fdfac13fc75b354",
-          "configSha256": "1f7a0ddd88c87bebf0b6794c76e8d516ec1c5551843dc5831acccec6b05b91d1",
-          "selectedSha256": "40518571a330ac456dc3729e5f216e6e92080ade7b004ee153a0ad4e11084877",
+          "sha256": "80936cc673c3e76359a7006b234d3de9806501072a4a3a8b225f5411de977ea0",
+          "selectedSha256": "62f98f80ae8e905eea22a92575efa10fd0473e1c14652c84bfd592d579525e79",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         }
       ]
@@ -1411,10 +1420,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "8e8a29f01fd04dc8594b92f57d17e3c61950aef357f59bf3d8b220be73a046eb",
           "screenshot": "artifacts/qemu/yorha-bios-1920x1080.png",
-          "sha256": "b20bc00253c00ed16bf4e3e6748046a6639c20c7ade9a4ada1051cc2ffbb3efe",
-          "configSha256": "ca24ae73faa9c4d716a6d2cbf78ad36194994d9d60fb9e10313ee504e7121acb",
-          "selectedSha256": "9498abfe74a178e0802d1d3b308002d9ade3407d530e47a360c99be384a782c0",
+          "sha256": "6576ed4048878e36b3f69ebd91305251f90b77d13a25bf5d6b985db3249439a6",
+          "selectedSha256": "428167212ea2c1a654b5a663f4dbf0ea58ebd1a571a8acb6e159fa3326250adb",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         },
         {
@@ -1424,10 +1433,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "8e8a29f01fd04dc8594b92f57d17e3c61950aef357f59bf3d8b220be73a046eb",
           "screenshot": "artifacts/qemu/yorha-uefi-1920x1080.png",
-          "sha256": "70dff681ddc30a017bcdcf59d40c568a2e3212d984ba71e959f10704f89c58a0",
-          "configSha256": "ca24ae73faa9c4d716a6d2cbf78ad36194994d9d60fb9e10313ee504e7121acb",
-          "selectedSha256": "24377f1e676f6dba3f68b1bcadba35ae9c3acc9168ec737500438d85598beb72",
+          "sha256": "834311a30402eaccc8111395350d8800e67504c4f65bf92a2aaca534e9c1f9a5",
+          "selectedSha256": "08085433d0e0f2d6679b24efac193e7cc699e495a819fb906dd0a2a8f29d2a20",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         },
         {
@@ -1437,10 +1446,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "8e8a29f01fd04dc8594b92f57d17e3c61950aef357f59bf3d8b220be73a046eb",
           "screenshot": "artifacts/qemu/yorha-bios-1024x768.png",
-          "sha256": "a489051e1d67162c378c4c0e401348f14914197a6f4be068e56f4d1a083f4f3b",
-          "configSha256": "ca24ae73faa9c4d716a6d2cbf78ad36194994d9d60fb9e10313ee504e7121acb",
-          "selectedSha256": "76ba2d875ceacfa9b59080ad2623159b3470c4d93c06cfdb41f2d51bcaebb75f",
+          "sha256": "c8542500e07dbe699137ebe7a89df7de2f5b66e30b413536e344a68c89758c02",
+          "selectedSha256": "87552b0aced6fe309033ddc8cbc3004ff776ae80daabad1c399a6a1bb0bf2fca",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         },
         {
@@ -1450,10 +1459,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "8e8a29f01fd04dc8594b92f57d17e3c61950aef357f59bf3d8b220be73a046eb",
           "screenshot": "artifacts/qemu/yorha-uefi-1024x768.png",
-          "sha256": "14c911ca01b7c93a36782c6fd49fbde40801cb29269b1f10be8b792b02ba9023",
-          "configSha256": "ca24ae73faa9c4d716a6d2cbf78ad36194994d9d60fb9e10313ee504e7121acb",
-          "selectedSha256": "3d8252f463422bc389e982aa6b40d15a5ca6236093d67e0f213cab75bc0f4917",
+          "sha256": "1d4874a2353606fd3e465ca36c100a776f875db0af0661f71744266d5cc2e5ba",
+          "selectedSha256": "9ff15d2dc04a8b00f5fe5c41461b503278b233c057a2061954a209c741cef628",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         }
       ]
@@ -1502,10 +1511,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "809be267d01684ae20bbd4cd8a0fd2e49e7de1599453087ba5de17dc412269ad",
           "screenshot": "artifacts/qemu/batman_signal-bios-1920x1080.png",
-          "sha256": "9709386cb7d9c7b30b35bdfb4ff402f17a0b665bbad75d65979bf4af70a669f7",
-          "configSha256": "abec3b4237da63b99e4dfac9419aaddfa99f3ad2de0c9487de787590c6531ec2",
-          "selectedSha256": "b8ef22fc4419a8e0f604989ec2ea2a1ee9ad62ac68e27a1c64c6e021a1294472",
+          "sha256": "92e3621c71451e0a1601572c8a5ab5bf0efe1e4fcbda3197695f5285df9fce57",
+          "selectedSha256": "2dba1247bae81c4c428c41befdd1bd1fb0ada798efbe5990e28d7dba05dc69f1",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         },
         {
@@ -1515,10 +1524,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "809be267d01684ae20bbd4cd8a0fd2e49e7de1599453087ba5de17dc412269ad",
           "screenshot": "artifacts/qemu/batman_signal-uefi-1920x1080.png",
-          "sha256": "8ec08214cc14018ee6e737f0479f30119e5223a46a977aa138029355b234a355",
-          "configSha256": "abec3b4237da63b99e4dfac9419aaddfa99f3ad2de0c9487de787590c6531ec2",
-          "selectedSha256": "24b4ba884bb44ae4241ddb854cd080770b3689f433f24b4200d9b2e1b7fc71fd",
+          "sha256": "8553d3c085c17beff1a114da62434c84b4766cb3c3834546b4b3f89ebc428dda",
+          "selectedSha256": "fb689da7351cf4f1b8d339e16dc5e3e4a5e6a3c5ff9195543101b754b68f2136",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         },
         {
@@ -1528,10 +1537,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "809be267d01684ae20bbd4cd8a0fd2e49e7de1599453087ba5de17dc412269ad",
           "screenshot": "artifacts/qemu/batman_signal-bios-1024x768.png",
-          "sha256": "f2edf3e145e737896c7de733bd7608e6e1f36af4a38d6ad5e404bc23803de606",
-          "configSha256": "abec3b4237da63b99e4dfac9419aaddfa99f3ad2de0c9487de787590c6531ec2",
-          "selectedSha256": "86e49ccf01373a8a856264fb45828baf7ec46743a46e3a798e7d3c67b4f6b795",
+          "sha256": "7bc138949aba022ebf3eb113053289e0d2be9fd7f077feda478609d8f178c90e",
+          "selectedSha256": "4c343e2a3486d380d5ff524d463c48809d6b5c4443c4e56ab678da713c1d78fc",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         },
         {
@@ -1541,10 +1550,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "809be267d01684ae20bbd4cd8a0fd2e49e7de1599453087ba5de17dc412269ad",
           "screenshot": "artifacts/qemu/batman_signal-uefi-1024x768.png",
-          "sha256": "6c6fe3e88fa4d8f8ab554de797c1b763b950d49279c1d632b3824cce37e575e0",
-          "configSha256": "abec3b4237da63b99e4dfac9419aaddfa99f3ad2de0c9487de787590c6531ec2",
-          "selectedSha256": "aa2bb19f98ce6651f098f3554800cd3a1b628fde656679b92196184ec47d0c06",
+          "sha256": "65fe7e0ead6d0ef25cbef4d496838f008fe365f5c800090c7c26fb834a657513",
+          "selectedSha256": "bf921d27c7c5a041255884935eab99633f10327f44e3c9c87d606b8f2799362d",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         }
       ]
@@ -1593,10 +1602,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "72ac1a7bcd897bca3364bce64f7a27769e97b1099213d32cb89e31ec722b551f",
           "screenshot": "artifacts/qemu/whisky-bios-1920x1080.png",
-          "sha256": "3c0967764db2ee2f989a9c3c2f45e66a8386919443bc622868e0c07ce87c78a0",
-          "configSha256": "83f66ed5fa7c1587ca03cef29800f10e3c3c982dcf9663edb318d56daeaa0050",
-          "selectedSha256": "ec7ca53dd4a9ccd4c29a5865876398aaf30a63f5fc7bad36a4c74d6bbfc7d116",
+          "sha256": "d0e4e5b9abc24ef4100912b5c589153149255181aae100b84471ee24c263bd8a",
+          "selectedSha256": "38fa4421594b7e4b9d9205195e30db51456314424ec699efddfa82efd5ee58de",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         },
         {
@@ -1606,10 +1615,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "72ac1a7bcd897bca3364bce64f7a27769e97b1099213d32cb89e31ec722b551f",
           "screenshot": "artifacts/qemu/whisky-uefi-1920x1080.png",
-          "sha256": "d2595fa55b519907ef290e4d07fe7d7087648b719d216f0dab43f6bc35565543",
-          "configSha256": "83f66ed5fa7c1587ca03cef29800f10e3c3c982dcf9663edb318d56daeaa0050",
-          "selectedSha256": "8102aaf25a081e8c709d92d678b7007772543faa4536b68f53af4b00d53c6769",
+          "sha256": "8e9f6c7e861d866b496bae7f8c39ef83f5cd5e2d812b683ab44f3e3538865251",
+          "selectedSha256": "638a74bdb037f98741343848b2f08153989ea5dbf2025b4c74865fdbcc6010c3",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         },
         {
@@ -1619,10 +1628,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "72ac1a7bcd897bca3364bce64f7a27769e97b1099213d32cb89e31ec722b551f",
           "screenshot": "artifacts/qemu/whisky-bios-1024x768.png",
-          "sha256": "363f4827af8bedcbd6ed00dbb6d8fc50250cde43cdf3fdeea0f9f03e62a8c435",
-          "configSha256": "83f66ed5fa7c1587ca03cef29800f10e3c3c982dcf9663edb318d56daeaa0050",
-          "selectedSha256": "56b681ac609d80cec460bf4b33f4688d6e30b2b5d1a252c9bfbb5c2a7d38558a",
+          "sha256": "4d46de348557e06f18ce34296b844c7b07b635d389498e57f50db703dd95f3b8",
+          "selectedSha256": "e0857aa5540d28d15bf9fd3dfe45be05868eb537a2abb6a900383df4be23c5da",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         },
         {
@@ -1632,10 +1641,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "72ac1a7bcd897bca3364bce64f7a27769e97b1099213d32cb89e31ec722b551f",
           "screenshot": "artifacts/qemu/whisky-uefi-1024x768.png",
-          "sha256": "b1c538f644831b89d28f2528b6b8ee1c1faa5190b56e0f2d84126b0d0e12dfd3",
-          "configSha256": "83f66ed5fa7c1587ca03cef29800f10e3c3c982dcf9663edb318d56daeaa0050",
-          "selectedSha256": "b4f45a05081be67bb6438e50a70ef5e7498a18a20712ac47bbb2269182287d8f",
+          "sha256": "af38e26bba35c7d1e00f670c22543689858adc0669cf592ece4076d4e30d8274",
+          "selectedSha256": "22edd7349d5a1f32320f1f28c422cca25688de7b002a331c54ae67eb412d8fb0",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         }
       ]
@@ -1684,10 +1693,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "c0589ebd80aed49c9c52a49fa623006aa577b49357d9e11ae6985af5116b7f57",
           "screenshot": "artifacts/qemu/batman_city-bios-1920x1080.png",
-          "sha256": "7a248f9c2b47c82cddf90016ec37701c7fd1ba1ef4e91194a68f907ef1758236",
-          "configSha256": "397bdf6f3cfef8f1b11c52bed8aab888d1d55b2d7b2e617134e2ba9e8a83d9dc",
-          "selectedSha256": "81e3823c49fd55111edd09714b1c0d8b78b0bbd33a4a9f99b149f31e8da1412e",
+          "sha256": "666c9c0cd24a4d8703b59ed6f68d80f3c0593d7daff94f126e5dad577f0d7fe6",
+          "selectedSha256": "c050c6f8153001768c8ab1cad38f43cfd537b93316dfefca85c351dc8003a74a",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         },
         {
@@ -1697,10 +1706,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "c0589ebd80aed49c9c52a49fa623006aa577b49357d9e11ae6985af5116b7f57",
           "screenshot": "artifacts/qemu/batman_city-uefi-1920x1080.png",
-          "sha256": "261a6cf87f94a950d91bbd7eb274cb5703fb5b39bc666e8aed52f6fbc8bbbf5a",
-          "configSha256": "397bdf6f3cfef8f1b11c52bed8aab888d1d55b2d7b2e617134e2ba9e8a83d9dc",
-          "selectedSha256": "13d76e715099eeeef16c0ba677fc26dd95137313bb3ede4cd0699f9b817eaef5",
+          "sha256": "a7d066e524b6a78abce6dd7c776b71e19b0f46051f287f011c1070cd9cca4f60",
+          "selectedSha256": "56550916d6dbd0e9fd7c16ae2f7e996b39caf910de92d8a2523d8b74ca61bf6e",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         },
         {
@@ -1710,10 +1719,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "c0589ebd80aed49c9c52a49fa623006aa577b49357d9e11ae6985af5116b7f57",
           "screenshot": "artifacts/qemu/batman_city-bios-1024x768.png",
-          "sha256": "3b64df9b0252d5712dde9137e2ea253822a81ffca3811dc0e1bbf94b008ccc46",
-          "configSha256": "397bdf6f3cfef8f1b11c52bed8aab888d1d55b2d7b2e617134e2ba9e8a83d9dc",
-          "selectedSha256": "670f367fd9e5b0a223d711212afb9b2490aa50d19a67193c4fae2c6562515241",
+          "sha256": "e397a8679ad02c4c3eb5a2b9fb1879695549612a52983c207549409a0a7e7920",
+          "selectedSha256": "85eb8a6e43b448a195f3de8a8b684d3a21994f655bf06772fea60bcfff92ec52",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         },
         {
@@ -1723,10 +1732,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "c0589ebd80aed49c9c52a49fa623006aa577b49357d9e11ae6985af5116b7f57",
           "screenshot": "artifacts/qemu/batman_city-uefi-1024x768.png",
-          "sha256": "970901c41ab6e8272e4bfcbf6d305d8e01285f2947a4dd65f6c4e06de6977a3b",
-          "configSha256": "397bdf6f3cfef8f1b11c52bed8aab888d1d55b2d7b2e617134e2ba9e8a83d9dc",
-          "selectedSha256": "9e47c5905c8bdba97eb3cb550881fa611e5da7914ba45eb17ccd5890f8644203",
+          "sha256": "e1f9f15d7c6b47a8277edcc7657626423c1a29ecc8bfcba296710ed4b4b2cf4f",
+          "selectedSha256": "d7eed10b8ed72ce7e1a33d5db04aead509b1972cb49ab92ebcfb921b9fb6ff4b",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         }
       ]
@@ -1775,10 +1784,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "15a0a61498a47ce5de1e0e62cdceb6ce51c08a376ae570cd58c68bad794c0cff",
           "screenshot": "artifacts/qemu/thugs-bios-1920x1080.png",
-          "sha256": "35968778f64bce857fa0bf0b887a0c00ef070180250f6e3cc5e1a4239e49ee2a",
-          "configSha256": "00e645beea36e5af54ba2090a5191bd8a00628750cb9583c252a06caad635077",
-          "selectedSha256": "e9911e5767676ccbdac675f893ee8ea1b791e340314e05956f285f91ba4071ff",
+          "sha256": "0d7c08184732a1e773bb43fe3d1e7779c8d5a4363dcefcc73fd3fb48c53a3d18",
+          "selectedSha256": "4a84aa76b19bc6463ad5ffed725626fdfa916ef07faabeae72c6dba04fd2b6c9",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         },
         {
@@ -1788,10 +1797,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "15a0a61498a47ce5de1e0e62cdceb6ce51c08a376ae570cd58c68bad794c0cff",
           "screenshot": "artifacts/qemu/thugs-uefi-1920x1080.png",
-          "sha256": "f08c5e7dcac93d35f4e63e14d4d9073eb67568eb50087c0a611c3a7ee081dbe1",
-          "configSha256": "00e645beea36e5af54ba2090a5191bd8a00628750cb9583c252a06caad635077",
-          "selectedSha256": "2de3337d48f532bd30557a31166233d16c42712d010083ef1f6a87f40b630f66",
+          "sha256": "303c288e4770516c8613e66d9ec8d775a13b39f8906db4bd7b53e3e791ab450b",
+          "selectedSha256": "6be3b149dc0e6e9a1533299c6684ecfbab576d5b5bfd64883a932392540db597",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         },
         {
@@ -1801,10 +1810,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "15a0a61498a47ce5de1e0e62cdceb6ce51c08a376ae570cd58c68bad794c0cff",
           "screenshot": "artifacts/qemu/thugs-bios-1024x768.png",
-          "sha256": "d5a67ef08feaba5392e0ac97c36bc89488834e87c9b6652cd7dfaf901c45b973",
-          "configSha256": "00e645beea36e5af54ba2090a5191bd8a00628750cb9583c252a06caad635077",
-          "selectedSha256": "26147f1795966983c1b1a8bb120ad4052b5f68484459ca2ec811c2678a7651fd",
+          "sha256": "bf53413a73503d3445111cd12cc7e8de2413747ce19e1b2b81c1f13e0a662a81",
+          "selectedSha256": "b8749e53c203157193a67ed7d8a128d11fd76956f05e1e283fcf5d790f784e7d",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         },
         {
@@ -1814,566 +1823,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "15a0a61498a47ce5de1e0e62cdceb6ce51c08a376ae570cd58c68bad794c0cff",
           "screenshot": "artifacts/qemu/thugs-uefi-1024x768.png",
-          "sha256": "4abe17f0a62b581c54a9c69b47c32ccbc2eed25393e12182925360d8913e36e9",
-          "configSha256": "00e645beea36e5af54ba2090a5191bd8a00628750cb9583c252a06caad635077",
-          "selectedSha256": "58801223a260e0e7e4060b256543b46d928be7effe7a48a4b19cd9ea09e0b1ca",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
-        }
-      ]
-    }
-  },
-  {
-    "slug": "brutalist",
-    "title": "Brutalist",
-    "tagline": "A cream canvas with bold typographic artwork.",
-    "tags": [
-      "brutalist",
-      "editorial",
-      "light",
-      "minimal"
-    ],
-    "layoutLabel": "Native centered terminal",
-    "background": "themes/brutalist/background.png",
-    "backgroundSha256": "c9866435fb06c1dc89dd554ddd1158513c230d9f5a3a731f014c54ea0bcc3ab2",
-    "menu": {
-      "entries": [
-        "Arch Linux",
-        "Advanced options",
-        "Ubuntu 24.04 LTS",
-        "Windows Boot Manager",
-        "UEFI Firmware"
-      ],
-      "selected": 0
-    },
-    "attribution": {
-      "artwork": {
-        "author": "KADHIRAVANEG",
-        "status": "owner-confirmed",
-        "date": "2026-12-05",
-        "license": "Owner permission; no separate standard artwork license specified."
-      },
-      "font": {
-        "family": "Limine built-in 8x16",
-        "notice": "themes/brutalist/LIMINE-LICENSE"
-      }
-    },
-    "testing": {
-      "runs": [
-        {
-          "slug": "brutalist",
-          "firmware": "bios",
-          "resolution": "1920x1080",
-          "entries": 5,
-          "status": "captured",
-          "visualReview": false,
-          "screenshot": "artifacts/qemu/brutalist-bios-1920x1080.png",
-          "sha256": "6db3975c27bbb2b2522d4500bfdfd8d3b561d48e901b827897faff360aa0f65f",
-          "configSha256": "74af64b1eb3e12460049289501e217874aeb38cb377cadc056c1ec14ae751e4a",
-          "selectedSha256": "27b54cb39d55b25e5e9c374d31ba91b68b7e679304170d9ad3715d6b12f41af8",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
-        },
-        {
-          "slug": "brutalist",
-          "firmware": "uefi",
-          "resolution": "1920x1080",
-          "entries": 5,
-          "status": "captured",
-          "visualReview": false,
-          "screenshot": "artifacts/qemu/brutalist-uefi-1920x1080.png",
-          "sha256": "e6dd2fd2a012e5467a1b949fea5dfec66448e6f35e8a7be0248e93d517bdf3e4",
-          "configSha256": "74af64b1eb3e12460049289501e217874aeb38cb377cadc056c1ec14ae751e4a",
-          "selectedSha256": "0c03352aa00926344d9a23cde25ee559870df58a84ce4e1d05b067ecc7c9f926",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
-        },
-        {
-          "slug": "brutalist",
-          "firmware": "bios",
-          "resolution": "1024x768",
-          "entries": 5,
-          "status": "captured",
-          "visualReview": false,
-          "screenshot": "artifacts/qemu/brutalist-bios-1024x768.png",
-          "sha256": "21d76b8f3c3d9a47a0903e584a9f814d0b79475b485e5ddda41e09eacf4f6ea4",
-          "configSha256": "74af64b1eb3e12460049289501e217874aeb38cb377cadc056c1ec14ae751e4a",
-          "selectedSha256": "ad2d345c32abcd936daae6fde0dcb5858c9b3298b1b4ff7045d02aeb5550ce2c",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
-        },
-        {
-          "slug": "brutalist",
-          "firmware": "uefi",
-          "resolution": "1024x768",
-          "entries": 5,
-          "status": "captured",
-          "visualReview": false,
-          "screenshot": "artifacts/qemu/brutalist-uefi-1024x768.png",
-          "sha256": "f3ee428fccc0bf6c96a52cfc5b2d370f8c92fe4b0156f17ee0ecd0a33b3bcdb1",
-          "configSha256": "74af64b1eb3e12460049289501e217874aeb38cb377cadc056c1ec14ae751e4a",
-          "selectedSha256": "8c3b422803b6b9b853024713492af048ae23c4ed8255d271ad79ab11bf53dfdf",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
-        }
-      ]
-    }
-  },
-  {
-    "slug": "wiz",
-    "title": "Wiz",
-    "tagline": "Bright clouds and a coffee-sipping wizard.",
-    "tags": [
-      "wiz",
-      "cloud",
-      "light",
-      "minimal"
-    ],
-    "layoutLabel": "Native centered terminal",
-    "background": "themes/wiz/background.png",
-    "backgroundSha256": "1448476e965400ede9513a7bf43e0af28bd144797a13907ccd73ee5a6b429d70",
-    "menu": {
-      "entries": [
-        "Arch Linux",
-        "Advanced options",
-        "Ubuntu 24.04 LTS",
-        "Windows Boot Manager",
-        "UEFI Firmware"
-      ],
-      "selected": 0
-    },
-    "attribution": {
-      "artwork": {
-        "author": "KADHIRAVANEG",
-        "status": "owner-confirmed",
-        "date": "2026-12-05",
-        "license": "Owner permission; no separate standard artwork license specified."
-      },
-      "font": {
-        "family": "Limine built-in 8x16",
-        "notice": "themes/wiz/LIMINE-LICENSE"
-      }
-    },
-    "testing": {
-      "runs": [
-        {
-          "slug": "wiz",
-          "firmware": "bios",
-          "resolution": "1920x1080",
-          "entries": 5,
-          "status": "captured",
-          "visualReview": false,
-          "screenshot": "artifacts/qemu/wiz-bios-1920x1080.png",
-          "sha256": "db3e4f6d8cd7c53c080a62ede527e5c31f51a895d44e6183d19892e78c82b13d",
-          "configSha256": "3ddddd2f31c1a6d4ab4c442404710abacfa0d7df2c69d4defa3175204af52851",
-          "selectedSha256": "10dff87bd622c58a4a4e26e5f26aa25ca71d15b93bd1f85283a723843a148abf",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
-        },
-        {
-          "slug": "wiz",
-          "firmware": "uefi",
-          "resolution": "1920x1080",
-          "entries": 5,
-          "status": "captured",
-          "visualReview": false,
-          "screenshot": "artifacts/qemu/wiz-uefi-1920x1080.png",
-          "sha256": "ef0a2f205db5e3a4c23e66c10d34197b63d43069228f58f14c3f7fd6398cbd54",
-          "configSha256": "3ddddd2f31c1a6d4ab4c442404710abacfa0d7df2c69d4defa3175204af52851",
-          "selectedSha256": "7724a02b66ef5baee3f9892c3d98ec5179f617705be0bc2ea272b1ababf07623",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
-        },
-        {
-          "slug": "wiz",
-          "firmware": "bios",
-          "resolution": "1024x768",
-          "entries": 5,
-          "status": "captured",
-          "visualReview": false,
-          "screenshot": "artifacts/qemu/wiz-bios-1024x768.png",
-          "sha256": "0c04277936707002a507c3adde3fdfc9d66b59028eb6fd1516abdc9b743c4e9c",
-          "configSha256": "3ddddd2f31c1a6d4ab4c442404710abacfa0d7df2c69d4defa3175204af52851",
-          "selectedSha256": "743d19ed1e0622745384d1e583c62e80cbd2904e763b6f6e2242ba63e45e56aa",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
-        },
-        {
-          "slug": "wiz",
-          "firmware": "uefi",
-          "resolution": "1024x768",
-          "entries": 5,
-          "status": "captured",
-          "visualReview": false,
-          "screenshot": "artifacts/qemu/wiz-uefi-1024x768.png",
-          "sha256": "59986d151974794841f365cc25d69b5fe1b4dee4ff4a76e86cc5ccd92706e838",
-          "configSha256": "3ddddd2f31c1a6d4ab4c442404710abacfa0d7df2c69d4defa3175204af52851",
-          "selectedSha256": "fa7def17b18d6ff42b3f024b64a0a2b67f6b406b1b889f35eaf4d99a56312af6",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
-        }
-      ]
-    }
-  },
-  {
-    "slug": "epaper",
-    "title": "E-Paper",
-    "tagline": "Paper and architectural line artwork.",
-    "tags": [
-      "epaper",
-      "eink",
-      "monochrome",
-      "light",
-      "minimal"
-    ],
-    "layoutLabel": "Native centered terminal",
-    "background": "themes/epaper/background.png",
-    "backgroundSha256": "8aae50340c00e9b6249b2352e924de9b5fd6f979eb4870ceef07e81817eed86c",
-    "menu": {
-      "entries": [
-        "Arch Linux",
-        "Advanced options",
-        "Ubuntu 24.04 LTS",
-        "Windows Boot Manager",
-        "UEFI Firmware"
-      ],
-      "selected": 0
-    },
-    "attribution": {
-      "artwork": {
-        "author": "KADHIRAVANEG",
-        "status": "owner-confirmed",
-        "date": "2026-12-05",
-        "license": "Owner permission; no separate standard artwork license specified."
-      },
-      "font": {
-        "family": "Limine built-in 8x16",
-        "notice": "themes/epaper/LIMINE-LICENSE"
-      }
-    },
-    "testing": {
-      "runs": [
-        {
-          "slug": "epaper",
-          "firmware": "bios",
-          "resolution": "1920x1080",
-          "entries": 5,
-          "status": "captured",
-          "visualReview": false,
-          "screenshot": "artifacts/qemu/epaper-bios-1920x1080.png",
-          "sha256": "321ce070976caf9aa1f6a80451ae01105237f4fa2bb306002d5d3bf24f392095",
-          "configSha256": "f3c1d60321f3fdd0782d7800f731ad3a07d8a73eb482d93ca1cf6ed7467de58a",
-          "selectedSha256": "179f9ce52c3df1edc2b6c10dfca61ba5942a775b16723f520e84e5834507c2fe",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
-        },
-        {
-          "slug": "epaper",
-          "firmware": "uefi",
-          "resolution": "1920x1080",
-          "entries": 5,
-          "status": "captured",
-          "visualReview": false,
-          "screenshot": "artifacts/qemu/epaper-uefi-1920x1080.png",
-          "sha256": "b614ae259429b6c3d8da52be26fa3a9ed9612b559fd3b9877ceb6a1cf8026ff6",
-          "configSha256": "f3c1d60321f3fdd0782d7800f731ad3a07d8a73eb482d93ca1cf6ed7467de58a",
-          "selectedSha256": "77dcadd28a89261ede07ccad36a183627c3016cff5c8948c75267b079d20852a",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
-        },
-        {
-          "slug": "epaper",
-          "firmware": "bios",
-          "resolution": "1024x768",
-          "entries": 5,
-          "status": "captured",
-          "visualReview": false,
-          "screenshot": "artifacts/qemu/epaper-bios-1024x768.png",
-          "sha256": "386c4cf0ccbd67c10ae5bab1c5aff24a9d03777f84f4afe9cebebbd4176669ee",
-          "configSha256": "f3c1d60321f3fdd0782d7800f731ad3a07d8a73eb482d93ca1cf6ed7467de58a",
-          "selectedSha256": "9fd06161287d04c132b9157bac2ec8ee8b8e7dc40af7334916dd59b34b45db8f",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
-        },
-        {
-          "slug": "epaper",
-          "firmware": "uefi",
-          "resolution": "1024x768",
-          "entries": 5,
-          "status": "captured",
-          "visualReview": false,
-          "screenshot": "artifacts/qemu/epaper-uefi-1024x768.png",
-          "sha256": "b65724ded1b4a0d3f90ba731c6b95215021df869025c1d71beb928ae6de2392b",
-          "configSha256": "f3c1d60321f3fdd0782d7800f731ad3a07d8a73eb482d93ca1cf6ed7467de58a",
-          "selectedSha256": "db41ce70a7742570bb4fae31b880fb88b586fcf50a8ee648ce2a9dbc22acb809",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
-        }
-      ]
-    }
-  },
-  {
-    "slug": "blocks",
-    "title": "Blocks",
-    "tagline": "Coordinate pixel grid and geometric blocks.",
-    "tags": [
-      "blocks",
-      "pixel",
-      "grid",
-      "dark",
-      "minimal"
-    ],
-    "layoutLabel": "Native centered terminal",
-    "background": "themes/blocks/background.png",
-    "backgroundSha256": "62cad869c1444ea4f6a02d6216b788c3a18f619f2ba500d7807feec863543aed",
-    "menu": {
-      "entries": [
-        "Arch Linux",
-        "Advanced options",
-        "Ubuntu 24.04 LTS",
-        "Windows Boot Manager",
-        "UEFI Firmware"
-      ],
-      "selected": 0
-    },
-    "attribution": {
-      "artwork": {
-        "author": "KADHIRAVANEG",
-        "status": "owner-confirmed",
-        "date": "2026-12-05",
-        "license": "Owner permission; no separate standard artwork license specified."
-      },
-      "font": {
-        "family": "Limine built-in 8x16",
-        "notice": "themes/blocks/LIMINE-LICENSE"
-      }
-    },
-    "testing": {
-      "runs": [
-        {
-          "slug": "blocks",
-          "firmware": "bios",
-          "resolution": "1920x1080",
-          "entries": 5,
-          "status": "captured",
-          "visualReview": false,
-          "screenshot": "artifacts/qemu/blocks-bios-1920x1080.png",
-          "sha256": "75a38cbcb375674e6d0202f82fddb0c492373d34c61bbe315e462cce9d8f2c67",
-          "configSha256": "d9c0447f805b6f55f8a9f1b691f4634d1095cb3ffb220cfdb20b0497a81bac16",
-          "selectedSha256": "183623db2609d006768ab64250d5149933bb7a5212968ecb53fdb52bd1970465",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
-        },
-        {
-          "slug": "blocks",
-          "firmware": "uefi",
-          "resolution": "1920x1080",
-          "entries": 5,
-          "status": "captured",
-          "visualReview": false,
-          "screenshot": "artifacts/qemu/blocks-uefi-1920x1080.png",
-          "sha256": "c1e6dfa7b43838b82c9433b53097572ab08d6ea3ad291445c75f0b874b66f2b0",
-          "configSha256": "d9c0447f805b6f55f8a9f1b691f4634d1095cb3ffb220cfdb20b0497a81bac16",
-          "selectedSha256": "740e8cb1c4a7b6ba02fe2de107697959f8e62b1f6fbcdc829f78bdeb6da0ff5a",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
-        },
-        {
-          "slug": "blocks",
-          "firmware": "bios",
-          "resolution": "1024x768",
-          "entries": 5,
-          "status": "captured",
-          "visualReview": false,
-          "screenshot": "artifacts/qemu/blocks-bios-1024x768.png",
-          "sha256": "8efd3d4a94fcb67f555dc2c91e6ab256b2082a3476bcead34de3dc6010c90756",
-          "configSha256": "d9c0447f805b6f55f8a9f1b691f4634d1095cb3ffb220cfdb20b0497a81bac16",
-          "selectedSha256": "a0bd15f58ccf7c0c4676960411050fdd3424e04b0aaa75a6b3e65da8ff8b6955",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
-        },
-        {
-          "slug": "blocks",
-          "firmware": "uefi",
-          "resolution": "1024x768",
-          "entries": 5,
-          "status": "captured",
-          "visualReview": false,
-          "screenshot": "artifacts/qemu/blocks-uefi-1024x768.png",
-          "sha256": "fa0773a644d044fcfa1368f8e4873eb995c44a48f022ebdb6e62e6a059663c55",
-          "configSha256": "d9c0447f805b6f55f8a9f1b691f4634d1095cb3ffb220cfdb20b0497a81bac16",
-          "selectedSha256": "1113b643c75017b7b0bb8e2249a0a1fe3ca92cd609eab8dd730a0ba2a529bc38",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
-        }
-      ]
-    }
-  },
-  {
-    "slug": "win95",
-    "title": "Win95",
-    "tagline": "Classic desktop artwork in teal and gray.",
-    "tags": [
-      "win95",
-      "retro",
-      "desktop",
-      "bevel",
-      "teal"
-    ],
-    "layoutLabel": "Native centered terminal",
-    "background": "themes/win95/background.png",
-    "backgroundSha256": "6ba22385be3b3490710dc32a3ddc5d63c0b5af85e66dd0d47da0c9d2fd411296",
-    "menu": {
-      "entries": [
-        "Arch Linux",
-        "Advanced options",
-        "Ubuntu 24.04 LTS",
-        "Windows Boot Manager",
-        "UEFI Firmware"
-      ],
-      "selected": 0
-    },
-    "attribution": {
-      "artwork": {
-        "author": "KADHIRAVANEG",
-        "status": "owner-confirmed",
-        "date": "2026-12-05",
-        "license": "Owner permission; no separate standard artwork license specified."
-      },
-      "font": {
-        "family": "Limine built-in 8x16",
-        "notice": "themes/win95/LIMINE-LICENSE"
-      }
-    },
-    "testing": {
-      "runs": [
-        {
-          "slug": "win95",
-          "firmware": "bios",
-          "resolution": "1920x1080",
-          "entries": 5,
-          "status": "captured",
-          "visualReview": false,
-          "screenshot": "artifacts/qemu/win95-bios-1920x1080.png",
-          "sha256": "7aced545ddcf01ab2a05d412c19aa170cb5ad35a95cdc6ca2a9f5997834b2805",
-          "configSha256": "4583bb521cce99bb05cc11bf377d17c19d7e91856676faef7606ff9793a54565",
-          "selectedSha256": "40e082a45029cd7b49cd179c87b853b446d321e1dfc0f2208a5982c1d2763bee",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
-        },
-        {
-          "slug": "win95",
-          "firmware": "uefi",
-          "resolution": "1920x1080",
-          "entries": 5,
-          "status": "captured",
-          "visualReview": false,
-          "screenshot": "artifacts/qemu/win95-uefi-1920x1080.png",
-          "sha256": "63a86479ca62fd3f3469513e512c3ea98852432e588561e601fba5dea731b79e",
-          "configSha256": "4583bb521cce99bb05cc11bf377d17c19d7e91856676faef7606ff9793a54565",
-          "selectedSha256": "23c6cb5d5d8b26831f7ebb85436d0c5afbb3d9e9c0e6656eb58e37d471bc011e",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
-        },
-        {
-          "slug": "win95",
-          "firmware": "bios",
-          "resolution": "1024x768",
-          "entries": 5,
-          "status": "captured",
-          "visualReview": false,
-          "screenshot": "artifacts/qemu/win95-bios-1024x768.png",
-          "sha256": "a01d72fc662d9aab642fa8bf7b8c665fb44e7d2cc6daa10970e957769d29f75a",
-          "configSha256": "4583bb521cce99bb05cc11bf377d17c19d7e91856676faef7606ff9793a54565",
-          "selectedSha256": "fe71a8793928d87cc8b225a0788319f2f2c4f1297e6a9d3e0af23b986c6e7d0a",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
-        },
-        {
-          "slug": "win95",
-          "firmware": "uefi",
-          "resolution": "1024x768",
-          "entries": 5,
-          "status": "captured",
-          "visualReview": false,
-          "screenshot": "artifacts/qemu/win95-uefi-1024x768.png",
-          "sha256": "6f6d1ac00c94392c2f43e197de5f41b83a3352472f9d1cb04f06374364da08cc",
-          "configSha256": "4583bb521cce99bb05cc11bf377d17c19d7e91856676faef7606ff9793a54565",
-          "selectedSha256": "49c3251291071dcf6c9bfb7fa62714fbfe7ce2bf976758a4814a92179e89ee09",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
-        }
-      ]
-    }
-  },
-  {
-    "slug": "cassette",
-    "title": "Cassette",
-    "tagline": "A cassette illustration with warm analog tones.",
-    "tags": [
-      "cassette",
-      "retro",
-      "analog",
-      "audio",
-      "tape"
-    ],
-    "layoutLabel": "Native centered terminal",
-    "background": "themes/cassette/background.png",
-    "backgroundSha256": "f4338a83e9dedf815ba25478042012b671f5bbcd2b223bbbb0f4da957eaef0de",
-    "menu": {
-      "entries": [
-        "Arch Linux",
-        "Advanced options",
-        "Ubuntu 24.04 LTS",
-        "Windows Boot Manager",
-        "UEFI Firmware"
-      ],
-      "selected": 0
-    },
-    "attribution": {
-      "artwork": {
-        "author": "KADHIRAVANEG",
-        "status": "owner-confirmed",
-        "date": "2026-12-05",
-        "license": "Owner permission; no separate standard artwork license specified."
-      },
-      "font": {
-        "family": "Limine built-in 8x16",
-        "notice": "themes/cassette/LIMINE-LICENSE"
-      }
-    },
-    "testing": {
-      "runs": [
-        {
-          "slug": "cassette",
-          "firmware": "bios",
-          "resolution": "1920x1080",
-          "entries": 5,
-          "status": "captured",
-          "visualReview": false,
-          "screenshot": "artifacts/qemu/cassette-bios-1920x1080.png",
-          "sha256": "9367bca6f408d64154f2795e7c5cffd656a52d65b25b7e76af48d8492d84f2a8",
-          "configSha256": "b3dbd53ec26abca6ab49ff84f456195329af2e66683a75ceff58e481733997f6",
-          "selectedSha256": "8ec7fedb446443f2035cd18513e44e0fc39865edfe5b6c9e3e52fefe7997d701",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
-        },
-        {
-          "slug": "cassette",
-          "firmware": "uefi",
-          "resolution": "1920x1080",
-          "entries": 5,
-          "status": "captured",
-          "visualReview": false,
-          "screenshot": "artifacts/qemu/cassette-uefi-1920x1080.png",
-          "sha256": "ab441d17dc94150037e73e0d061ab0215cb14d8ff8217633b7de2fd201f52b9d",
-          "configSha256": "b3dbd53ec26abca6ab49ff84f456195329af2e66683a75ceff58e481733997f6",
-          "selectedSha256": "6ce5e021a58d63482e816ba2c0fac51d783b0c0a88610fe839ac454935af7b57",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
-        },
-        {
-          "slug": "cassette",
-          "firmware": "bios",
-          "resolution": "1024x768",
-          "entries": 5,
-          "status": "captured",
-          "visualReview": false,
-          "screenshot": "artifacts/qemu/cassette-bios-1024x768.png",
-          "sha256": "d2375c6941c106e0b62b3973ec6728d9ce159853fe743f8d63aa752a8d3cdaed",
-          "configSha256": "b3dbd53ec26abca6ab49ff84f456195329af2e66683a75ceff58e481733997f6",
-          "selectedSha256": "6c1fc4f174fda81848fc1da715203efae31cfc97a368c15478a9bcd8632a36c3",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
-        },
-        {
-          "slug": "cassette",
-          "firmware": "uefi",
-          "resolution": "1024x768",
-          "entries": 5,
-          "status": "captured",
-          "visualReview": false,
-          "screenshot": "artifacts/qemu/cassette-uefi-1024x768.png",
-          "sha256": "09b7afd7006f9f1223e43d7f8eb402d085c260c18429727dd2281d460879c470",
-          "configSha256": "b3dbd53ec26abca6ab49ff84f456195329af2e66683a75ceff58e481733997f6",
-          "selectedSha256": "323610178d3a1e4b83970da3109aecc5a54657b76cb51bda14bcc5f3fe3ce9c6",
+          "sha256": "ab2a79da6ecf151b86347a796315cfa49eb9a1e6552f93619274de41c9b69353",
+          "selectedSha256": "cae7d29a92d9801a3bb2a4d4b9e988ef774932c9fef536df766bf7196763f895",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         }
       ]
@@ -2382,7 +1835,7 @@
   {
     "slug": "blueprint",
     "title": "Blueprint",
-    "tagline": "Technical blueprint artwork on a blue grid.",
+    "tagline": "A centered motherboard drawing with a clear CPU socket for the native menu.",
     "tags": [
       "blueprint",
       "cad",
@@ -2391,8 +1844,8 @@
       "blue"
     ],
     "layoutLabel": "Native centered terminal",
-    "background": "themes/blueprint/background.png",
-    "backgroundSha256": "c2f8573b3bd7dc7ca8d76348a501be002f89742e64f6e4fe4d8085428b09c4ba",
+    "background": "themes/blueprint/native-wallpaper.png",
+    "backgroundSha256": "fc046157fb300ce396befbca8be726d4a4334d2dc86ef78f233ab2a47db493e6",
     "menu": {
       "entries": [
         "Arch Linux",
@@ -2424,10 +1877,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "5af7c860ac4685ba12196c5cca9cc3e10ac0a4f8f592f491368e085ac21e9541",
           "screenshot": "artifacts/qemu/blueprint-bios-1920x1080.png",
-          "sha256": "aefa71387bd8715911ec65eaf632c81bd7f1cd04ef2b269c2ebafbfbc8a399c8",
-          "configSha256": "25b51a60cefce76fecb7985e322bb2f4888c1f3e812663eaef781f9ca7cd3f00",
-          "selectedSha256": "ba86fc1aefb325f9a7ee9bdcf64e2942bd4af95ebbdb69bc99153f29ebdf5b4e",
+          "sha256": "fd22993a270b6b6dab48930747f78c04b2f0c8492d413fda9340052b9e792b4f",
+          "selectedSha256": "b9d6880805fad276574d0c0d51cc5cc540049cc8d513baaf4f1e628bcb9edff3",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         },
         {
@@ -2437,10 +1890,10 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "5af7c860ac4685ba12196c5cca9cc3e10ac0a4f8f592f491368e085ac21e9541",
           "screenshot": "artifacts/qemu/blueprint-uefi-1920x1080.png",
-          "sha256": "4260c49e7caea6c78ae7cfcfa0e06f8b24d563d931cabcb12566827345f22a17",
-          "configSha256": "25b51a60cefce76fecb7985e322bb2f4888c1f3e812663eaef781f9ca7cd3f00",
-          "selectedSha256": "6986d86f3c38dee275a074f1dec46fc6a7ae09a86ecf049091a851346b09c75d",
+          "sha256": "20b03331410f96d4f3838f8d6abd1a5d227194e0f9bb923aef8973a366f059ed",
+          "selectedSha256": "1e37414aecc43a9713142800cafd20e5dac8b19c542d3e8fabb2cf3cf33b8d14",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         },
         {
@@ -2450,487 +1903,29 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
+          "configSha256": "5af7c860ac4685ba12196c5cca9cc3e10ac0a4f8f592f491368e085ac21e9541",
           "screenshot": "artifacts/qemu/blueprint-bios-1024x768.png",
-          "sha256": "953290148172006087d9de82da5fa0cee1ca75fab55451c0f76831c66493dd9a",
-          "configSha256": "25b51a60cefce76fecb7985e322bb2f4888c1f3e812663eaef781f9ca7cd3f00",
-          "selectedSha256": "4c0f3d49a29813c569f1ed976e5d5876974c66612d5f68b1245dd6920db39537",
+          "sha256": "6a49a2e0c58332cecd86396e630a87599cb639549ffcce65c3b4472720fb6b6f",
+          "selectedSha256": "561dcf5c16c1516a94ae51f53311eed42493fa15cb81a3e28ab8ff1fe95e8a5b",
           "reviewScope": "contact-sheet overview (not full-size text review)"
         },
         {
           "slug": "blueprint",
-          "firmware": "uefi",
-          "resolution": "1024x768",
-          "entries": 5,
-          "status": "captured",
-          "visualReview": false,
-          "screenshot": "artifacts/qemu/blueprint-uefi-1024x768.png",
-          "sha256": "39fc12cc1e067b88a01224cc17a356e5345458a15186fd610e56064ffec630ce",
-          "configSha256": "25b51a60cefce76fecb7985e322bb2f4888c1f3e812663eaef781f9ca7cd3f00",
-          "selectedSha256": "6b4cf1b8f80495fc56446a5b920d27ea7877747fc946e21e58f4d422bf266a5d",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
-        }
-      ]
-    }
-  },
-  {
-    "slug": "nothing",
-    "title": "Nothing",
-    "tagline": "A dark dot-matrix composition with concentric rings.",
-    "tags": [
-      "nothing",
-      "dotmatrix",
-      "dark",
-      "minimal"
-    ],
-    "layoutLabel": "Native centered terminal",
-    "background": "themes/nothing/background.png",
-    "backgroundSha256": "a791ccce3b0b4d9c14950006c1190dbaa096a9a47884afe499d41510ee753d76",
-    "menu": {
-      "entries": [
-        "Arch Linux",
-        "Advanced options",
-        "Ubuntu 24.04 LTS",
-        "Windows Boot Manager",
-        "UEFI Firmware"
-      ],
-      "selected": 0
-    },
-    "attribution": {
-      "artwork": {
-        "author": "KADHIRAVANEG",
-        "status": "owner-confirmed",
-        "date": "2026-12-05",
-        "license": "Owner permission; no separate standard artwork license specified."
-      },
-      "font": {
-        "family": "Limine built-in 8x16",
-        "notice": "themes/nothing/LIMINE-LICENSE"
-      }
-    },
-    "testing": {
-      "runs": [
-        {
-          "slug": "nothing",
-          "firmware": "bios",
-          "resolution": "1920x1080",
-          "entries": 5,
-          "status": "captured",
-          "visualReview": false,
-          "screenshot": "artifacts/qemu/nothing-bios-1920x1080.png",
-          "sha256": "73ca31fc45dc0f0c3fd37f29d2321757ab35709b5eebbed3beaed97dc825b3b6",
-          "configSha256": "36fac2baadf7b27dba6d0f3218607358b4b17a4cb0335d99ae2ab9658be7a189",
-          "selectedSha256": "400aa181f756f18459696eb4c11b0f02f73ab17fa5eea1338d25048a949af0df",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
-        },
-        {
-          "slug": "nothing",
-          "firmware": "uefi",
-          "resolution": "1920x1080",
-          "entries": 5,
-          "status": "captured",
-          "visualReview": false,
-          "screenshot": "artifacts/qemu/nothing-uefi-1920x1080.png",
-          "sha256": "ac659822fccc8086974f0257d2411aa3ff48ab4ff1d5abab64c3813f6f32eb7d",
-          "configSha256": "36fac2baadf7b27dba6d0f3218607358b4b17a4cb0335d99ae2ab9658be7a189",
-          "selectedSha256": "3e05a665c3d197dfaf27ddbe0e1db7fdb5beaa3e25fd7d9adffdc151e2da9c8b",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
-        },
-        {
-          "slug": "nothing",
-          "firmware": "bios",
-          "resolution": "1024x768",
-          "entries": 5,
-          "status": "captured",
-          "visualReview": false,
-          "screenshot": "artifacts/qemu/nothing-bios-1024x768.png",
-          "sha256": "0c074a6258ea78e7752d9ee80b18c9a78e02bc8c743cf2feb944a4932babb033",
-          "configSha256": "36fac2baadf7b27dba6d0f3218607358b4b17a4cb0335d99ae2ab9658be7a189",
-          "selectedSha256": "e7016d412e25af72c1075f4f31ffa1c5c567992c505ea2aa128e5a5170ec6b85",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
-        },
-        {
-          "slug": "nothing",
-          "firmware": "uefi",
-          "resolution": "1024x768",
-          "entries": 5,
-          "status": "captured",
-          "visualReview": false,
-          "screenshot": "artifacts/qemu/nothing-uefi-1024x768.png",
-          "sha256": "cf11c66e627c19a39e361fcabf1e855ac8a20ab030ca545f2bcb9e627fd11aaf",
-          "configSha256": "36fac2baadf7b27dba6d0f3218607358b4b17a4cb0335d99ae2ab9658be7a189",
-          "selectedSha256": "2a3e98f8b6fa0bf5c23164b6fbb97d2ed1204268a389a4e3dab97cf783d1f0a0",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
-        }
-      ]
-    }
-  },
-  {
-    "slug": "synth",
-    "title": "OP-Boot Synth",
-    "tagline": "An aluminum synthesizer with orange and teal details.",
-    "tags": [
-      "synth",
-      "hardware",
-      "light",
-      "industrial"
-    ],
-    "layoutLabel": "Native centered terminal",
-    "background": "themes/synth/background.png",
-    "backgroundSha256": "b0bdbcd70425c414c92d99e11c7f93c153713f3f0d95502fec867ed408f4de41",
-    "menu": {
-      "entries": [
-        "Arch Linux",
-        "Advanced options",
-        "Ubuntu 24.04 LTS",
-        "Windows Boot Manager",
-        "UEFI Firmware"
-      ],
-      "selected": 0
-    },
-    "attribution": {
-      "artwork": {
-        "author": "KADHIRAVANEG",
-        "status": "owner-confirmed",
-        "date": "2026-12-05",
-        "license": "Owner permission; no separate standard artwork license specified."
-      },
-      "font": {
-        "family": "Limine built-in 8x16",
-        "notice": "themes/synth/LIMINE-LICENSE"
-      }
-    },
-    "testing": {
-      "runs": [
-        {
-          "slug": "synth",
-          "firmware": "bios",
-          "resolution": "1920x1080",
-          "entries": 5,
-          "status": "captured",
-          "visualReview": false,
-          "screenshot": "artifacts/qemu/synth-bios-1920x1080.png",
-          "sha256": "5455329425b5435c8519cfb24aa79d0975c896999a006d9f067190fcc98af316",
-          "configSha256": "a3ad47f31f21fe077c70d53422ef6828c313db9aaf27e9f39c23653fe5b1f6ca",
-          "selectedSha256": "77b6c9f45f8b03eff6a7759261d194309b019417b6527109fad4714d101263ae",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
-        },
-        {
-          "slug": "synth",
-          "firmware": "uefi",
-          "resolution": "1920x1080",
-          "entries": 5,
-          "status": "captured",
-          "visualReview": false,
-          "screenshot": "artifacts/qemu/synth-uefi-1920x1080.png",
-          "sha256": "4b635383fff4e7491c0d8dfc4530012b52620c4d1d0be0c28ed815ab0009f5fc",
-          "configSha256": "a3ad47f31f21fe077c70d53422ef6828c313db9aaf27e9f39c23653fe5b1f6ca",
-          "selectedSha256": "c331563a1ee1e89bbf8465898d44f9a0c667eca28de55bd2f8213127506cf030",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
-        },
-        {
-          "slug": "synth",
-          "firmware": "bios",
-          "resolution": "1024x768",
-          "entries": 5,
-          "status": "captured",
-          "visualReview": false,
-          "screenshot": "artifacts/qemu/synth-bios-1024x768.png",
-          "sha256": "733ee733e2d2cc7dcf3bf2950bc2d069f3f9ba3cd3962d49430e9cac66b061f7",
-          "configSha256": "a3ad47f31f21fe077c70d53422ef6828c313db9aaf27e9f39c23653fe5b1f6ca",
-          "selectedSha256": "23dad445421f0ce89005141e2d2be2847f76771611cff8eca079a52fbd9c92b4",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
-        },
-        {
-          "slug": "synth",
-          "firmware": "uefi",
-          "resolution": "1024x768",
-          "entries": 5,
-          "status": "captured",
-          "visualReview": false,
-          "screenshot": "artifacts/qemu/synth-uefi-1024x768.png",
-          "sha256": "db53ed39a1f22c426c6a21b3231765c5ce6d69350110c762f87ea57f3f849e2f",
-          "configSha256": "a3ad47f31f21fe077c70d53422ef6828c313db9aaf27e9f39c23653fe5b1f6ca",
-          "selectedSha256": "85f4b92473e271970e0e0eec2c888d90b2c41bc36b37ff063d5317baa5debdbb",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
-        }
-      ]
-    }
-  },
-  {
-    "slug": "amber",
-    "title": "Amber 3270",
-    "tagline": "Amber CRT artwork with scanlines and an oscilloscope trace.",
-    "tags": [
-      "amber",
-      "crt",
-      "terminal",
-      "dark",
-      "retro"
-    ],
-    "layoutLabel": "Native centered terminal",
-    "background": "themes/amber/background.png",
-    "backgroundSha256": "8d2068736431624064f283f6591c6283a75b006df45480dba6d597eb57d55d5f",
-    "menu": {
-      "entries": [
-        "Arch Linux",
-        "Advanced options",
-        "Ubuntu 24.04 LTS",
-        "Windows Boot Manager",
-        "UEFI Firmware"
-      ],
-      "selected": 0
-    },
-    "attribution": {
-      "artwork": {
-        "author": "KADHIRAVANEG",
-        "status": "owner-confirmed",
-        "date": "2026-12-05",
-        "license": "Owner permission; no separate standard artwork license specified."
-      },
-      "font": {
-        "family": "Limine built-in 8x16",
-        "notice": "themes/amber/LIMINE-LICENSE"
-      }
-    },
-    "testing": {
-      "runs": [
-        {
-          "slug": "amber",
-          "firmware": "bios",
-          "resolution": "1920x1080",
-          "entries": 5,
-          "status": "captured",
-          "visualReview": false,
-          "screenshot": "artifacts/qemu/amber-bios-1920x1080.png",
-          "sha256": "39a747582a9c1a6932072231b273bfad8bb6e33a6dcf1ec29c64ff1561add948",
-          "configSha256": "e45642a7cef455de6676dcb2d58083ad21026d9b376657cd415a2eb95d30d800",
-          "selectedSha256": "b71bef42288daa94b6a3f116eeddb4d65a7355361a1f4d9400ee6ed930bcaed6",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
-        },
-        {
-          "slug": "amber",
-          "firmware": "uefi",
-          "resolution": "1920x1080",
-          "entries": 5,
-          "status": "captured",
-          "visualReview": false,
-          "screenshot": "artifacts/qemu/amber-uefi-1920x1080.png",
-          "sha256": "2f77060d36adf12ec2ec89cb7e3252f11cbd51baef98991b89f07751c74a3966",
-          "configSha256": "e45642a7cef455de6676dcb2d58083ad21026d9b376657cd415a2eb95d30d800",
-          "selectedSha256": "83fb25415004da9f5576fa26a2b8633bdd7ee78c89a54181a949f9c38213d7ff",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
-        },
-        {
-          "slug": "amber",
-          "firmware": "bios",
-          "resolution": "1024x768",
-          "entries": 5,
-          "status": "captured",
-          "visualReview": false,
-          "screenshot": "artifacts/qemu/amber-bios-1024x768.png",
-          "sha256": "4c59fc20a537cbad4dabf57098c37a7a30b0821d360c1bac7caf437e70d6fb92",
-          "configSha256": "e45642a7cef455de6676dcb2d58083ad21026d9b376657cd415a2eb95d30d800",
-          "selectedSha256": "c714b6c7fa2cad373731e3c97b19fcd0d3a66eda9dc26c00110fb88d998d1623",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
-        },
-        {
-          "slug": "amber",
-          "firmware": "uefi",
-          "resolution": "1024x768",
-          "entries": 5,
-          "status": "captured",
-          "visualReview": false,
-          "screenshot": "artifacts/qemu/amber-uefi-1024x768.png",
-          "sha256": "771eeb9a9e4ce6e6e7f47e4424335fd4a258f2484a58f837a5e6511bf466457b",
-          "configSha256": "e45642a7cef455de6676dcb2d58083ad21026d9b376657cd415a2eb95d30d800",
-          "selectedSha256": "8723bd658590297254d87eefa6c03d1c59745969b4498578767d1f3f15b3292b",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
-        }
-      ]
-    }
-  },
-  {
-    "slug": "kyoto",
-    "title": "Kyoto",
-    "tagline": "Bamboo, calligraphy, and a vermilion seal on paper.",
-    "tags": [
-      "kyoto",
-      "japanese",
-      "light",
-      "editorial"
-    ],
-    "layoutLabel": "Native centered terminal",
-    "background": "themes/kyoto/background.png",
-    "backgroundSha256": "9a574a57d2d80eeb382109174622bf552427524ac584d440f1f539dd845d53b8",
-    "menu": {
-      "entries": [
-        "Arch Linux",
-        "Advanced options",
-        "Ubuntu 24.04 LTS",
-        "Windows Boot Manager",
-        "UEFI Firmware"
-      ],
-      "selected": 0
-    },
-    "attribution": {
-      "artwork": {
-        "author": "KADHIRAVANEG",
-        "status": "owner-confirmed",
-        "date": "2026-12-05",
-        "license": "Owner permission; no separate standard artwork license specified."
-      },
-      "font": {
-        "family": "Limine built-in 8x16",
-        "notice": "themes/kyoto/LIMINE-LICENSE"
-      }
-    },
-    "testing": {
-      "runs": [
-        {
-          "slug": "kyoto",
-          "firmware": "bios",
-          "resolution": "1920x1080",
-          "entries": 5,
-          "status": "captured",
-          "visualReview": false,
-          "screenshot": "artifacts/qemu/kyoto-bios-1920x1080.png",
-          "sha256": "adb44282fe601d1dee030178200a63d732213500b9defd2a747cf18edf5a1f4b",
-          "configSha256": "d343179abf27bb7a6aef1727303c18524419548749227f5a56736397274a6b63",
-          "selectedSha256": "fd14d6a3d8be1ab7a2d2f81b407d20b6592e628898c728fb07056c1ec444f872",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
-        },
-        {
-          "slug": "kyoto",
-          "firmware": "uefi",
-          "resolution": "1920x1080",
-          "entries": 5,
-          "status": "captured",
-          "visualReview": false,
-          "screenshot": "artifacts/qemu/kyoto-uefi-1920x1080.png",
-          "sha256": "31f17d2ce00668fbe2b76aefa648e385d2082b4e053519aa3d402d295983a87f",
-          "configSha256": "d343179abf27bb7a6aef1727303c18524419548749227f5a56736397274a6b63",
-          "selectedSha256": "1bd8da64705328bfa9401ecf498a807d9a54ed26df09097eff6c01506f4eacfb",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
-        },
-        {
-          "slug": "kyoto",
-          "firmware": "bios",
-          "resolution": "1024x768",
-          "entries": 5,
-          "status": "captured",
-          "visualReview": false,
-          "screenshot": "artifacts/qemu/kyoto-bios-1024x768.png",
-          "sha256": "e4ecccfb03bcc0382b8ccef4b3be2079bd1775a9172be3301362d46e4d0fc887",
-          "configSha256": "d343179abf27bb7a6aef1727303c18524419548749227f5a56736397274a6b63",
-          "selectedSha256": "f362a13cc1ba7522a86153b58edda5eed214e9763b60b6b91d0c06146fe563ac",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
-        },
-        {
-          "slug": "kyoto",
           "firmware": "uefi",
           "resolution": "1024x768",
           "entries": 5,
           "status": "captured",
           "visualReview": true,
-          "screenshot": "artifacts/qemu/kyoto-uefi-1024x768.png",
-          "sha256": "a61b8d85d2125bf95e98e9beaf30aa5d885dc1ea8584332eb6fa3ca7c833406b",
-          "configSha256": "d343179abf27bb7a6aef1727303c18524419548749227f5a56736397274a6b63",
-          "selectedSha256": "fa2343471df2c6b64b0c044ae353034c4bd55570d58d1ea35464f5832f0b91a5",
+          "configSha256": "5af7c860ac4685ba12196c5cca9cc3e10ac0a4f8f592f491368e085ac21e9541",
+          "screenshot": "artifacts/qemu/blueprint-uefi-1024x768.png",
+          "sha256": "6fc4152b5cf5cd2480739e8f099d94b6a68d8fb9fc0a2450f082e6e27f29c9da",
+          "selectedSha256": "b96a9629eaa5ced22e90316a5b7c180d13dee2f4707de6579b192de466018a68",
           "reviewScope": "full-size screenshot"
         }
       ]
-    }
-  },
-  {
-    "slug": "neobrutal",
-    "title": "Neo-Brutal",
-    "tagline": "Bold window artwork with yellow and mint accents.",
-    "tags": [
-      "neobrutal",
-      "brutalist",
-      "light",
-      "pastel"
-    ],
-    "layoutLabel": "Native centered terminal",
-    "background": "themes/neobrutal/background.png",
-    "backgroundSha256": "7de334d01e51bbd32d08f5b051ac37e4fa5a9dc5de3cf66b075a3a0f641582c0",
-    "menu": {
-      "entries": [
-        "Arch Linux",
-        "Advanced options",
-        "Ubuntu 24.04 LTS",
-        "Windows Boot Manager",
-        "UEFI Firmware"
-      ],
-      "selected": 0
     },
-    "attribution": {
-      "artwork": {
-        "author": "KADHIRAVANEG",
-        "status": "owner-confirmed",
-        "date": "2026-12-05",
-        "license": "Owner permission; no separate standard artwork license specified."
-      },
-      "font": {
-        "family": "Limine built-in 8x16",
-        "notice": "themes/neobrutal/LIMINE-LICENSE"
-      }
-    },
-    "testing": {
-      "runs": [
-        {
-          "slug": "neobrutal",
-          "firmware": "bios",
-          "resolution": "1920x1080",
-          "entries": 5,
-          "status": "captured",
-          "visualReview": false,
-          "screenshot": "artifacts/qemu/neobrutal-bios-1920x1080.png",
-          "sha256": "015a436bee32995a18776b68936c18bfcebcb9120a43969032077f46763328b7",
-          "configSha256": "3756e26763c8e7defc180f36fbf1ab2d6ad00919ff0848e4b25f521111b3e586",
-          "selectedSha256": "56606f0378e607ef4700f4a4e3fc6378afee68caa8505734be104b1666e5a594",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
-        },
-        {
-          "slug": "neobrutal",
-          "firmware": "uefi",
-          "resolution": "1920x1080",
-          "entries": 5,
-          "status": "captured",
-          "visualReview": false,
-          "screenshot": "artifacts/qemu/neobrutal-uefi-1920x1080.png",
-          "sha256": "f6af12d83f0558cd02d9ac795d427e17e2c932f5649942ecbf9cdef3e7fa13d5",
-          "configSha256": "3756e26763c8e7defc180f36fbf1ab2d6ad00919ff0848e4b25f521111b3e586",
-          "selectedSha256": "1555d8644afdbc259922500481a9835bb5345495e6b0ddfd5ba3f5b38469e49d",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
-        },
-        {
-          "slug": "neobrutal",
-          "firmware": "bios",
-          "resolution": "1024x768",
-          "entries": 5,
-          "status": "captured",
-          "visualReview": false,
-          "screenshot": "artifacts/qemu/neobrutal-bios-1024x768.png",
-          "sha256": "47260661563c700dd2a2b5ca05b7c5611623cda6021ec1e1b4db433f422d4eb1",
-          "configSha256": "3756e26763c8e7defc180f36fbf1ab2d6ad00919ff0848e4b25f521111b3e586",
-          "selectedSha256": "75d92ccd23c393b02641e18e1e808bf3564695ec767a37a3b7a327956030509d",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
-        },
-        {
-          "slug": "neobrutal",
-          "firmware": "uefi",
-          "resolution": "1024x768",
-          "entries": 5,
-          "status": "captured",
-          "visualReview": false,
-          "screenshot": "artifacts/qemu/neobrutal-uefi-1024x768.png",
-          "sha256": "b42dfa274bb2413d1390bdff7ae1ce2138cc5454e726259ba2403376a9a43c53",
-          "configSha256": "3756e26763c8e7defc180f36fbf1ab2d6ad00919ff0848e4b25f521111b3e586",
-          "selectedSha256": "11893083573e1dfd0fab09d32aa90f0070b40ef6ca00e72db550db787e288ba3",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
-        }
-      ]
-    }
+    "originalBackground": "themes/blueprint/background.png",
+    "originalBackgroundSha256": "c2f8573b3bd7dc7ca8d76348a501be002f89742e64f6e4fe4d8085428b09c4ba",
+    "backgroundSource": "Native centered adaptation generated with built-in imagegen from the owner-confirmed original; original retained unchanged."
   }
 ]

@@ -11,8 +11,8 @@ const {launch,repo}=require('../tools/browser.cjs');
   const errors=[];page.on('pageerror',e=>errors.push(e.message));
   await page.clock.install();
   const url=process.env.PREVIEW_URL||pathToFileURL(path.join(repo,'index.html')).href;
-  await page.goto(url);await page.waitForFunction(()=>state.themes.length===32);
-  check(await page.locator('.card').count(),32,'all cards');
+  await page.goto(url);await page.waitForFunction(()=>state.themes.length===21);
+  check(await page.locator('.card').count(),21,'all cards');
   await page.getByLabel('Find a theme').fill('no-such-theme');
   check(await page.locator('.card').count(),0,'empty state');
   await page.getByRole('button',{name:'Clear filters'}).click();
@@ -25,13 +25,13 @@ const {launch,repo}=require('../tools/browser.cjs');
   await page.clock.pauseAt(new Date('2030-01-01T00:00:00Z'));
   await page.evaluate(()=>{heroRotation.index=0;heroRotation.paused=false;renderFeaturedTheme();scheduleHeroRotation();});
   const seen=[];
-  for(let i=0;i<32;i++){
+  for(let i=0;i<21;i++){
    seen.push(await page.locator('.featured-name').textContent());
    const before=await page.locator('#featured-position').textContent();
    await page.clock.runFor(9999);check(await page.locator('#featured-position').textContent(),before,'no early rotation');
    await page.clock.runFor(1);
   }
-  check(new Set(seen).size,32,'all themes visited');
+  check(new Set(seen).size,21,'all themes visited');
   check(await page.locator('.featured-name').textContent(),seen[0],'full loop');
   await page.getByRole('button',{name:'Pause slideshow'}).click();
   const paused=await page.locator('.featured-name').textContent();
@@ -115,12 +115,12 @@ const {launch,repo}=require('../tools/browser.cjs');
   const storage=await browser.newContext({colorScheme:'dark',reducedMotion:'reduce'});
   await storage.addInitScript(()=>{Object.defineProperty(window,'localStorage',{get(){throw Error('blocked');}});});
   const offline=await storage.newPage();await offline.goto(pathToFileURL(path.join(repo,'index.html')).href);
-  check(await offline.locator('.card').count(),32,'file offline catalog');
+  check(await offline.locator('.card').count(),21,'file offline catalog');
   check(await offline.locator('html').getAttribute('data-color-mode'),'dark','system mode without storage');
   check(await offline.evaluate(()=>heroRotation.paused),true,'reduced motion pauses autoplay');
   await offline.getByRole('button',{name:'Switch to light mode'}).click();
   check(await offline.locator('html').getAttribute('data-color-mode'),'light','toggle without storage');
   await storage.close();
-  console.log(`VERDICT: PASS — ${checks} browser assertions; 32 themes, slideshow, simulator, modes, mobile and file://`);
+  console.log(`VERDICT: PASS — ${checks} browser assertions; 21 themes, slideshow, simulator, modes, mobile and file://`);
  }finally{await browser.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;});

@@ -17,7 +17,7 @@ function actualPreviewHtml(theme, selected = theme.menu.selected, resolution = '
   const capacity = Math.max(1,rows-8), entries = theme.menu.entries;
   const offset = Math.max(0,selected-capacity+1), visible = entries.slice(offset,offset+capacity);
   const maxLen = Math.max(...entries.map(e=>e.length));
-  const x = margin+(Math.max(0,Math.floor(cols/2)-Math.ceil(maxLen/2)-2)+3)*cw;
+  const x = margin+(Math.max(0,Math.floor(cols/2)-Math.ceil((maxLen+5)/2)-2)+3)*cw;
   const y = margin+(Math.floor(rows/2)-Math.floor(Math.min(entries.length,rows-10)/2))*ch;
   const fg = '#'+c.term_foreground, bg = '#'+c.term_background.slice(2), accent = '#'+c.term_palette.split(';')[6];
   const text = (x,y,value,fill=fg,extra='') => `<text x="${x}" y="${y}" fill="${fill}" ${extra}>${escapeHtml(value)}</text>`;

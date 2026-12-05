@@ -1,7 +1,7 @@
 # Asset credits
 
-Artwork: **KADHIRAVANEG**, owner-confirmed attribution on 2026-12-05. All 32
-backgrounds are unchanged copies of the local grub-themes originals, distributed
+Artwork: **KADHIRAVANEG**, owner-confirmed attribution on 2026-12-05. All 21
+original backgrounds are unchanged copies of the local grub-themes originals, distributed
 with owner permission. No separate standard artwork license was specified;
 project MIT licensing must not be presented as an invented artwork license.
 `themes.json` records original SHA-256 hashes and attribution per package.
@@ -25,3 +25,11 @@ Website UI: Space Grotesk TTF copied unchanged from the local reference,
 SIL OFL 1.1, bundled notice at `fonts/licenses/SpaceGrotesk-OFL.txt`. Other reference
 TTF families are not needed or shipped. Browser terminal text uses the user's
 monospace fallback and remains labeled approximate.
+
+Blueprint additionally includes native-wallpaper.png, an AI-assisted centered
+adaptation created with the built-in imagegen tool on 2026-12-05. It removes GRUB
+text and the off-center menu box. The original background.png remains unchanged.
+The prompt and tool are recorded in blueprint-image-prompt.txt. This derived asset
+is identified separately and does not inherit an invented standard artwork license.
+Gas Station, Street and Omnitrix now select clean original artwork; previous UI
+variants are preserved unchanged for provenance.

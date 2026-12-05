@@ -1,0 +1,18 @@
+{
+  "themeCount": 21,
+  "removed": [
+    "brutalist",
+    "wiz",
+    "epaper",
+    "blocks",
+    "win95",
+    "cassette",
+    "nothing",
+    "synth",
+    "amber",
+    "kyoto",
+    "neobrutal"
+  ],
+  "retainedException": "blueprint",
+  "reason": "Owner requested removal from Brutalist through Neo-Brutal, then explicitly retained Blueprint with a centered composition."
+}

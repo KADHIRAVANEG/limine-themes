@@ -24,7 +24,7 @@ def contrast(a,b):
 
 
 def validate(themes, root=ROOT):
-    assert isinstance(themes,list) and len(themes)==32, 'Expected 32 themes'
+    assert isinstance(themes,list) and len(themes)==21, 'Expected 21 themes'
     seen=set()
     for theme in themes:
         slug=theme['slug']
@@ -40,6 +40,10 @@ def validate(themes, root=ROOT):
         background=root/theme['background']
         assert background.parent==folder and background.is_file(), f'{slug}: background reference'
         assert hashlib.sha256(background.read_bytes()).hexdigest()==theme['backgroundSha256'],f'{slug}: changed original artwork'
+        if 'originalBackground' in theme:
+            original=root/theme['originalBackground']
+            assert original.parent==folder and original.is_file(),f'{slug}: missing preserved original'
+            assert hashlib.sha256(original.read_bytes()).hexdigest()==theme['originalBackgroundSha256'],f'{slug}: modified preserved original'
         with Image.open(background) as image:
             assert image.format in ('PNG','JPEG','BMP'),f'{slug}: unsupported image format'
             image.verify()
@@ -63,16 +67,34 @@ def validate(themes, root=ROOT):
         assert re.fullmatch('[0-9a-fA-F]{8}',config['term_background'])
         for key in ['term_palette','term_palette_bright']:
             assert re.fullmatch('[0-9a-fA-F]{6}(;[0-9a-fA-F]{6}){7}',config[key])
-        # Bound worst-case wallpaper brightness beneath the transparent terminal.
+        # Check both wallpaper extremes: dark-text themes use a light surface.
+        assert int(config['term_background'][:2],16)>=0x70,f'{slug}: excessive terminal wash opacity'
         alpha=int(config['term_background'][:2],16)/255
         bg=config['term_background'][2:]
-        worst=''.join(f'{round(int(bg[i:i+2],16)*(1-alpha)+255*alpha):02x}' for i in (0,2,4))
-        assert contrast(config['term_foreground'],worst)>=4.5,f'{slug}: unselected contrast'
-        assert contrast(config['term_foreground'],bg)>=4.5,f'{slug}: reverse selection contrast'
+        extremes=[''.join(f'{round(int(bg[i:i+2],16)*(1-alpha)+channel*alpha):02x}' for i in (0,2,4)) for channel in [0,255]]
         palette=config['term_palette'].split(';')
-        for key in ['interface_help_colour','interface_branding_colour']:
-            assert re.fullmatch('[0-7]',config[key])
-            assert contrast(palette[int(config[key])],worst)>=4.5,f'{slug}: help/branding contrast'
+        if slug=='blueprint':
+            # The centered native artwork deliberately reserves these regions.
+            # Check actual image pixels at both modes rather than washing out all art.
+            assert len(theme['menu']['entries'])<=5, 'Recheck Blueprint socket geometry for additional entries'
+            with Image.open(background) as original:
+                for width,height in [(1024,768),(1920,1080)]:
+                    image=original.convert('RGB').resize((width,height))
+                    boxes=[(68,80,500,96),(width//2-110,48,width//2+110,64),
+                           (width-32-37*9,80,width-50,96),
+                           (int(width*.39),int(height*.44),int(width*.61),int(height*.57))]
+                    for box in boxes:
+                        colors=image.crop(box).getcolors(width*height)
+                        for _,rgb in colors:
+                            color=''.join(f'{round(int(bg[i*2:i*2+2],16)*(1-alpha)+c*alpha):02x}' for i,c in enumerate(rgb))
+                            assert contrast(config['term_foreground'],color)>=4.5, f'{slug}: reserved text region contrast'
+                            assert contrast(palette[6],color)>=4.5, f'{slug}: reserved help region contrast'
+        else:
+            assert min(contrast(config['term_foreground'],color) for color in extremes)>=4.5,f'{slug}: unselected contrast'
+            for key in ['interface_help_colour','interface_branding_colour']:
+                assert re.fullmatch('[0-7]',config[key])
+                assert min(contrast(palette[int(config[key])],color) for color in extremes)>=4.5,f'{slug}: help/branding contrast'
+        assert contrast(config['term_foreground'],bg)>=4.5,f'{slug}: reverse selection contrast'
         entries=theme['menu']['entries']
         assert isinstance(entries,list) and entries and all(isinstance(e,str) and e.isascii() and len(e)<60 for e in entries)
         selected=theme['menu']['selected']
