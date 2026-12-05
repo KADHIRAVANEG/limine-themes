@@ -42,11 +42,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "46f1270d439d050fb54ed4faf8ee8b3d7b26487ba1239ed48ecffb06c884da16",
+          "configSha256": "0c430597126ad99cf7c1eacb893e0b1d65387eb1137aeb7def17f8032147bb1e",
           "screenshot": "artifacts/qemu/miku-bios-1920x1080.png",
-          "sha256": "ad657efecb4a9b6156ae9480ca3a5a74857822b6fbd50ffb4b35d30b3caad571",
-          "selectedSha256": "a8feaf88771e8e1a6991ff8b3a57cb4924bf807ab220b889bc5fb552b59e892e",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "cec2e69f8684db7daee3ed58c87cbf2c821bcbbe225358fcdb1a8419ed8e2b45",
+          "selectedSha256": "d67a4b0e7d097a1d98197683733a7eacf21326b71046d472c086162d6c6fbaae",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
         {
           "slug": "miku",
@@ -55,11 +56,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "46f1270d439d050fb54ed4faf8ee8b3d7b26487ba1239ed48ecffb06c884da16",
+          "configSha256": "0c430597126ad99cf7c1eacb893e0b1d65387eb1137aeb7def17f8032147bb1e",
           "screenshot": "artifacts/qemu/miku-uefi-1920x1080.png",
-          "sha256": "d5f17be352b5f9096f53b32ec1f343d8a39c10af63b835b8762dd027943f1faf",
-          "selectedSha256": "f6199bdcd5c680d56e3f58ad116e2b4af4a2d5db75c88241dcbc38f019af2ac8",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "1d1d8d7bb4ff1f0dcd6341da4958fcce3ec3c4dca363c428793f9f2f0632b2be",
+          "selectedSha256": "c10f647c8f645a3d1afc135804328f55f6e05b8ca68e66ef2940433571999575",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
         {
           "slug": "miku",
@@ -67,12 +69,15 @@
           "resolution": "1024x768",
           "entries": 5,
           "status": "captured",
-          "visualReview": false,
-          "configSha256": "46f1270d439d050fb54ed4faf8ee8b3d7b26487ba1239ed48ecffb06c884da16",
+          "visualReview": true,
+          "configSha256": "0c430597126ad99cf7c1eacb893e0b1d65387eb1137aeb7def17f8032147bb1e",
           "screenshot": "artifacts/qemu/miku-bios-1024x768.png",
-          "sha256": "047b48dc8e621bbc135bb1c8fed2958872b1aa1b850c098082004594e9061e8d",
-          "selectedSha256": "f4f4e697d5a8f51e3fac5e3d2ed622a4a378071bb4f8ebd048190ccd73a853e2",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "26ff18b2b6dc03a724a3cf2746cccb7f6750a23d4cb088a144e1a71070798068",
+          "selectedSha256": "0da444116c951132dad2dfc87b3967f92deb632465253a5bfc8f3a7ef93bb705",
+          "visualFindings": [
+            "Readability failure: white menu/help glyphs disappear over the white silhouette. No tint was reintroduced, per owner preference."
+          ],
+          "reviewScope": "full-size screenshot"
         },
         {
           "slug": "miku",
@@ -81,11 +86,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "46f1270d439d050fb54ed4faf8ee8b3d7b26487ba1239ed48ecffb06c884da16",
+          "configSha256": "0c430597126ad99cf7c1eacb893e0b1d65387eb1137aeb7def17f8032147bb1e",
           "screenshot": "artifacts/qemu/miku-uefi-1024x768.png",
-          "sha256": "74c7c08e59305a88933378f71f01b52457b08301784ece95f803c5c5ea2a3531",
-          "selectedSha256": "c3b5176e5ba9028d0decd38b52d12e96bd80ec1fd7e8558b0511874b2ef3bb9a",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "8c38455a89e3b100425ea0fe748fd50f2274ec05c8346ecca1f73d3c7b082d72",
+          "selectedSha256": "03e7c4730c1685e846d20e417202abfca3f4196c5ce3d3d13784bbca14881662",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         }
       ]
     }
@@ -133,11 +139,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "3e507a47746e172427e848295e676e919ba08797cf69e18ef9ddd3a857c790cd",
+          "configSha256": "4598374ee25a40fc6266fc5431d1c243cf7a691aa734ba0ffedfb4fd9c217c9c",
           "screenshot": "artifacts/qemu/penguin-bios-1920x1080.png",
-          "sha256": "f7c54888da84a80d6f859811ce9c4ef2dfdc5a1e6926947733137d8ca3a1dcb7",
-          "selectedSha256": "1e8a69ad1998f4c729710cde47e68326789e47b4e5e6de8b27f796a9c157d5f3",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "d2b096d6b1e7d3e592f63469286abfc9a1dd50bd549c373004962ad918045de1",
+          "selectedSha256": "d3c37b2dbdc4ed1abff76b59d294d9a027cd86a0db6c27153802956448d732ff",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
         {
           "slug": "penguin",
@@ -146,11 +153,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "3e507a47746e172427e848295e676e919ba08797cf69e18ef9ddd3a857c790cd",
+          "configSha256": "4598374ee25a40fc6266fc5431d1c243cf7a691aa734ba0ffedfb4fd9c217c9c",
           "screenshot": "artifacts/qemu/penguin-uefi-1920x1080.png",
-          "sha256": "488613d5181e9b0fc4e9ff1f936d9c8faaf65a94db3d5f9ca013057d85ddfbe3",
-          "selectedSha256": "2a45af362184819ba7d5aa4bc3d369ad3687d3971ba70171629b479006eb01b8",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "ce682d43079d090501dbec3e0dcdb9bb346cada19fae71f4abc35e34a9e4973b",
+          "selectedSha256": "e22ba4edea816981943ef159d6a8a1a2be8ba82407d826e88b4dfec16215c26b",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
         {
           "slug": "penguin",
@@ -159,11 +167,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "3e507a47746e172427e848295e676e919ba08797cf69e18ef9ddd3a857c790cd",
+          "configSha256": "4598374ee25a40fc6266fc5431d1c243cf7a691aa734ba0ffedfb4fd9c217c9c",
           "screenshot": "artifacts/qemu/penguin-bios-1024x768.png",
-          "sha256": "450eb9170db104acda23889a1e20064cb560274cfc02b03dc0805cdf57c3421f",
-          "selectedSha256": "076e0a56b23352b47c0f46d332445515a8319815b94766911116914aa26e5412",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "1989752ad8c548502f9d32dcb307eece8fc7ed962c30ccc809fb7c82c70ff9b5",
+          "selectedSha256": "4174d8123f7b3226532dd23e746359011d46d6028587667cafc95777a82b6162",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
         {
           "slug": "penguin",
@@ -172,11 +181,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "3e507a47746e172427e848295e676e919ba08797cf69e18ef9ddd3a857c790cd",
+          "configSha256": "4598374ee25a40fc6266fc5431d1c243cf7a691aa734ba0ffedfb4fd9c217c9c",
           "screenshot": "artifacts/qemu/penguin-uefi-1024x768.png",
-          "sha256": "21e0b006319832fd2446307617795a4df7d854efd5c4f904fa0c2edda8a63590",
-          "selectedSha256": "146302f25758da235d12df5d490e21849d12a79b4586e1da626998bd827e5795",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "d751b4bb04e7b5131374d96d235a6be5eee009f5140408551910c0eada21fa5b",
+          "selectedSha256": "bfd74effaa2e4b2d0bef0319c50eb0f964dd3e8664959166f9257ac292392d80",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         }
       ]
     }
@@ -225,11 +235,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "4e4da0f4d688be822063959b59f625b2770c9f54c85b797a5f8e21c8ef653e91",
+          "configSha256": "80911f1ff9759dc403bc1e1424bb225318ad557e9803a8ade09f417ea6c54d22",
           "screenshot": "artifacts/qemu/nes-bios-1920x1080.png",
-          "sha256": "973de69bf6ad1b07d6b21a131e15a308c52ff01935a3090bd582dbf0f259f667",
-          "selectedSha256": "b4b2698a7720c23101357f00915b5760eefeb8538ea2f677cffb66d7f313e161",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "3d0e46b903bf70713e954b8c6e65852b4e456972406850eb5da98d3817d0201c",
+          "selectedSha256": "f7c881d2bb43702d7ce5d3a7f58ca99b3fe6cdcda8ff19a03616f3c08984e8ca",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
         {
           "slug": "nes",
@@ -238,11 +249,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "4e4da0f4d688be822063959b59f625b2770c9f54c85b797a5f8e21c8ef653e91",
+          "configSha256": "80911f1ff9759dc403bc1e1424bb225318ad557e9803a8ade09f417ea6c54d22",
           "screenshot": "artifacts/qemu/nes-uefi-1920x1080.png",
-          "sha256": "82bdbe9409e9ef337ed353bb7e8f5387cd7b53e42fb199a7b562a685f0f31ef4",
-          "selectedSha256": "ad865acb6ee7f53f4d693b253dedaf24716ecc0cd3404a09737fc61434777d3a",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "cefde0804dd31579c7bf4186516a310bd54b6fb5a07bd038680d582b849354b9",
+          "selectedSha256": "12f7effbb156144285138ead3a573eefca117347a701c567485149f4ee284185",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
         {
           "slug": "nes",
@@ -251,11 +263,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "4e4da0f4d688be822063959b59f625b2770c9f54c85b797a5f8e21c8ef653e91",
+          "configSha256": "80911f1ff9759dc403bc1e1424bb225318ad557e9803a8ade09f417ea6c54d22",
           "screenshot": "artifacts/qemu/nes-bios-1024x768.png",
-          "sha256": "69f30098e4d29eea323d820327b1df7bae5f65d1019488602e75c24bc5787997",
-          "selectedSha256": "a446133f73b30bab9752344a85330907ff72947dac125dc623a2f7116f1a69a7",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "8b6418e07f8244272a2d9b9d88c0772be89c90354a32d8b0ffd6096bb2241557",
+          "selectedSha256": "74677955b31975b1aeea1fad4a813e1968c09286f0bca408027a9e578a177c57",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
         {
           "slug": "nes",
@@ -264,11 +277,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "4e4da0f4d688be822063959b59f625b2770c9f54c85b797a5f8e21c8ef653e91",
+          "configSha256": "80911f1ff9759dc403bc1e1424bb225318ad557e9803a8ade09f417ea6c54d22",
           "screenshot": "artifacts/qemu/nes-uefi-1024x768.png",
-          "sha256": "efdd1dd4355b6fa69949fc7424c8ac8ef8d94af345eb4049422367074879089f",
-          "selectedSha256": "17617e919e71176a82f5712f7f8c42ac939c5e8e72ca9bc931832677da3b5b02",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "9e3eea8d015cef60713e9b41901380eaa42e9ddd93d272bd511e793f941fa639",
+          "selectedSha256": "01fab45034b742b86244cd1d5cc768f546aef7003daaee82dab01c16b033f840",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         }
       ]
     }
@@ -316,11 +330,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "325afd77fdd5e474f97a9118a44d5c7b6230dc30a54baf9c2ce0f448578fdc12",
+          "configSha256": "bcb410b5510d27ba9459d84ec9c21aad8f1d281127f944c779a2a409bb76224d",
           "screenshot": "artifacts/qemu/nimbus-bios-1920x1080.png",
-          "sha256": "b324f09bdb28ab62e571feadc6ab73e6f29ad5551bc6bb94299888e59070bd85",
-          "selectedSha256": "1c4b7dead04d0693e53d0c47f97080b244e951a52ada1652edec0af6d1573563",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "800236d031b6ce6c68c728109f7af35f55dcccfdeeb8e88ee253d4b5301624e1",
+          "selectedSha256": "73dd67f81940c108ec7619d2aede8cdb5afd01effa23bfe5712ddb891a28d115",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
         {
           "slug": "nimbus",
@@ -329,11 +344,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "325afd77fdd5e474f97a9118a44d5c7b6230dc30a54baf9c2ce0f448578fdc12",
+          "configSha256": "bcb410b5510d27ba9459d84ec9c21aad8f1d281127f944c779a2a409bb76224d",
           "screenshot": "artifacts/qemu/nimbus-uefi-1920x1080.png",
-          "sha256": "77f6505a76fb07c1aa33395de2a4534d6ccae3a4d862ece77bfe0d85b1e2ef45",
-          "selectedSha256": "cb81bbf9f8876f916eeb69d2c25c0e8d8d9a565219c8cccc7f2534e64d4ce184",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "3ed329f3148fd754c3509081d7c64dc838a72df4feb03d27b17975156829d5bd",
+          "selectedSha256": "98de76f90cc4fd126f3162a62f4f6cfe2aeb8d22b322e2667b581b7cc8d6da21",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
         {
           "slug": "nimbus",
@@ -342,11 +358,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "325afd77fdd5e474f97a9118a44d5c7b6230dc30a54baf9c2ce0f448578fdc12",
+          "configSha256": "bcb410b5510d27ba9459d84ec9c21aad8f1d281127f944c779a2a409bb76224d",
           "screenshot": "artifacts/qemu/nimbus-bios-1024x768.png",
-          "sha256": "2fa3b5bfb3c93b336ad470b48dcc5d48b14dcc6250beb3a043cec3285d122dd0",
-          "selectedSha256": "6f4d0b057cc74bbe107ff7e92d916f81e44af8701ef0afc5ee40014bae445adc",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "4ec89aeb428867ddcbc78f50e33037f8b9e64bf2a92b859f8e187809e4ead19e",
+          "selectedSha256": "0f53274eaeb48032aa6805599bf2e81dc95e640d4b7663a2d8f76b35b40ee569",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
         {
           "slug": "nimbus",
@@ -355,11 +372,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "325afd77fdd5e474f97a9118a44d5c7b6230dc30a54baf9c2ce0f448578fdc12",
+          "configSha256": "bcb410b5510d27ba9459d84ec9c21aad8f1d281127f944c779a2a409bb76224d",
           "screenshot": "artifacts/qemu/nimbus-uefi-1024x768.png",
-          "sha256": "5001e884b84b0bcfc76168dc47cb1be52415c983eab30d04e1159144e2ce9f3c",
-          "selectedSha256": "2e9d2496dbd73d7048d084d0e2281a889d838f5220f287fcff6dbfbb7f50f9ef",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "05909708a8ca8fe27d2fc558f6d81bf2e1def30dfa0257eb89da28273a89a9f8",
+          "selectedSha256": "9d2071d784e0d1c767cbe1fd7a1557bff5f03a5b2a3e63f199453c51a0599f64",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         }
       ]
     }
@@ -407,11 +425,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "b5bc6ed3aa93e0fe889a7dc14d06cf82129fd3da976ee05d216bc8a96ce59338",
+          "configSha256": "a375cad9a21ed2e237849a3ecdf4d5bd26212c9eef27e5fbf3e893b2904543cc",
           "screenshot": "artifacts/qemu/street-bios-1920x1080.png",
-          "sha256": "4dc8d1cceffdfc99704c97d3b538ef882b1a2e242d4269cecfd1af95e5b82494",
-          "selectedSha256": "6a378d2569d85f519086c1173cc38773bd7d9aec7cc5fa366b9b98e50c945c0d",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "0e31817704fc83f731507548398efb2e23e7db6a8e9bbcb10ec3f896f39d4d56",
+          "selectedSha256": "e67f716ee68182f96eea954777c72341f50898715d284d3807c0f62f867e7397",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
         {
           "slug": "street",
@@ -420,11 +439,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "b5bc6ed3aa93e0fe889a7dc14d06cf82129fd3da976ee05d216bc8a96ce59338",
+          "configSha256": "a375cad9a21ed2e237849a3ecdf4d5bd26212c9eef27e5fbf3e893b2904543cc",
           "screenshot": "artifacts/qemu/street-uefi-1920x1080.png",
-          "sha256": "66d0e9c02d9a85d47720d11a184858d79a37d0490351707f6a52077ccec571d7",
-          "selectedSha256": "1dc31829ea6cedf23b95f02f0dd49a3b69b67ea394750eef486814c91f79936a",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "35b41cd979d6d3472e377d28eed137e710f1d99560a08f6c5cc6d15d8a7d40e1",
+          "selectedSha256": "ed1fd1b74bfde37043f79ce6f5d3ec7c75f40f608b499bb2512867bba7e87286",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
         {
           "slug": "street",
@@ -433,11 +453,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "b5bc6ed3aa93e0fe889a7dc14d06cf82129fd3da976ee05d216bc8a96ce59338",
+          "configSha256": "a375cad9a21ed2e237849a3ecdf4d5bd26212c9eef27e5fbf3e893b2904543cc",
           "screenshot": "artifacts/qemu/street-bios-1024x768.png",
-          "sha256": "bc56b5d8e3b0e7df649334ebf1421b317a52ae689d6c51d9d6b5a5199afa8bc3",
-          "selectedSha256": "cea310a7d687a0a33813c556782613e0e2a600a640cf2845fd9087af12431949",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "27c27fb5205bcce0ac68f54d5591f767b10d2397e614be918d2ef9aac791413a",
+          "selectedSha256": "5c8130925203aacc34abba12901c80018339802ac97446f9d3c55132699c3cd3",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
         {
           "slug": "street",
@@ -446,11 +467,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "b5bc6ed3aa93e0fe889a7dc14d06cf82129fd3da976ee05d216bc8a96ce59338",
+          "configSha256": "a375cad9a21ed2e237849a3ecdf4d5bd26212c9eef27e5fbf3e893b2904543cc",
           "screenshot": "artifacts/qemu/street-uefi-1024x768.png",
-          "sha256": "a0fcd09514d156c80a263a3a2020ac98e19e08a7e94feb3f9438c2fb72c9542b",
-          "selectedSha256": "26b58b827c15fe86ea7535ae278065dc44e31f399af4e5714d3aa4912666d628",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "fdb152b7c0c3bbd1889f0507629248f57a3782b2c72f42043496c82484a8477b",
+          "selectedSha256": "a03ece12cd6e24565aa648b396ec6c01395f4766d8ceead9ce6d84fb4fac464e",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         }
       ]
     },
@@ -501,11 +523,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "dfa569186b6d040ff60a1b00eb6779ab599122458a1eec05c29f8f15687a2042",
+          "configSha256": "442175809edc3f25e17274d5f30c6badf146c71322322a36729884bcdab19af2",
           "screenshot": "artifacts/qemu/gas_station-bios-1920x1080.png",
-          "sha256": "b313e441d338028a6b5b8ebe5332aa66d734615d94f3e80fa5638ba423a2f353",
-          "selectedSha256": "222aca2487911fd6dfe29bc1ce49e0c981abdbf7170f298575595a44b0b66dce",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "7cf86670a2557f826119a48d68de27cc8e57ccf6bc112291edcfff85c5a3efae",
+          "selectedSha256": "f28b02b8c3a97414b60cb752a06d3c6ae34f162381bec63bee6f95c324279aaf",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
         {
           "slug": "gas_station",
@@ -514,11 +537,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "dfa569186b6d040ff60a1b00eb6779ab599122458a1eec05c29f8f15687a2042",
+          "configSha256": "442175809edc3f25e17274d5f30c6badf146c71322322a36729884bcdab19af2",
           "screenshot": "artifacts/qemu/gas_station-uefi-1920x1080.png",
-          "sha256": "1f2cf8f8507aa4649062eb9cd1dccab7b30434cdae88e336aac6bf2b13fb4bf0",
-          "selectedSha256": "92b175657115a6040dedd0978eb0897954320973e74f563b3af0d0559767cc5b",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "26c51cb6a645e524339f144fc5c0a33d90b300f859695366ca10356596fd29d6",
+          "selectedSha256": "651e422781e315cd65246f04f5ef1e332c94be56c4871e58f5ef3dc7b9746da1",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
         {
           "slug": "gas_station",
@@ -526,12 +550,13 @@
           "resolution": "1024x768",
           "entries": 5,
           "status": "captured",
-          "visualReview": true,
-          "configSha256": "dfa569186b6d040ff60a1b00eb6779ab599122458a1eec05c29f8f15687a2042",
+          "visualReview": false,
+          "configSha256": "442175809edc3f25e17274d5f30c6badf146c71322322a36729884bcdab19af2",
           "screenshot": "artifacts/qemu/gas_station-bios-1024x768.png",
-          "sha256": "45ddb6b287b70c4313b1f99b2183063123e141bfae20713188b10c899547da6b",
-          "selectedSha256": "5fbdf0c8edd95137e671029a6358c252263ef1ac2a6a98af6cf36c4bac9b3851",
-          "reviewScope": "full-size screenshot"
+          "sha256": "c1f5c05cbc6612542a64d0b86e1588dfdcab443127f6af13aad60040ff292d0d",
+          "selectedSha256": "209a1d383167f2e9cf27c6f4601b2894467f22cb9332985dc33003663dc8ec00",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
         {
           "slug": "gas_station",
@@ -540,11 +565,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "dfa569186b6d040ff60a1b00eb6779ab599122458a1eec05c29f8f15687a2042",
+          "configSha256": "442175809edc3f25e17274d5f30c6badf146c71322322a36729884bcdab19af2",
           "screenshot": "artifacts/qemu/gas_station-uefi-1024x768.png",
-          "sha256": "2a2a3765fa1997b3cb40899e5ee7ac1a91f4a02e6ce54ae23707246f3f9c8ba8",
-          "selectedSha256": "10cde48cc7126e21f2a52f75be1f53b2f7a3d10dfd1fbbe6d0a5cb3a72e178cf",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "07b966ad0c649309334375b3a158f928165e1ac5b62c2947daa0614a2e0b733b",
+          "selectedSha256": "0fb531c53a7973dc3271f033b2f07445080d7b7befb2aefb9f0123b224f4df9a",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         }
       ]
     },
@@ -595,11 +621,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "3c5c7a23342b3ae85bbea8953ea2a6982572a0c4e4ccc441816a1300f35ff24e",
+          "configSha256": "e7cdee47fcb45fe9cd21fc8975fcf9426367101b384413ff3adaf2c711d1a9c0",
           "screenshot": "artifacts/qemu/bmw-bios-1920x1080.png",
-          "sha256": "0da721a24f051620cc204b5b8f842562b20d4cf2796210d09e5f0acf730b6489",
-          "selectedSha256": "5739f409bbe2554b1716f862fb85bd5be2c32dde45d05a1364df1ba5553aa240",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "c6f9272889f67f6159ce1adb6fdad87942cc427f964bd5c419fc4e45cfd00e17",
+          "selectedSha256": "55dc45861d5e9449270225d411e03b2da6a6eae5197bae1897f9bbad337907ad",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
         {
           "slug": "bmw",
@@ -608,11 +635,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "3c5c7a23342b3ae85bbea8953ea2a6982572a0c4e4ccc441816a1300f35ff24e",
+          "configSha256": "e7cdee47fcb45fe9cd21fc8975fcf9426367101b384413ff3adaf2c711d1a9c0",
           "screenshot": "artifacts/qemu/bmw-uefi-1920x1080.png",
-          "sha256": "a244a41fa8e7839629fcba9eae4901f59e60281ea29e7357c474d073828c0711",
-          "selectedSha256": "4ad87209b0a4341e8d9661ad0e48a5977e665c888d6f90ffc7bbfd0d6ff0fa2f",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "bd8110bf452e5a2d837dafa53c3a38012c78e58f0ab42d96d235f996affb44b4",
+          "selectedSha256": "59ad55980173d3bcc826eb202b15caf43cd08029b388e84bf65516a12e8fd072",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
         {
           "slug": "bmw",
@@ -621,11 +649,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "3c5c7a23342b3ae85bbea8953ea2a6982572a0c4e4ccc441816a1300f35ff24e",
+          "configSha256": "e7cdee47fcb45fe9cd21fc8975fcf9426367101b384413ff3adaf2c711d1a9c0",
           "screenshot": "artifacts/qemu/bmw-bios-1024x768.png",
-          "sha256": "269f32aedd88541cbf1b00e8df67b719d651ba0c231d4b748ea8e39acd805b95",
-          "selectedSha256": "32581fae7b30b82b65726112dad3034c61e87fbfec5fcb258e8864fb7bb421d6",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "4dd0525c0270d181d5fa0b1f2eae27a651f81d15f01501a8f8eb046ece6a3dcd",
+          "selectedSha256": "7641f04ab0fb2ce2479a13c2648a2bb2cde0d2fd9113f3d87c574ace53208645",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
         {
           "slug": "bmw",
@@ -634,11 +663,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "3c5c7a23342b3ae85bbea8953ea2a6982572a0c4e4ccc441816a1300f35ff24e",
+          "configSha256": "e7cdee47fcb45fe9cd21fc8975fcf9426367101b384413ff3adaf2c711d1a9c0",
           "screenshot": "artifacts/qemu/bmw-uefi-1024x768.png",
-          "sha256": "fdddcaf6a748bb0a61bb99cf0a809df9444be549021965c350c95722929328a4",
-          "selectedSha256": "c915666cd97a9d094e3f3053fffd38f6824cdb059c3a61a13c564d39ef3f6f29",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "ed855ce9ab6141da4448ee8a3c29a437a102fc32961d7ab7a228af14e456f0d0",
+          "selectedSha256": "1126ac93892c2e179f010a5c9c66db1d8ca17cd492c7b4ce5a254e5c12c6adf9",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         }
       ]
     }
@@ -687,11 +717,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "55a945cdd06d79f6148b010c8dc7f2bb025e3c8c6f3e3eb0e3adc085fb594c4e",
+          "configSha256": "b3f29503f6750273fddb4f868d832956306f18cdd8dad41b1649b0a6ffdd4a3b",
           "screenshot": "artifacts/qemu/celebrate-bios-1920x1080.png",
-          "sha256": "727478ec2d1db131607373478c012f1c748e2672591d684faa7ce553d40c9f57",
-          "selectedSha256": "5cdf079ad98abccb52eb6e90e8ccfa01d9d665f4d4a92f555939e30b5a743082",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "1cb33e90a1efa5777e4c347c9b3cdba0288240bb081cd3e39a42e0fac011e0dc",
+          "selectedSha256": "8d92e4ed407182b8c6f551af39c6bcacf6205f538e3c42341414b30b8c4ac03b",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
         {
           "slug": "celebrate",
@@ -700,11 +731,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "55a945cdd06d79f6148b010c8dc7f2bb025e3c8c6f3e3eb0e3adc085fb594c4e",
+          "configSha256": "b3f29503f6750273fddb4f868d832956306f18cdd8dad41b1649b0a6ffdd4a3b",
           "screenshot": "artifacts/qemu/celebrate-uefi-1920x1080.png",
-          "sha256": "2d5c839c046573dff2ef3bedef0d76ca735b20bdd2519b5b193a285c51e51cd9",
-          "selectedSha256": "41dcfd393c84843c76ddc1600bbd2852bb96f131a4034e3f8060d59d226660a1",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "4f7e5a72c789f580a788bae56aba1055cba24999dcb799a760b8ae4c86b086ef",
+          "selectedSha256": "f521f5504bbd192f962c1519d3fc8b8dccbdceb466151ed619fc32691f3faadb",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
         {
           "slug": "celebrate",
@@ -712,12 +744,13 @@
           "resolution": "1024x768",
           "entries": 5,
           "status": "captured",
-          "visualReview": true,
-          "configSha256": "55a945cdd06d79f6148b010c8dc7f2bb025e3c8c6f3e3eb0e3adc085fb594c4e",
+          "visualReview": false,
+          "configSha256": "b3f29503f6750273fddb4f868d832956306f18cdd8dad41b1649b0a6ffdd4a3b",
           "screenshot": "artifacts/qemu/celebrate-bios-1024x768.png",
-          "sha256": "0b335b90e99bd3eab77dbf641ad95e91f513349ec64a2366f5869c338713b1c3",
-          "selectedSha256": "c875dd7ff7cd7b5661f649a74a3fbfa817bf3c3ffdec0ceb73685167bd39264b",
-          "reviewScope": "full-size screenshot"
+          "sha256": "43aeed8c901243f0cad618992aa6457c403975dfb2e01d79ac3887a16bddc694",
+          "selectedSha256": "06b4414cf2e5781bf006f96bddf5120f442c23f2f6ff39de12f60f4a0b9b45ea",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
         {
           "slug": "celebrate",
@@ -726,11 +759,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "55a945cdd06d79f6148b010c8dc7f2bb025e3c8c6f3e3eb0e3adc085fb594c4e",
+          "configSha256": "b3f29503f6750273fddb4f868d832956306f18cdd8dad41b1649b0a6ffdd4a3b",
           "screenshot": "artifacts/qemu/celebrate-uefi-1024x768.png",
-          "sha256": "83a92c85eb190937c89f83a303b217457db5c30147d5c85c5d8bc2722c4b2ba3",
-          "selectedSha256": "df79f977f2d82ad139880d2fe95eb8616bb5e120d06db3aad85d3a53ea7fa5da",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "8a9501627fdf1e4062c03aecb264863df5634dc76f346870ba734ee7b02319ab",
+          "selectedSha256": "f88ce83ad4a347b345ea5afce21a35f9867e219e70b6a28ce6f19bfe731d91a9",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         }
       ]
     }
@@ -779,11 +813,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "23daf027d2e1a3d414e20f9d8af6f062ce090fa4f63de9ed01907a1eaa65e1bb",
+          "configSha256": "16dfa9203d0da3a54ce959cc64e6c026a22b85ebfb1f2bebae701f0ba6b8a765",
           "screenshot": "artifacts/qemu/ben-bios-1920x1080.png",
-          "sha256": "f68f39284b35477dea06f160d576ba984834655ba54d96dd4fc8759e3b675d42",
-          "selectedSha256": "7214d55b8c84ff92756c588715fa69f4f332b79086f93c46a2bcd59eda8a7add",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "ef32e401d4a4b09867efcd92360fafafe1835ebc55a38c6b3404b0f48c1be99d",
+          "selectedSha256": "0f049166a5d70da56d8bf45a919b36b83ef404240881205f713923a15a666c04",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
         {
           "slug": "ben",
@@ -792,11 +827,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "23daf027d2e1a3d414e20f9d8af6f062ce090fa4f63de9ed01907a1eaa65e1bb",
+          "configSha256": "16dfa9203d0da3a54ce959cc64e6c026a22b85ebfb1f2bebae701f0ba6b8a765",
           "screenshot": "artifacts/qemu/ben-uefi-1920x1080.png",
-          "sha256": "fa38ee4ffa47a293cff3d839b4909c30a89c63baa85d53f325f4eefca3698607",
-          "selectedSha256": "a93feb8aca27d701d025c0289ff4ddbadbf7cae86db6f0366c16f137c0424c3f",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "a8db0882e0e1e43b9ca3cc1a0f2fc236b73c6fb3c2f55ffd3c28eaa948ca9164",
+          "selectedSha256": "899bc538674b7bc4a74da5efb720c18783f481ebc2e476e1753761983d623fe4",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
         {
           "slug": "ben",
@@ -805,11 +841,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "23daf027d2e1a3d414e20f9d8af6f062ce090fa4f63de9ed01907a1eaa65e1bb",
+          "configSha256": "16dfa9203d0da3a54ce959cc64e6c026a22b85ebfb1f2bebae701f0ba6b8a765",
           "screenshot": "artifacts/qemu/ben-bios-1024x768.png",
-          "sha256": "9d3df8f503da0662acaf58688d07a087e9750a706a133819306c7cd247e9795d",
-          "selectedSha256": "dc6eb9c27b82147a980f5ac6d7317941a3da93a160f9c4f03945848e567afac1",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "0fc99ba708e50f5d2a37148466713bb249876d6b3bf724486a35deb885b618f8",
+          "selectedSha256": "b0a074b26c2ecdf7546f273ee2326086d76e8878d3837ccb672c8ef42456bae2",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
         {
           "slug": "ben",
@@ -818,11 +855,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "23daf027d2e1a3d414e20f9d8af6f062ce090fa4f63de9ed01907a1eaa65e1bb",
+          "configSha256": "16dfa9203d0da3a54ce959cc64e6c026a22b85ebfb1f2bebae701f0ba6b8a765",
           "screenshot": "artifacts/qemu/ben-uefi-1024x768.png",
-          "sha256": "9884aebceea59015b3b4a99dd66a96b5cb1a3f7f1ee452f2ac52d333446d7ded",
-          "selectedSha256": "060f5a9f1d20afccc8d90d5d00aca86a36dd5a9019355e5e333d2b91c935314d",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "570b5b5210d3fef0fb0c4e4a6e58bd6ed405325bb81ce34c83cc23c7c6444d72",
+          "selectedSha256": "da8806a3dcf68955c573a359ed6002f71318d641af2f339af33f87377a20295f",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         }
       ]
     },
@@ -874,11 +912,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "14c8d9a7707563c030ef42fd95e1653c8817d8a69208b8882ec29cca63feb5f8",
+          "configSha256": "d21df0f1fbb2a11e0d263778fb11592cf99fba5fb7f364b367d331312e7a7e07",
           "screenshot": "artifacts/qemu/noir-bios-1920x1080.png",
-          "sha256": "42ea139b56c466f9b1ef8f5f7566e77d1d3a37c287053cbf480470ea7ff01e21",
-          "selectedSha256": "a7cb9577ea54b212341f70d1e814ed40c394e2eb6797c664ba7ec53b1a53db8e",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "e4531d258fd1ce26c1a67f7468ec2d350ffd09f9e67fd242cd29d1bf2ff99471",
+          "selectedSha256": "c82c2eae2af56ca06aa59ab656c390468ab8fe79224499c41558bb8feec480d8",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
         {
           "slug": "noir",
@@ -887,11 +926,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "14c8d9a7707563c030ef42fd95e1653c8817d8a69208b8882ec29cca63feb5f8",
+          "configSha256": "d21df0f1fbb2a11e0d263778fb11592cf99fba5fb7f364b367d331312e7a7e07",
           "screenshot": "artifacts/qemu/noir-uefi-1920x1080.png",
-          "sha256": "e87f4cc1911276d692c542b3e9e83d3c5b9f2f9f7b30703f6aab594d558be368",
-          "selectedSha256": "bb5a6793e7cd9be18d0dfd52bcb059a8a585bedba3894fc935b2b1b3f66e3813",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "fdb9268cc074a07d44e1264d91e62e6d6b1dec44c03da50a34018c86604641c4",
+          "selectedSha256": "948dfd2658bdc20f0fb58e67ce6dcb83638066313f40a8f48ebf616b032d3702",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
         {
           "slug": "noir",
@@ -900,11 +940,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "14c8d9a7707563c030ef42fd95e1653c8817d8a69208b8882ec29cca63feb5f8",
+          "configSha256": "d21df0f1fbb2a11e0d263778fb11592cf99fba5fb7f364b367d331312e7a7e07",
           "screenshot": "artifacts/qemu/noir-bios-1024x768.png",
-          "sha256": "0b804a03a2943420f2af723dba6fde9e8f6c10ed0fd5985155982a3938ef9474",
-          "selectedSha256": "a0a6a0e55d745eeb094b7afd38e5c785c7349253c0d322f91656819b556046bc",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "e594b9bc32b6a3d20eb137553e71e50d491fb828ac5fee221ef614654be9b0c8",
+          "selectedSha256": "c36442c314007451806ac4364c043f8722d25f5213cee1a3d0f7dbd98f534413",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
         {
           "slug": "noir",
@@ -913,11 +954,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "14c8d9a7707563c030ef42fd95e1653c8817d8a69208b8882ec29cca63feb5f8",
+          "configSha256": "d21df0f1fbb2a11e0d263778fb11592cf99fba5fb7f364b367d331312e7a7e07",
           "screenshot": "artifacts/qemu/noir-uefi-1024x768.png",
-          "sha256": "eb25e5dc121a1742aad2850bb052e1f1adc1364ea1dd5911a67b29cda3f0b79b",
-          "selectedSha256": "301aba979309cfca1a0b140d8db5963681f8a4b6fdcfd861d0c4a2a3680c0a06",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "90922f94ac4542d68af647d155e42dfe978665961db1606c056ff1ea637f4647",
+          "selectedSha256": "3443061394bb08754f1e88b40f985b643ef9f1be355f4d615336f46eb081f52d",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         }
       ]
     }
@@ -965,11 +1007,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "fd66654aef22d9b8971c75f56d026f66aec9d3dd156812ced1b92e904a5ea31e",
+          "configSha256": "b5f29aecbf834c3ba4e0f39f33d7d41f566ec7d743884db3b43a23026c3aebfc",
           "screenshot": "artifacts/qemu/motorcycle-bios-1920x1080.png",
-          "sha256": "b78ccc10dc77640a0a19ea5d4585e1cf18f1ed4ccdb27857c223c9adecb80e01",
-          "selectedSha256": "5d32ac5f12577c14adc6e94b50346ba654e3cab7e02cbe1e74a72facb301d3d9",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "dcb2f76a07ffd237d64939dd55145f1d1b8ad0c4ea3390c3a898618834e14dbe",
+          "selectedSha256": "d378e42569fb59326ccc2b710e59863bb67be687f7a5b7782bab31d9411bae49",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
         {
           "slug": "motorcycle",
@@ -978,11 +1021,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "fd66654aef22d9b8971c75f56d026f66aec9d3dd156812ced1b92e904a5ea31e",
+          "configSha256": "b5f29aecbf834c3ba4e0f39f33d7d41f566ec7d743884db3b43a23026c3aebfc",
           "screenshot": "artifacts/qemu/motorcycle-uefi-1920x1080.png",
-          "sha256": "339d85aebe17ae5ecaf7b1a523f61bed985a5ec276c902c966d20eb0b862d038",
-          "selectedSha256": "f2ab50477d901e18c7da28e6d18f66d666e4aac0af0d409cda9b36a067688e07",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "e9c7ed1cc6b24556d20f1a14d5746c63fe2a2cb2d29bea46635581efbf6bdc4d",
+          "selectedSha256": "7c2ad2b213240ef61c13583597598637a3910973f54d25a2737a5004972a032a",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
         {
           "slug": "motorcycle",
@@ -991,11 +1035,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "fd66654aef22d9b8971c75f56d026f66aec9d3dd156812ced1b92e904a5ea31e",
+          "configSha256": "b5f29aecbf834c3ba4e0f39f33d7d41f566ec7d743884db3b43a23026c3aebfc",
           "screenshot": "artifacts/qemu/motorcycle-bios-1024x768.png",
-          "sha256": "b98d1efb1c981d3abda5ce0a3503a85fc93ca1a0209085f1ba009746787017ba",
-          "selectedSha256": "6bd8e317365603337593cc0a2bbca5881cf50efc335b9a59c35b2fd208b0e806",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "1e95c36c03cd020362f4a434f5e21b0fdfafb5e8b0c245cf3ee4ea7bda49926c",
+          "selectedSha256": "de380941d9aef59ee44059bd7683fc02d0fb39ab5e04018b1842927ecd03d7cc",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
         {
           "slug": "motorcycle",
@@ -1004,11 +1049,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "fd66654aef22d9b8971c75f56d026f66aec9d3dd156812ced1b92e904a5ea31e",
+          "configSha256": "b5f29aecbf834c3ba4e0f39f33d7d41f566ec7d743884db3b43a23026c3aebfc",
           "screenshot": "artifacts/qemu/motorcycle-uefi-1024x768.png",
-          "sha256": "a1ece72ca57ae65ae71cb1c98faa8927a80d9748669ce77a141096c935d02b26",
-          "selectedSha256": "65324612feb84471e4d8b04e762cc2a944d791d11c1e68989ddf6ab8f5cee34c",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "26579a80cb4be4f6eeafb5e83f7dd569c5e53a95a17eda0fe1802c4840a4f4cc",
+          "selectedSha256": "c12939ec2b33967d8e63375b464bf7a2627c9063846210728dd855a5445eeae2",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         }
       ]
     }
@@ -1056,11 +1102,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "6b2413c3bbc17fa82ac6fddba2e6ed7e307f82fd97e1feca56eec38183a2bb9e",
+          "configSha256": "0eb3dd8d907aba512fc8a05763bc554fdbfaafa5b71973f616dfaad61c73881b",
           "screenshot": "artifacts/qemu/spider-bios-1920x1080.png",
-          "sha256": "314066b739ea8a3835dcf390189cb8e042fe17bf707f6525191093c6c23c819f",
-          "selectedSha256": "d4afad278379840da916b8ce113fba5f41a9dbd957c600de3dc9cbe7aaaaaaba",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "621c78e81ede2f765931ffdedfd5654db37c9dd456d7eb8e7ace0319b5cd3836",
+          "selectedSha256": "0ca3caf0382835aef1c519435465f4739f7f482448523727d75b2ae29c372fcb",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
         {
           "slug": "spider",
@@ -1069,11 +1116,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "6b2413c3bbc17fa82ac6fddba2e6ed7e307f82fd97e1feca56eec38183a2bb9e",
+          "configSha256": "0eb3dd8d907aba512fc8a05763bc554fdbfaafa5b71973f616dfaad61c73881b",
           "screenshot": "artifacts/qemu/spider-uefi-1920x1080.png",
-          "sha256": "a86ca6be768982f60dad5038f501c29a51ba7e51217ccd32261cf7ece3bec243",
-          "selectedSha256": "d7b5f62e538039c8bde4a1c0ac67a25cc1020b4e85cd62bd055400d72d42701d",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "c631d150cac9325ee9a07a33a4417f1c91daec957f0d99188bddd464a67d2537",
+          "selectedSha256": "1fa101030a3266c86cfb1a5d1acd04f21576137300f6bf7d327d9a4be53a6df3",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
         {
           "slug": "spider",
@@ -1082,11 +1130,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "6b2413c3bbc17fa82ac6fddba2e6ed7e307f82fd97e1feca56eec38183a2bb9e",
+          "configSha256": "0eb3dd8d907aba512fc8a05763bc554fdbfaafa5b71973f616dfaad61c73881b",
           "screenshot": "artifacts/qemu/spider-bios-1024x768.png",
-          "sha256": "337dff31bbf6281c80c922763d0501f69594a23d97ad30485b7d4a8f56e40297",
-          "selectedSha256": "e238ed5490fe6fe80cc5c26406ad98cc35117cd641e9a42b8eb5092b224c112b",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "82751c9c296db646320eac9edfdb653739c9209e78a9b4552e1b917232a0d6e8",
+          "selectedSha256": "59af76d4583759c6f209be75d402ece5dcf09a2f832ee7b2c157d6c633ffcdec",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
         {
           "slug": "spider",
@@ -1095,11 +1144,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "6b2413c3bbc17fa82ac6fddba2e6ed7e307f82fd97e1feca56eec38183a2bb9e",
+          "configSha256": "0eb3dd8d907aba512fc8a05763bc554fdbfaafa5b71973f616dfaad61c73881b",
           "screenshot": "artifacts/qemu/spider-uefi-1024x768.png",
-          "sha256": "fa59ff593429020aeed5f4b9cf81c778f38bbda609368e3343f284e9feadf8ce",
-          "selectedSha256": "888d6263689b51470cb88a6fb88555fdd156e38ef59afda8ced6d50a50fdac80",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "b0e457827f7708bf2e1df009133f0b192a33bdf21bb9e9878327032fbb7c0c80",
+          "selectedSha256": "4f56d19a2207bf2f0b66a11aa2c2c5a232754a04a31d7f35ced0a76a63158fc7",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         }
       ]
     }
@@ -1147,11 +1197,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "3504af59066b51d940d8649147cad83f8a84432b6961390bc58e37138f24568e",
+          "configSha256": "1a0f8d5648d85de5964122da0b7551c62fae3dd606d7d71c48b6fb1a413f9d85",
           "screenshot": "artifacts/qemu/comic_spider-bios-1920x1080.png",
-          "sha256": "0b0ed609be4023df4426cfb6398e456ce5c7170b86c387d5c620131394b78209",
-          "selectedSha256": "1e715843c3dc4877ec6f24b7a19218421087d9b11cc208ec99798b8a66f13360",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "aad78b027a70515f455c725012486f8dc0c254074f1bb5a6e5e57c018d3e63fc",
+          "selectedSha256": "bba0081e169bb59f7ec6e930c29e31fac2423a95a8c1120bb8f50842b91697a5",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
         {
           "slug": "comic_spider",
@@ -1160,11 +1211,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "3504af59066b51d940d8649147cad83f8a84432b6961390bc58e37138f24568e",
+          "configSha256": "1a0f8d5648d85de5964122da0b7551c62fae3dd606d7d71c48b6fb1a413f9d85",
           "screenshot": "artifacts/qemu/comic_spider-uefi-1920x1080.png",
-          "sha256": "3a78d69eee4efe4c505837cce0c8bdf79f761d5bf37b0afde38fd0dbfa5bac7f",
-          "selectedSha256": "eab3f62bd00194a3b20795138a00d929555f94731f05ce32a2d4caabfeb1c4b8",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "89a2c19ed8c6d04b82573ddc7e91ef23d14ae9d1ef099dcc2c77a8f0720e0005",
+          "selectedSha256": "19fbafa897c91a98d9ba3ee9511f4f0734ceaea3d3c6b0e5b9a3b071189b0390",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
         {
           "slug": "comic_spider",
@@ -1173,11 +1225,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "3504af59066b51d940d8649147cad83f8a84432b6961390bc58e37138f24568e",
+          "configSha256": "1a0f8d5648d85de5964122da0b7551c62fae3dd606d7d71c48b6fb1a413f9d85",
           "screenshot": "artifacts/qemu/comic_spider-bios-1024x768.png",
-          "sha256": "d6295edbfb41762a902e0eb3d4094d2cc97a5c58f362aae0ba97e8869f6ad9e8",
-          "selectedSha256": "0cbaf0082b0fc68a77d4367c9b824657d2cce9d3738a2e26f172f244e2dd7a75",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "9ac79c49819f35f24fcea500e83ffd49c73115f008baa61f7e56932891d4c937",
+          "selectedSha256": "bb4aa2107fb8e991dd530fd63bfb979ae93b6bf9d04fe54a25386af473405f96",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
         {
           "slug": "comic_spider",
@@ -1186,11 +1239,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "3504af59066b51d940d8649147cad83f8a84432b6961390bc58e37138f24568e",
+          "configSha256": "1a0f8d5648d85de5964122da0b7551c62fae3dd606d7d71c48b6fb1a413f9d85",
           "screenshot": "artifacts/qemu/comic_spider-uefi-1024x768.png",
-          "sha256": "fb409536ef73217e500940e726ab68dcd65f2efe6f7cfbbb2550dd116141d483",
-          "selectedSha256": "2499770b921eb05b7bd56b7fd2bddd52a3e2002fc298f7a6b06970cff869b837",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "e159edf0f445c4b4e421c85941471883f820e6b5fb47a7b29fb6beda4d6bb6f5",
+          "selectedSha256": "f295a8e393417e30e0ad38b33572367327a3e6c4faf90cf4a6a6cadc8d14b321",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         }
       ]
     }
@@ -1238,11 +1292,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "4b0b64dcdc7894cd3dc0a58c733adb70f168e0a9b68a097c240173f5b1ef94db",
+          "configSha256": "6af2321c3028c539d9775868233c233e92bec53160038da3b7d964bf8899d76c",
           "screenshot": "artifacts/qemu/bmw_gtr-bios-1920x1080.png",
-          "sha256": "ae8d7d01b7cc2cd6660dff01b62cf1644382edf81f03520622928b45c7959c3e",
-          "selectedSha256": "072deb78abe556cfd9b5099431e2c7af23c34f1cbc0a91d9109d459058e9b69d",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "2d25c39a5f4668d4bb698ed58f0542b701dddfcb209a0e3aea35e16c120a79c5",
+          "selectedSha256": "52365dc97b72ffb15522d08008aeca15f33d8cf95a3bd13870f62894f66fd7cf",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
         {
           "slug": "bmw_gtr",
@@ -1251,11 +1306,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "4b0b64dcdc7894cd3dc0a58c733adb70f168e0a9b68a097c240173f5b1ef94db",
+          "configSha256": "6af2321c3028c539d9775868233c233e92bec53160038da3b7d964bf8899d76c",
           "screenshot": "artifacts/qemu/bmw_gtr-uefi-1920x1080.png",
-          "sha256": "9b2c4860b5768419603e699e6b5d43c05a0a85982b47a55b64b3d6b403461f5e",
-          "selectedSha256": "bf680390172188dc23364b33805319b37ca8751293cff2208819fd2bc80c84bc",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "8732d25abb1c1fce7a9e731a1453324418da9017c6be327ebe0f7c9f7bf0dd3a",
+          "selectedSha256": "ce64dac8015ad84b89f32eb022dc857f57c26fe26ab2ad1aa109debcba063421",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
         {
           "slug": "bmw_gtr",
@@ -1264,11 +1320,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "4b0b64dcdc7894cd3dc0a58c733adb70f168e0a9b68a097c240173f5b1ef94db",
+          "configSha256": "6af2321c3028c539d9775868233c233e92bec53160038da3b7d964bf8899d76c",
           "screenshot": "artifacts/qemu/bmw_gtr-bios-1024x768.png",
-          "sha256": "95f2037e7705f0958cd0e389b43184b7353b48b5b3ae6ce740f6a15e78130b12",
-          "selectedSha256": "d4136b2d2d0e49686b81727f7ab814bbf5db578a19f91fd203d09a983b6a0445",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "9776be257013e7b541a37b2a6db9ab3fd1d4aeb5d65ee201d991d13384fc08b9",
+          "selectedSha256": "c3f4a7fde87e198380628d03b76a7e78e9a8d5764c923dde900fcfa04f3a8d6e",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
         {
           "slug": "bmw_gtr",
@@ -1277,11 +1334,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "4b0b64dcdc7894cd3dc0a58c733adb70f168e0a9b68a097c240173f5b1ef94db",
+          "configSha256": "6af2321c3028c539d9775868233c233e92bec53160038da3b7d964bf8899d76c",
           "screenshot": "artifacts/qemu/bmw_gtr-uefi-1024x768.png",
-          "sha256": "7e3ee7213a594aa83e13437bacac6f3ac41f9f62d69c24b8f97c4b9c037959e2",
-          "selectedSha256": "65a8680fdd3be4d1c5375d2413b71e62403959208e7d8a79397c93b3c3d22d04",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "356d6892317e372fd37b5f5fb1444cb062efb4bec0e7d72561fd70d044c898fc",
+          "selectedSha256": "47ab461d9b5812e4d8cdcf28a48051d9d82fc0ceabb2995e46d90e00419ad674",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         }
       ]
     }
@@ -1329,11 +1387,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "c3b02ec7ba7607ad1342777431f207e26531e4599fb225b8eb44074b67a89080",
+          "configSha256": "dbc9427408dd7488645202208e482353c24c0cbefaf3f322bee1b0cca44f6a9c",
           "screenshot": "artifacts/qemu/money-bios-1920x1080.png",
-          "sha256": "8cc9dfd0eb4c39f8ef1b70981012a10d9fc3b4c2f4db611e7ebd2f8d96cdf372",
-          "selectedSha256": "93a7065a13bc04aee167ecfcc3f050aa24702d51bf36a02b177503d8fc9bd3f3",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "b299e1733157a43b251426cdddb44fa97281769eb03aef2a94cf132ce679f68a",
+          "selectedSha256": "c894e0a16e3d765a753070b26154f255a5c9eb239cb6dd868e577efb948768dd",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
         {
           "slug": "money",
@@ -1342,11 +1401,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "c3b02ec7ba7607ad1342777431f207e26531e4599fb225b8eb44074b67a89080",
+          "configSha256": "dbc9427408dd7488645202208e482353c24c0cbefaf3f322bee1b0cca44f6a9c",
           "screenshot": "artifacts/qemu/money-uefi-1920x1080.png",
-          "sha256": "a361d6bf06ad9d76074f1df19377de2f56c12bbafd634bc4ddf663f4f04f1130",
-          "selectedSha256": "1f58892ceaae7e76f39ab34571e82912359a067b9042f886a7b5fb2ba7c21d22",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "ab8c203a14ebc262aa03d09868391850ed68a4bf0a8348c3b5e334ffa49ba32e",
+          "selectedSha256": "9c7d41390f5b88619943dca4967cf260600029f55a660cc290fcd6c6ab55657d",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
         {
           "slug": "money",
@@ -1355,11 +1415,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "c3b02ec7ba7607ad1342777431f207e26531e4599fb225b8eb44074b67a89080",
+          "configSha256": "dbc9427408dd7488645202208e482353c24c0cbefaf3f322bee1b0cca44f6a9c",
           "screenshot": "artifacts/qemu/money-bios-1024x768.png",
-          "sha256": "9e146b80eb86b83ff2199b9a038bb347f1beefd4fbaf5e0c6d022242ba08e165",
-          "selectedSha256": "f7dba8ea19711ca105f5746e555d3868507b790f74adb7d34142d831bf4118a2",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "646ae152121eff03df008e6ef04a093fae0dfd3ac900b8aa1eee7d4f14e0c2a1",
+          "selectedSha256": "2f67bd9a393ffbc8a092ddd711c2df11245a2b841a5349c796fc09670a5f7ef2",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
         {
           "slug": "money",
@@ -1368,11 +1429,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "c3b02ec7ba7607ad1342777431f207e26531e4599fb225b8eb44074b67a89080",
+          "configSha256": "dbc9427408dd7488645202208e482353c24c0cbefaf3f322bee1b0cca44f6a9c",
           "screenshot": "artifacts/qemu/money-uefi-1024x768.png",
-          "sha256": "80936cc673c3e76359a7006b234d3de9806501072a4a3a8b225f5411de977ea0",
-          "selectedSha256": "62f98f80ae8e905eea22a92575efa10fd0473e1c14652c84bfd592d579525e79",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "f8a9b64a4e96d397c0ea826544cb9f138d573fbc74c2313882dd461fadb9c7d6",
+          "selectedSha256": "8be3f2497622e0f1aca4db57cf9d4f1e1c23687c0f9115d02ad1ad02b7aaad56",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         }
       ]
     }
@@ -1420,11 +1482,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "8e8a29f01fd04dc8594b92f57d17e3c61950aef357f59bf3d8b220be73a046eb",
+          "configSha256": "8c74a9d8c0af31dca6917d37ead158a4b8affe2021fe1a9501988e5e2dc59ba9",
           "screenshot": "artifacts/qemu/yorha-bios-1920x1080.png",
-          "sha256": "6576ed4048878e36b3f69ebd91305251f90b77d13a25bf5d6b985db3249439a6",
-          "selectedSha256": "428167212ea2c1a654b5a663f4dbf0ea58ebd1a571a8acb6e159fa3326250adb",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "394039a990c2403632ec3669d3e7538ec82a72f8d1fabbde0edd89435e645d00",
+          "selectedSha256": "503a727b74694fa073059df3e83971368b8ddd2088c6d986b6759dbc8799c4bb",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
         {
           "slug": "yorha",
@@ -1433,11 +1496,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "8e8a29f01fd04dc8594b92f57d17e3c61950aef357f59bf3d8b220be73a046eb",
+          "configSha256": "8c74a9d8c0af31dca6917d37ead158a4b8affe2021fe1a9501988e5e2dc59ba9",
           "screenshot": "artifacts/qemu/yorha-uefi-1920x1080.png",
-          "sha256": "834311a30402eaccc8111395350d8800e67504c4f65bf92a2aaca534e9c1f9a5",
-          "selectedSha256": "08085433d0e0f2d6679b24efac193e7cc699e495a819fb906dd0a2a8f29d2a20",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "ccbbe784e8d51171cf84307bbe4f869e50be1d2768800c3660412c6f5e43db04",
+          "selectedSha256": "79c03e733341f65d243f2dfd3b961f72e21fb408ada01b9a60469ad57d092db0",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
         {
           "slug": "yorha",
@@ -1446,11 +1510,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "8e8a29f01fd04dc8594b92f57d17e3c61950aef357f59bf3d8b220be73a046eb",
+          "configSha256": "8c74a9d8c0af31dca6917d37ead158a4b8affe2021fe1a9501988e5e2dc59ba9",
           "screenshot": "artifacts/qemu/yorha-bios-1024x768.png",
-          "sha256": "c8542500e07dbe699137ebe7a89df7de2f5b66e30b413536e344a68c89758c02",
-          "selectedSha256": "87552b0aced6fe309033ddc8cbc3004ff776ae80daabad1c399a6a1bb0bf2fca",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "f5d0fb65fc1cf6958faa02f60fbe7ee98201a8b22e4476f81b56773a6ba0e653",
+          "selectedSha256": "13a2e546b9730df45cf22b151021f26dd5b38c09ab5b14d188ad17310cfb0c46",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
         {
           "slug": "yorha",
@@ -1459,11 +1524,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "8e8a29f01fd04dc8594b92f57d17e3c61950aef357f59bf3d8b220be73a046eb",
+          "configSha256": "8c74a9d8c0af31dca6917d37ead158a4b8affe2021fe1a9501988e5e2dc59ba9",
           "screenshot": "artifacts/qemu/yorha-uefi-1024x768.png",
-          "sha256": "1d4874a2353606fd3e465ca36c100a776f875db0af0661f71744266d5cc2e5ba",
-          "selectedSha256": "9ff15d2dc04a8b00f5fe5c41461b503278b233c057a2061954a209c741cef628",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "08c01144820a496c6019029465375bb4f854c08636b2495046ba3cd36e830f2b",
+          "selectedSha256": "3a592c284ace11cfa79f5f89f19854098e9b2539f5df08e4be178b6528c0e8ae",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         }
       ]
     }
@@ -1511,11 +1577,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "809be267d01684ae20bbd4cd8a0fd2e49e7de1599453087ba5de17dc412269ad",
+          "configSha256": "f1cfec8b2f0a2b7b58089e701a44f8669d82fd5418d78fde76dbe358f3b3a301",
           "screenshot": "artifacts/qemu/batman_signal-bios-1920x1080.png",
-          "sha256": "92e3621c71451e0a1601572c8a5ab5bf0efe1e4fcbda3197695f5285df9fce57",
-          "selectedSha256": "2dba1247bae81c4c428c41befdd1bd1fb0ada798efbe5990e28d7dba05dc69f1",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "2ba9a6ade55bf386535f7be6e5befbccc069816492a547a555ca7de2faf2bf78",
+          "selectedSha256": "00cf9ef7512bf39dc7296e533de8e9a8bb7daf94499c4f259b290240dde7cd55",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
         {
           "slug": "batman_signal",
@@ -1524,11 +1591,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "809be267d01684ae20bbd4cd8a0fd2e49e7de1599453087ba5de17dc412269ad",
+          "configSha256": "f1cfec8b2f0a2b7b58089e701a44f8669d82fd5418d78fde76dbe358f3b3a301",
           "screenshot": "artifacts/qemu/batman_signal-uefi-1920x1080.png",
-          "sha256": "8553d3c085c17beff1a114da62434c84b4766cb3c3834546b4b3f89ebc428dda",
-          "selectedSha256": "fb689da7351cf4f1b8d339e16dc5e3e4a5e6a3c5ff9195543101b754b68f2136",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "421748fc9fb1f3bd63d879c6581cc0e9519225479612fb78af080a7c4e7aad0c",
+          "selectedSha256": "41b299fe0136bac4738ac15cee3392c7dbbce1fa8cdece7764398f22e9a3e70e",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
         {
           "slug": "batman_signal",
@@ -1537,11 +1605,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "809be267d01684ae20bbd4cd8a0fd2e49e7de1599453087ba5de17dc412269ad",
+          "configSha256": "f1cfec8b2f0a2b7b58089e701a44f8669d82fd5418d78fde76dbe358f3b3a301",
           "screenshot": "artifacts/qemu/batman_signal-bios-1024x768.png",
-          "sha256": "7bc138949aba022ebf3eb113053289e0d2be9fd7f077feda478609d8f178c90e",
-          "selectedSha256": "4c343e2a3486d380d5ff524d463c48809d6b5c4443c4e56ab678da713c1d78fc",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "e46c9780cd9d4e62b3692a7401f541d67f8fa5a9d24f69ccb0d8689f2bcd9a0a",
+          "selectedSha256": "28731cfba928c8870cc3bef4dd1f469145c940df2b2c585d1b76b19664ffc627",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
         {
           "slug": "batman_signal",
@@ -1550,11 +1619,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "809be267d01684ae20bbd4cd8a0fd2e49e7de1599453087ba5de17dc412269ad",
+          "configSha256": "f1cfec8b2f0a2b7b58089e701a44f8669d82fd5418d78fde76dbe358f3b3a301",
           "screenshot": "artifacts/qemu/batman_signal-uefi-1024x768.png",
-          "sha256": "65fe7e0ead6d0ef25cbef4d496838f008fe365f5c800090c7c26fb834a657513",
-          "selectedSha256": "bf921d27c7c5a041255884935eab99633f10327f44e3c9c87d606b8f2799362d",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "3cdbb00d6bfdf42f318329a4756c3335530065cb929b9a8708917646b3c68cf6",
+          "selectedSha256": "0dde855a833b74939fc339637adcd90094d08cd2b1299f6922984a2917624221",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         }
       ]
     }
@@ -1602,11 +1672,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "72ac1a7bcd897bca3364bce64f7a27769e97b1099213d32cb89e31ec722b551f",
+          "configSha256": "a6f503acea3489c9220577b84c0c12e11145e0202d539a55429f3861a3aa35ba",
           "screenshot": "artifacts/qemu/whisky-bios-1920x1080.png",
-          "sha256": "d0e4e5b9abc24ef4100912b5c589153149255181aae100b84471ee24c263bd8a",
-          "selectedSha256": "38fa4421594b7e4b9d9205195e30db51456314424ec699efddfa82efd5ee58de",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "25fb4096ca4a584391d28581467aadb42e6a6b91bdf015730483359cf5c852ab",
+          "selectedSha256": "b3dfdf56e3f09f1baea30b8bbaa39670a078966eca5c1855860a8b8933a85d48",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
         {
           "slug": "whisky",
@@ -1615,11 +1686,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "72ac1a7bcd897bca3364bce64f7a27769e97b1099213d32cb89e31ec722b551f",
+          "configSha256": "a6f503acea3489c9220577b84c0c12e11145e0202d539a55429f3861a3aa35ba",
           "screenshot": "artifacts/qemu/whisky-uefi-1920x1080.png",
-          "sha256": "8e9f6c7e861d866b496bae7f8c39ef83f5cd5e2d812b683ab44f3e3538865251",
-          "selectedSha256": "638a74bdb037f98741343848b2f08153989ea5dbf2025b4c74865fdbcc6010c3",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "b6b5618f6f4bbe7494b1abd6bae74c4f990c70ec38204b56f537805afaba5a21",
+          "selectedSha256": "5fc3b9a0c849241956ad8a155b71776ccb0a3e58a3225e31853749eafade98c3",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
         {
           "slug": "whisky",
@@ -1628,11 +1700,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "72ac1a7bcd897bca3364bce64f7a27769e97b1099213d32cb89e31ec722b551f",
+          "configSha256": "a6f503acea3489c9220577b84c0c12e11145e0202d539a55429f3861a3aa35ba",
           "screenshot": "artifacts/qemu/whisky-bios-1024x768.png",
-          "sha256": "4d46de348557e06f18ce34296b844c7b07b635d389498e57f50db703dd95f3b8",
-          "selectedSha256": "e0857aa5540d28d15bf9fd3dfe45be05868eb537a2abb6a900383df4be23c5da",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "d82e1358a43a5f5ba428883b7282c5c8b985da3f0d7b2d2958913ef87f9acab2",
+          "selectedSha256": "e4aca47cc2c4f4d3e07c76dc998de08e68a6b2c96d50367e94a6bb9d72d32b37",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
         {
           "slug": "whisky",
@@ -1641,11 +1714,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "72ac1a7bcd897bca3364bce64f7a27769e97b1099213d32cb89e31ec722b551f",
+          "configSha256": "a6f503acea3489c9220577b84c0c12e11145e0202d539a55429f3861a3aa35ba",
           "screenshot": "artifacts/qemu/whisky-uefi-1024x768.png",
-          "sha256": "af38e26bba35c7d1e00f670c22543689858adc0669cf592ece4076d4e30d8274",
-          "selectedSha256": "22edd7349d5a1f32320f1f28c422cca25688de7b002a331c54ae67eb412d8fb0",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "ff8bc3c03a306cd7f7d2408fa890cfec9bfac5fc70ff36493d40844f40ae37cc",
+          "selectedSha256": "701652d21a54324d8569f99578ad1ebc66a0cb8eb64f63d625a86c3812df1756",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         }
       ]
     }
@@ -1693,11 +1767,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "c0589ebd80aed49c9c52a49fa623006aa577b49357d9e11ae6985af5116b7f57",
+          "configSha256": "7821c9306328ca9a57517d1d2c4977e581f39f47b01fe087febfaa544cf84cda",
           "screenshot": "artifacts/qemu/batman_city-bios-1920x1080.png",
-          "sha256": "666c9c0cd24a4d8703b59ed6f68d80f3c0593d7daff94f126e5dad577f0d7fe6",
-          "selectedSha256": "c050c6f8153001768c8ab1cad38f43cfd537b93316dfefca85c351dc8003a74a",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "b3eab94128a5da173944d1d59a91c6d4b99cca7e4c5daf913dbf4f84a2600cca",
+          "selectedSha256": "00a9b49b4381c5de8ee86c9969282868580c82f6df3c69265006efc81cc76b3f",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
         {
           "slug": "batman_city",
@@ -1706,11 +1781,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "c0589ebd80aed49c9c52a49fa623006aa577b49357d9e11ae6985af5116b7f57",
+          "configSha256": "7821c9306328ca9a57517d1d2c4977e581f39f47b01fe087febfaa544cf84cda",
           "screenshot": "artifacts/qemu/batman_city-uefi-1920x1080.png",
-          "sha256": "a7d066e524b6a78abce6dd7c776b71e19b0f46051f287f011c1070cd9cca4f60",
-          "selectedSha256": "56550916d6dbd0e9fd7c16ae2f7e996b39caf910de92d8a2523d8b74ca61bf6e",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "e82f26bbc6a78b4d4ac0d541a3ef7d34455d04cda53c9541533cf2e53468363e",
+          "selectedSha256": "cd2798037711907f0fc19e9ed7e11a511f01f3aac9d2bf2c93712c5f39f156aa",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
         {
           "slug": "batman_city",
@@ -1719,11 +1795,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "c0589ebd80aed49c9c52a49fa623006aa577b49357d9e11ae6985af5116b7f57",
+          "configSha256": "7821c9306328ca9a57517d1d2c4977e581f39f47b01fe087febfaa544cf84cda",
           "screenshot": "artifacts/qemu/batman_city-bios-1024x768.png",
-          "sha256": "e397a8679ad02c4c3eb5a2b9fb1879695549612a52983c207549409a0a7e7920",
-          "selectedSha256": "85eb8a6e43b448a195f3de8a8b684d3a21994f655bf06772fea60bcfff92ec52",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "9de6b13ed6b667f8cf75f046e812471e724436f63a89c2742fe18b32ce1e53e8",
+          "selectedSha256": "b94375c930edc6c8c14637dab4313d607b012501af1eb2a3d6c46dcb788186c1",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
         {
           "slug": "batman_city",
@@ -1732,11 +1809,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "c0589ebd80aed49c9c52a49fa623006aa577b49357d9e11ae6985af5116b7f57",
+          "configSha256": "7821c9306328ca9a57517d1d2c4977e581f39f47b01fe087febfaa544cf84cda",
           "screenshot": "artifacts/qemu/batman_city-uefi-1024x768.png",
-          "sha256": "e1f9f15d7c6b47a8277edcc7657626423c1a29ecc8bfcba296710ed4b4b2cf4f",
-          "selectedSha256": "d7eed10b8ed72ce7e1a33d5db04aead509b1972cb49ab92ebcfb921b9fb6ff4b",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "50612760b54229fbcde998cc83f013ab35f8f1355c88b865bf0f40fba0a3e407",
+          "selectedSha256": "614ef4ebcf647120d3b4673c0bbbfff0707b747e31e281f467b3a04d9ef76593",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         }
       ]
     }
@@ -1784,11 +1862,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "15a0a61498a47ce5de1e0e62cdceb6ce51c08a376ae570cd58c68bad794c0cff",
+          "configSha256": "f2b17e64bcbe63af5a0f8f666c4031eec469d7da82dee82f161cc4d815510c7d",
           "screenshot": "artifacts/qemu/thugs-bios-1920x1080.png",
-          "sha256": "0d7c08184732a1e773bb43fe3d1e7779c8d5a4363dcefcc73fd3fb48c53a3d18",
-          "selectedSha256": "4a84aa76b19bc6463ad5ffed725626fdfa916ef07faabeae72c6dba04fd2b6c9",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "4c6bda2382ce2185e0c1d17a858d2e74ef9b3da3c4c2fdccf96f9557999fffa7",
+          "selectedSha256": "1f10e0fea747759a0ce54c9df4a53806bf7e1660a6c8e384939eec3aad74a8b4",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
         {
           "slug": "thugs",
@@ -1797,11 +1876,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "15a0a61498a47ce5de1e0e62cdceb6ce51c08a376ae570cd58c68bad794c0cff",
+          "configSha256": "f2b17e64bcbe63af5a0f8f666c4031eec469d7da82dee82f161cc4d815510c7d",
           "screenshot": "artifacts/qemu/thugs-uefi-1920x1080.png",
-          "sha256": "303c288e4770516c8613e66d9ec8d775a13b39f8906db4bd7b53e3e791ab450b",
-          "selectedSha256": "6be3b149dc0e6e9a1533299c6684ecfbab576d5b5bfd64883a932392540db597",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "f336108557c427826ad5c8614891636980cbed74c49f55596fb1fd3398577286",
+          "selectedSha256": "1a41e18487dafa86e55613ecaf9896329d33f2255b47309dbd4175eafe2d30b5",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
         {
           "slug": "thugs",
@@ -1809,12 +1889,15 @@
           "resolution": "1024x768",
           "entries": 5,
           "status": "captured",
-          "visualReview": false,
-          "configSha256": "15a0a61498a47ce5de1e0e62cdceb6ce51c08a376ae570cd58c68bad794c0cff",
+          "visualReview": true,
+          "configSha256": "f2b17e64bcbe63af5a0f8f666c4031eec469d7da82dee82f161cc4d815510c7d",
           "screenshot": "artifacts/qemu/thugs-bios-1024x768.png",
-          "sha256": "bf53413a73503d3445111cd12cc7e8de2413747ce19e1b2b81c1f13e0a662a81",
-          "selectedSha256": "b8749e53c203157193a67ed7d8a128d11fd76956f05e1e283fcf5d790f784e7d",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "d14123a15c4d4330cc8c6189074619039b2207cb3e0c8e5537c1997e089c0147",
+          "selectedSha256": "1fd0f63189c6fba2844de4cc5e08001d8f7e470836a9110b8f41dd26323e77bc",
+          "visualFindings": [
+            "Untinted artwork; native menu and help visible. User also supplied an interactive QEMU screenshot."
+          ],
+          "reviewScope": "full-size screenshot"
         },
         {
           "slug": "thugs",
@@ -1823,11 +1906,12 @@
           "entries": 5,
           "status": "captured",
           "visualReview": false,
-          "configSha256": "15a0a61498a47ce5de1e0e62cdceb6ce51c08a376ae570cd58c68bad794c0cff",
+          "configSha256": "f2b17e64bcbe63af5a0f8f666c4031eec469d7da82dee82f161cc4d815510c7d",
           "screenshot": "artifacts/qemu/thugs-uefi-1024x768.png",
-          "sha256": "ab2a79da6ecf151b86347a796315cfa49eb9a1e6552f93619274de41c9b69353",
-          "selectedSha256": "cae7d29a92d9801a3bb2a4d4b9e988ef774932c9fef536df766bf7196763f895",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "sha256": "d5a0f981c59983f40d6ec6b73a67c21b0a8c3ab943b3d22873988950e2d89b1c",
+          "selectedSha256": "92fd3fe4764c5a246cf73217f053a658672793368bfbb9f3a31443e38f1f8467",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         }
       ]
     }
@@ -1881,7 +1965,8 @@
           "screenshot": "artifacts/qemu/blueprint-bios-1920x1080.png",
           "sha256": "fd22993a270b6b6dab48930747f78c04b2f0c8492d413fda9340052b9e792b4f",
           "selectedSha256": "b9d6880805fad276574d0c0d51cc5cc540049cc8d513baaf4f1e628bcb9edff3",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
         {
           "slug": "blueprint",
@@ -1894,7 +1979,8 @@
           "screenshot": "artifacts/qemu/blueprint-uefi-1920x1080.png",
           "sha256": "20b03331410f96d4f3838f8d6abd1a5d227194e0f9bb923aef8973a366f059ed",
           "selectedSha256": "1e37414aecc43a9713142800cafd20e5dac8b19c542d3e8fabb2cf3cf33b8d14",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
         {
           "slug": "blueprint",
@@ -1907,7 +1993,8 @@
           "screenshot": "artifacts/qemu/blueprint-bios-1024x768.png",
           "sha256": "6a49a2e0c58332cecd86396e630a87599cb639549ffcce65c3b4472720fb6b6f",
           "selectedSha256": "561dcf5c16c1516a94ae51f53311eed42493fa15cb81a3e28ab8ff1fe95e8a5b",
-          "reviewScope": "contact-sheet overview (not full-size text review)"
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
         {
           "slug": "blueprint",
@@ -1920,6 +2007,9 @@
           "screenshot": "artifacts/qemu/blueprint-uefi-1024x768.png",
           "sha256": "6fc4152b5cf5cd2480739e8f099d94b6a68d8fb9fc0a2450f082e6e27f29c9da",
           "selectedSha256": "b96a9629eaa5ced22e90316a5b7c180d13dee2f4707de6579b192de466018a68",
+          "visualFindings": [
+            "Untinted centered motherboard and reserved CPU socket retain visible native sample menu."
+          ],
           "reviewScope": "full-size screenshot"
         }
       ]

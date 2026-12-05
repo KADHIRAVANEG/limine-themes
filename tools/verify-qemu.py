@@ -26,10 +26,12 @@ for run in runs:
     assert run['configSha256']==hashlib.sha256((ROOT/'themes'/run['slug']/'theme.conf').read_bytes()).hexdigest(),'Stale native capture; rerun QEMU'
     review=json.loads((ROOT/'docs/visual-review.json').read_text())
     run['visualReview']=any(item['screenshot']==run['screenshot'] and item['sha256']==run['sha256'] for item in review['fullSize'])
-    run['reviewScope']='full-size screenshot' if run['visualReview'] else 'contact-sheet overview (not full-size text review)'
+    matching=[item for item in review['fullSize'] if item['screenshot']==run['screenshot'] and item['sha256']==run['sha256']]
+    run['visualFindings']=[item['finding'] for item in matching]
+    run['reviewScope']='full-size screenshot' if run['visualReview'] else 'captured; consult hash-matched contact-sheet review separately'
 review=json.loads((ROOT/'docs/visual-review.json').read_text())
 reviewed_sheets=[item for item in review['contactSheets'] if (ROOT/item['path']).exists() and hashlib.sha256((ROOT/item['path']).read_bytes()).hexdigest()==item['sha256']]
-report={'limine':'10.8.5','binaryCommit':'7a9013f305de0bea1f6310e76e7baba30499fef0','meaning':'Native menus and changed selections; no installed OS boot certified.','qemu':subprocess.check_output(['qemu-system-x86_64','--version'],text=True).splitlines()[0],'graphics':'std VGA; TCG; temporary hybrid ISO; no host disks; networking disabled','captureCount':len(runs),'contactSheetReview':{'matchingReviewedSheets':len(reviewed_sheets),'date':'2026-12-05','scope':'Hash-matched sheets were inspected for missing menus, obvious clipping and contrast; unmatched recaptures need review. Small contact-sheet text is not a full-size readability audit.','findings':'Native help and reverse selection visible. Fixed 8x16 text occupies a small area at 1080p. Clean originals replace GRUB UI variants; Blueprint has a centered native adaptation.'},'runs':runs}
+report={'limine':'10.8.5','binaryCommit':'7a9013f305de0bea1f6310e76e7baba30499fef0','meaning':'Native menus and changed selections; no installed OS boot certified.','qemu':subprocess.check_output(['qemu-system-x86_64','--version'],text=True).splitlines()[0],'graphics':'std VGA; TCG; temporary hybrid ISO; no host disks; networking disabled','captureCount':len(runs),'contactSheetReview':{'matchingReviewedSheets':len(reviewed_sheets),'date':'2026-12-05','scope':'Hash-matched sheets were inspected for missing menus, obvious clipping and contrast; unmatched recaptures need review. Small contact-sheet text is not a full-size readability audit.','findings':review.get('summary','Consult per-image findings; capture does not certify readability.')},'runs':runs}
 (ROOT/'docs/qemu-results.json').write_text(json.dumps(report,indent=2)+'\n')
 for theme in themes:
     theme['testing']['runs']=[r for r in runs if r['slug']==theme['slug'] and r['entries']==5]

@@ -67,34 +67,16 @@ def validate(themes, root=ROOT):
         assert re.fullmatch('[0-9a-fA-F]{8}',config['term_background'])
         for key in ['term_palette','term_palette_bright']:
             assert re.fullmatch('[0-9a-fA-F]{6}(;[0-9a-fA-F]{6}){7}',config[key])
-        # Check both wallpaper extremes: dark-text themes use a light surface.
-        assert int(config['term_background'][:2],16)>=0x70,f'{slug}: excessive terminal wash opacity'
-        alpha=int(config['term_background'][:2],16)/255
+        # Explicit owner preference: no terminal tint, including on bright art.
+        assert config['term_background'][:2].lower()=='ff',f'{slug}: terminal tint must remain disabled'
         bg=config['term_background'][2:]
-        extremes=[''.join(f'{round(int(bg[i:i+2],16)*(1-alpha)+channel*alpha):02x}' for i in (0,2,4)) for channel in [0,255]]
         palette=config['term_palette'].split(';')
-        if slug=='blueprint':
-            # The centered native artwork deliberately reserves these regions.
-            # Check actual image pixels at both modes rather than washing out all art.
-            assert len(theme['menu']['entries'])<=5, 'Recheck Blueprint socket geometry for additional entries'
-            with Image.open(background) as original:
-                for width,height in [(1024,768),(1920,1080)]:
-                    image=original.convert('RGB').resize((width,height))
-                    boxes=[(68,80,500,96),(width//2-110,48,width//2+110,64),
-                           (width-32-37*9,80,width-50,96),
-                           (int(width*.39),int(height*.44),int(width*.61),int(height*.57))]
-                    for box in boxes:
-                        colors=image.crop(box).getcolors(width*height)
-                        for _,rgb in colors:
-                            color=''.join(f'{round(int(bg[i*2:i*2+2],16)*(1-alpha)+c*alpha):02x}' for i,c in enumerate(rgb))
-                            assert contrast(config['term_foreground'],color)>=4.5, f'{slug}: reserved text region contrast'
-                            assert contrast(palette[6],color)>=4.5, f'{slug}: reserved help region contrast'
-        else:
-            assert min(contrast(config['term_foreground'],color) for color in extremes)>=4.5,f'{slug}: unselected contrast'
-            for key in ['interface_help_colour','interface_branding_colour']:
-                assert re.fullmatch('[0-7]',config[key])
-                assert min(contrast(palette[int(config[key])],color) for color in extremes)>=4.5,f'{slug}: help/branding contrast'
-        assert contrast(config['term_foreground'],bg)>=4.5,f'{slug}: reverse selection contrast'
+        for key in ['interface_help_colour','interface_branding_colour']:
+            assert re.fullmatch('[0-7]',config[key])
+        assert contrast(config['term_foreground'],bg)>=4.5,f'{slug}: configured reverse selection contrast'
+        # Transparent unselected text depends on actual artwork. The companion
+        # contrast report measures sample menu/help regions without adding a wash
+        # or claiming that all backgrounds meet a fixed contrast threshold.
         entries=theme['menu']['entries']
         assert isinstance(entries,list) and entries and all(isinstance(e,str) and e.isascii() and len(e)<60 for e in entries)
         selected=theme['menu']['selected']
@@ -120,7 +102,7 @@ if __name__=='__main__':
     try:
         count=validate(json.loads((ROOT/'themes.json').read_text()))
         subprocess.run(['node',str(ROOT/'tools/generate-catalog.mjs'),'--check'],check=True)
-        print(f'VERDICT: PASS — {count} packages; assets, contrast, metrics, notices and catalog')
+        print(f'VERDICT: PASS — {count} packages; assets, tint-free configuration, selection contrast, metrics, notices and catalog')
     except (AssertionError,KeyError,ValueError,subprocess.CalledProcessError) as error:
         print(f'VERDICT: FAIL — {error}',file=sys.stderr)
         sys.exit(1)

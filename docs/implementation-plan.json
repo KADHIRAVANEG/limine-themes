@@ -23,5 +23,6 @@
     "BIOS/UEFI dual-resolution evidence",
     "local review server; commits on feature branch only"
   ],
-  "collectionRevision": "Owner removed 11 design-heavy themes; retained Blueprint as centered exception. Active count 21."
+  "collectionRevision": "Owner removed 11 design-heavy themes; retained Blueprint as centered exception. Active count 21.",
+  "appearanceRevision": "Owner explicitly requests no tint on any theme; all terminal backgrounds fully transparent. Contrast over detailed artwork must be reported, not hidden by reintroducing a wash."
 }

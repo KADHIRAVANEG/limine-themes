@@ -13,6 +13,8 @@ const {launch,repo}=require('../tools/browser.cjs');
   const url=process.env.PREVIEW_URL||pathToFileURL(path.join(repo,'index.html')).href;
   await page.goto(url);await page.waitForFunction(()=>state.themes.length===21);
   check(await page.locator('.card').count(),21,'all cards');
+  check(await page.evaluate(()=>state.themes.every(t=>t.config.term_background.startsWith('ff'))),true,'all native terminals untinted');
+  check(await page.locator('.card .actual-screen svg > rect').evaluateAll(rects=>rects.every(rect=>rect.getAttribute('opacity')==='0')),true,'all previews untinted');
   await page.getByLabel('Find a theme').fill('no-such-theme');
   check(await page.locator('.card').count(),0,'empty state');
   await page.getByRole('button',{name:'Clear filters'}).click();

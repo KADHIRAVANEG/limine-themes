@@ -26,16 +26,20 @@ unchanged in those packages for provenance. Blueprint has a separate centered
 native adaptation with no GRUB labels or off-center fake menu; its original
 background.png remains unchanged alongside native-wallpaper.png.
 
-The previous `18` transparency byte left a roughly 91%-opaque dark terminal
-surface. The current `70` byte retains about 44% of the artwork and limits the
-wash to about 56% opacity. This lighter wash meets the conservative contrast bound over arbitrary
-black/white artwork.
-Celebrate and YoRHa use a light surface with dark text rather than a black wash.
-Blueprint uses a fully transparent terminal instead: its generated artwork has
-quiet header regions and a central CPU socket for five sample entries. Validation
-checks the actual pixels behind those labels/help at both resolutions. Longer
-real entry lists can cross the board illustration and must be checked separately.
-Website color mode never changes any of these native theme colors.
+All 21 themes now set the terminal transparency byte to `ff`: **no black tint,
+white wash, or other terminal overlay**. Wallpaper colors remain unchanged.
+The browser parses the same native option; no CSS tint substitutes for it.
+Website light/dark mode never changes the wallpaper or terminal colors.
+
+With fully transparent unselected text, contrast depends on the artwork beneath
+each glyph. `tools/contrast-report.py` measures conservative sample menu/help
+regions at both resolutions and records low-contrast regions separately in
+contrast-results.json. It does not claim all raw artwork meets 4.5:1 or restore a
+wash automatically. Selection's configured color contrast is checked separately.
+Bright or detailed images need visual review with the actual machine's entry
+names; the owner's explicit no-tint preference takes precedence over the former
+uniform-wash contrast rule. Blueprint deliberately reserves a clear CPU socket
+for five sample entries; longer lists can cross the board illustration.
 
 Limine's custom font format is a raw **CP437 set of 256 glyph bitmaps**, 8 bits
 per row; the default 8×16 format is 4096 bytes. PF2 and TTF files cannot be

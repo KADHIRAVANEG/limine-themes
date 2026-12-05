@@ -21,11 +21,13 @@
 Current metrics: 8×16 glyphs + one pixel cell spacing, 32-pixel margin. Native
 entries reserve three prefix cells and two padding cells; no icon slot. Rows
 available to the scrolling menu are terminal rows minus eight. Validation checks
-sample labels and worst-case text/help contrast over both wallpaper extremes
-beneath the translucent surface (minimum 4.5:1), plus reversed selection contrast.
-Blueprint instead uses a fully transparent terminal with image-specific checks
-of its reserved five-entry CPU socket and native help/branding regions. Its
-long-list composition is not covered by the generic scrolling test.
+sample label metrics and configured reverse-selection contrast. All terminal
+backgrounds must start with `ff` (fully transparent), matching the owner's explicit
+no-tint preference. Run `python3 tools/contrast-report.py` to measure unselected
+text/help regions over the actual artwork. Low sample contrast is reported for
+visual review; it is not hidden by applying a global tint. Blueprint reserves a
+five-entry CPU socket. Longer lists need their own composition review.
+
 Changing font/scale/margins requires updating the renderer, validator, installer
 allowlist where applicable, and recapturing QEMU evidence.
 

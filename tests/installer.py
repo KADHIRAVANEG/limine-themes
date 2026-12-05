@@ -168,7 +168,7 @@ class InstallerTests(unittest.TestCase):
     def test_corrupt_package_values_refused(self):
         valid=(ROOT/'themes/miku/theme.conf').read_text()
         installer.validate_fragment(valid)
-        for changed in [valid+'term_margin: 32\n',valid.replace('term_foreground: ffffff','term_foreground: nope'),valid.replace('term_font_scale: 1x1','term_font_scale: 8x8'),valid+'protocol: linux\n']:
+        for changed in [valid+'term_margin: 32\n',valid.replace('term_foreground: ffffff','term_foreground: nope'),valid.replace('term_font_scale: 1x1','term_font_scale: 8x8'),valid+'protocol: linux\n',valid.replace('term_background: ff000000','term_background: 70000000')]:
             with self.assertRaises(ValueError):
                 installer.validate_fragment(changed)
 

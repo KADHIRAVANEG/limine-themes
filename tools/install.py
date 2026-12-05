@@ -76,6 +76,8 @@ def validate_fragment(text):
             raise ValueError('Invalid terminal color')
     if not re.fullmatch('[0-9a-fA-F]{8}',values.get('term_background','')):
         raise ValueError('Invalid terminal background')
+    if not values['term_background'].lower().startswith('ff'):
+        raise ValueError('Terminal tint is disabled for this collection')
     for key in ['term_palette','term_palette_bright']:
         if not re.fullmatch('[0-9a-fA-F]{6}(;[0-9a-fA-F]{6}){7}',values.get(key,'')):
             raise ValueError('Invalid terminal palette')

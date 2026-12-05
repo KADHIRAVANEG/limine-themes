@@ -29,6 +29,7 @@ autoplay initially. The monitor always opens its currently displayed theme.
 
 Light/dark mode follows the system initially and remembers explicit choices when
 storage is available. Dark mode uses neutral `#242424`, `#2e2e2e`, and `#383838`.
+All themes use fully transparent terminal backgrounds: no tint or wash.
 Site mode does not change theme artwork or preview colors.
 
 The preview receives keyboard focus immediately. Up/Down, Home/End, Enter/Space/
@@ -86,7 +87,17 @@ slideshow full-loop virtual timing, immediate keys, copy/close, fullscreen,
 resolution, color-mode persistence/storage failure, unchanged artwork pixels,
 and 320/390/768/1440-pixel layouts.
 
-For actual bootloader output (QEMU, xorriso, make/C compiler and OVMF required):
+For an interactive native boot menu (QEMU with GTK and a desktop session):
+
+```sh
+bash tools/test-env.sh qemu thugs bios 1024x768
+bash tools/test-env.sh qemu blueprint uefi 1920x1080
+```
+
+Use arrows to select; Ctrl+Alt+G releases input. Close the window when finished.
+These disposable VMs contain no installed OS or host disks.
+
+For automated bootloader captures (QEMU, xorriso, make/C compiler and OVMF required):
 
 ```sh
 bash tools/setup-qemu.sh            # pinned official binaries in ignored artifacts/
@@ -106,6 +117,9 @@ closer review. [Evidence index](docs/qemu-results.json) and
 Menu rendering is **not proof of an installed OS boot**. Logs, screenshots and
 contact sheets remain locally in `artifacts/qemu/`; representative native images
 are committed in [docs/evidence](docs/evidence).
+
+Raw artwork can affect unselected-text contrast. [Measured sample-region results](docs/contrast-results.json)
+are recorded separately; tint is never reintroduced automatically.
 
 See [testing details](docs/TESTING.md), [theme authoring](docs/THEME-AUTHORING.md),
 and [asset/font credits](docs/ASSET-CREDITS.md). The compact built-in 8×16 font

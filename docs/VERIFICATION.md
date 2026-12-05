@@ -4,7 +4,7 @@ VERDICT: PASS
 
 - `npm test`: 21 native packages validated; current catalog; two manifest tests
   including 11 rejected mutations; 22 isolated installer tests passed.
-- `npm run test:browser`: 107 assertions passed using installed Brave/Chromium via
+- `npm run test:browser`: 109 assertions passed using installed Brave/Chromium via
   Playwright 1.58.2. Default file:// and staged-site HTTP runs both passed.
 - `python3 tools/verify-qemu.py`: 88 native framebuffer/changed-selection pairs
   passed at exact requested dimensions (84 collection, four 70-entry scrolling).
@@ -31,3 +31,15 @@ Limits: browser glyphs/rounding and firmware help remain approximate; built-in
 five sample entries; longer lists need separate composition review.
 No installed OS boot, physical hardware display, real installation, or hosted CI
 run is certified. Rollback tests cover process-level failures, not power loss.
+
+No-tint revision: all 21 configurations use `ff` terminal transparency. Contrast
+is now measured over the artwork in contrast-results.json, with low regions
+reported explicitly rather than claiming that a transparent terminal guarantees
+4.5:1 everywhere. Interactive GTK QEMU was opened for Afterlife at 1024×768;
+the user supplied a screenshot confirming the actual displayed native menu.
+
+Visual limitation confirmed in the current full-size QEMU capture: Miku's white
+text disappears over its white silhouette. Contact-sheet review also identifies
+other bright/busy regions needing entry-specific composition work. These are
+known readability issues; the functional/static pass is not a readability pass.
+The owner explicitly requested no tint, and none was reintroduced.

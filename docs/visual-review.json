@@ -1,47 +1,43 @@
 {
   "date": "2026-12-05",
+  "summary": "All themes are untinted. Full-size Miku shows white menu/help text disappearing over the white silhouette. Other bright or detailed backgrounds also need entry-specific readability review; functional capture success does not certify readability.",
   "fullSize": [
     {
-      "screenshot": "artifacts/qemu/gas_station-bios-1024x768.png",
-      "sha256": "45ddb6b287b70c4313b1f99b2183063123e141bfae20713188b10c899547da6b",
-      "finding": "Clean original with no GRUB panel; lighter wash; menu readable."
+      "screenshot": "artifacts/qemu/thugs-bios-1024x768.png",
+      "sha256": "d14123a15c4d4330cc8c6189074619039b2207cb3e0c8e5537c1997e089c0147",
+      "finding": "Untinted artwork; native menu and help visible. User also supplied an interactive QEMU screenshot."
+    },
+    {
+      "screenshot": "artifacts/qemu/miku-bios-1024x768.png",
+      "sha256": "26ff18b2b6dc03a724a3cf2746cccb7f6750a23d4cb088a144e1a71070798068",
+      "finding": "Readability failure: white menu/help glyphs disappear over the white silhouette. No tint was reintroduced, per owner preference."
     },
     {
       "screenshot": "artifacts/qemu/blueprint-uefi-1024x768.png",
       "sha256": "6fc4152b5cf5cd2480739e8f099d94b6a68d8fb9fc0a2450f082e6e27f29c9da",
-      "finding": "Centered motherboard and CPU socket menu, no GRUB labels, no dark wash; native help and menu readable."
-    },
-    {
-      "screenshot": "artifacts/qemu/celebrate-bios-1024x768.png",
-      "sha256": "0b335b90e99bd3eab77dbf641ad95e91f513349ec64a2366f5869c338713b1c3",
-      "finding": "Light surface and dark text; original illustration remains visible behind native menu."
-    },
-    {
-      "screenshot": "artifacts/qemu/miku-bios-1024x768-scroll-selected.png",
-      "sha256": "e3ad9261f9b76df053138009b55f5d364eaff9440065a239837fc07cc6921533",
-      "finding": "70-entry list scrolled to final selected entry; help and selection remain visible."
+      "finding": "Untinted centered motherboard and reserved CPU socket retain visible native sample menu."
     }
   ],
   "contactSheets": [
     {
       "path": "artifacts/qemu/contact-bios-1024x768.jpg",
-      "sha256": "7a9cf9492e195f721e29887c1bf6bdc72d331372e1ff02c60a470c6a21e8fac5",
-      "scope": "All 21 active themes reviewed as an overview; small text not audited at full size."
+      "sha256": "4d76618f912eda41f99ef7f1f4d0d6415f8887f00293fdc380c40e10838b8432",
+      "scope": "Overview of all 21 untinted themes; multiple low-contrast regions visible. Not a full-size text audit."
     },
     {
       "path": "artifacts/qemu/contact-bios-1920x1080.jpg",
-      "sha256": "becc538ad677cb700644bc30af2745031b758db27d37ab98c78349e3849576ae",
-      "scope": "All 21 active themes reviewed as an overview; small text not audited at full size."
+      "sha256": "e7cc9dab631dc0c0efe910d321c1446e103e05eadb3b0b234956b3ab70ce70c9",
+      "scope": "Overview of all 21 untinted themes; multiple low-contrast regions visible. Not a full-size text audit."
     },
     {
       "path": "artifacts/qemu/contact-uefi-1024x768.jpg",
-      "sha256": "9ef9679e4771cda807ccd845267822ad784424ef64d36bac5e3a63d4b1917fe6",
-      "scope": "All 21 active themes reviewed as an overview; small text not audited at full size."
+      "sha256": "dc5ce0c6c44236de111c7bc88e95d0bc35ac4c5bf2b8b79ab758ff8f49151fa2",
+      "scope": "Overview of all 21 untinted themes; multiple low-contrast regions visible. Not a full-size text audit."
     },
     {
       "path": "artifacts/qemu/contact-uefi-1920x1080.jpg",
-      "sha256": "ef33561cdf945c7a1a31f623ff4ab53dbf707ddb4fe7f8d09f6e4db53c01d8b3",
-      "scope": "All 21 active themes reviewed as an overview; small text not audited at full size."
+      "sha256": "1759ff92a91c5d617fcd875e1950fd194f7eebbe46844d14a428bb5f74412283",
+      "scope": "Overview of all 21 untinted themes; multiple low-contrast regions visible. Not a full-size text audit."
     }
   ]
 }

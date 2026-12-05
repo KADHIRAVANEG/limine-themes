@@ -31,10 +31,12 @@ def qmp(stream, execute, arguments=None):
             return result['return']
 
 
-def capture(slug, resolution, firmware, entries=5):
+def capture(slug, resolution, firmware, entries=5, interactive=False):
     output = ROOT / 'artifacts/qemu'
     output.mkdir(parents=True, exist_ok=True)
     key = f'{slug}-{firmware}-{resolution}' + ('-scroll' if entries > 5 else '')
+    if interactive:
+        key += '-interactive'
     with tempfile.TemporaryDirectory(prefix='limine-vm-') as temp:
         work = Path(temp)
         media = work / 'iso'
@@ -73,8 +75,20 @@ def capture(slug, resolution, firmware, entries=5):
         with (output / f'{key}.log').open('w') as log:
             log.write(result.stderr)
             log.flush()
+            if interactive:
+                cmd[cmd.index('-display')+1]='gtk'
+                cmd += ['-name',f'Limine preview: {slug} - {firmware} - {resolution}']
             process = subprocess.Popen(cmd, stdout=log, stderr=log)
             try:
+                if interactive:
+                    time.sleep(.5)
+                    if process.poll() is not None:
+                        raise RuntimeError(f'QEMU display failed; see {key}.log')
+                    print(f'QEMU window open: {slug}, {firmware}, {resolution}. Use arrows to select. Ctrl+Alt+G releases input. Close the window to stop. No OS kernels or host disks are attached.',flush=True)
+                    code=process.wait()
+                    if code:
+                        raise RuntimeError(f'QEMU exited with status {code}; see {key}.log')
+                    return None
                 deadline = time.monotonic() + 35
                 while not sock.exists():
                     if process.poll() is not None or time.monotonic() > deadline:
@@ -126,6 +140,7 @@ def main():
     parser.add_argument('--firmware', nargs='+', choices=['bios','uefi'],default=['bios','uefi'])
     parser.add_argument('--resolutions',nargs='+',choices=['1920x1080','1024x768'],default=['1920x1080','1024x768'])
     parser.add_argument('--entries',type=int,default=5)
+    parser.add_argument('--interactive',action='store_true',help='Open a GTK QEMU window for one theme; no automated key input or captures')
     parser.add_argument('--jobs',type=int,default=2)
     args = parser.parse_args()
     if not 1 <= args.entries <= 1000 or not 1 <= args.jobs <= 4:
@@ -134,6 +149,11 @@ def main():
     assert actual == COMMIT, 'Wrong Limine binary revision'
     slugs = sorted(p.name for p in (ROOT/'themes').iterdir() if p.is_dir())
     assert args.theme == 'all' or args.theme in slugs, 'Unknown theme'
+    if args.interactive:
+        if args.theme=='all' or len(args.firmware)!=1 or len(args.resolutions)!=1:
+            parser.error('--interactive requires one explicit theme, firmware and resolution')
+        capture(args.theme,args.resolutions[0],args.firmware[0],args.entries,interactive=True)
+        return
     tasks = [(slug,res,fw,args.entries) for slug in slugs if args.theme in ('all',slug) for res in args.resolutions for fw in args.firmware]
     with concurrent.futures.ThreadPoolExecutor(max_workers=args.jobs) as pool:
         runs = list(pool.map(lambda task:capture(*task),tasks))
