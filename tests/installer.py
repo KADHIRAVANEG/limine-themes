@@ -165,6 +165,13 @@ class InstallerTests(unittest.TestCase):
         self.run_install('--uninstall')
         self.assertEqual(self.config.read_text(),text)
 
+    def test_corrupt_package_values_refused(self):
+        valid=(ROOT/'themes/miku/theme.conf').read_text()
+        installer.validate_fragment(valid)
+        for changed in [valid+'term_margin: 32\n',valid.replace('term_foreground: eeeeee','term_foreground: nope'),valid.replace('term_font_scale: 1x1','term_font_scale: 8x8'),valid+'protocol: linux\n']:
+            with self.assertRaises(ValueError):
+                installer.validate_fragment(changed)
+
     def test_mocked_disk_full_preflight(self):
         with patch('sys.argv',['install.py','--root',str(self.root),'miku']),patch.object(installer.shutil,'disk_usage',return_value=type('Usage',(),{'free':0})()):
             with self.assertRaisesRegex(ValueError,'Insufficient'):

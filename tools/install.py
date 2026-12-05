@@ -59,6 +59,38 @@ def key_of(line):
     return match[1].lower() if match else None
 
 
+def validate_fragment(text):
+    values = {}
+    for line in text.splitlines():
+        if not line.strip() or line.lstrip().startswith('#'):
+            continue
+        key = key_of(line)
+        if key not in KEYS or key in values:
+            raise ValueError('Theme contains non-appearance or duplicate options')
+        value = line.split(':',1)[1].strip()
+        if not value or any(ord(c)<32 for c in value):
+            raise ValueError('Invalid appearance value')
+        values[key] = value
+    for key in ['term_foreground','term_foreground_bright','term_background_bright']:
+        if not re.fullmatch('[0-9a-fA-F]{6}',values.get(key,'')):
+            raise ValueError('Invalid terminal color')
+    if not re.fullmatch('[0-9a-fA-F]{8}',values.get('term_background','')):
+        raise ValueError('Invalid terminal background')
+    for key in ['term_palette','term_palette_bright']:
+        if not re.fullmatch('[0-9a-fA-F]{6}(;[0-9a-fA-F]{6}){7}',values.get(key,'')):
+            raise ValueError('Invalid terminal palette')
+    for key in ['interface_help_colour','interface_branding_colour']:
+        if not re.fullmatch('[0-7]',values.get(key,'')):
+            raise ValueError('Invalid interface color')
+    if values.get('term_font_scale')!='1x1' or values.get('term_font_spacing')!='1':
+        raise ValueError('Unverified font metrics; validate and update installer first')
+    if values.get('term_margin')!='32' or values.get('term_margin_gradient')!='0':
+        raise ValueError('Unverified terminal margins')
+    if values.get('wallpaper_style')!='stretched' or not values.get('interface_branding'):
+        raise ValueError('Unverified wallpaper style or missing branding')
+    return values
+
+
 def atomic_write(path, data, mode=0o644):
     descriptor, temporary = tempfile.mkstemp(prefix='.limine-write-', dir=path.parent)
     try:
@@ -171,8 +203,7 @@ def main():
             if any(p.is_symlink() or not (p.is_file() or p.is_dir()) for p in files):
                 raise ValueError('Theme assets must be regular files')
             data = (source / 'theme.conf').read_text()
-            if any(key_of(line) not in KEYS for line in data.splitlines() if line.strip() and not line.lstrip().startswith('#')):
-                raise ValueError('Theme contains non-appearance options')
+            validate_fragment(data)
             match = re.search(r'^wallpaper: boot\(\):/limine-themes/'+re.escape(args.theme)+r'/([a-zA-Z0-9_.-]+)$',data,re.M)
             if not match or not (source / match[1]).is_file():
                 raise ValueError('Missing wallpaper asset')
