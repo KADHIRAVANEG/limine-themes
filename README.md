@@ -153,8 +153,9 @@ artwork license.
 
 ## Zoro
 
-The Zoro theme uses the supplied green silhouette wallpaper unchanged, including
-its quote and OROJACKSON.COM source mark. It uses black native text without tint.
+The Zoro theme preserves the supplied green silhouette wallpaper as background.png.
+Its active native-wallpaper.png relocates the quote to the lower-left using built-in
+imagegen, keeping the OROJACKSON.COM source mark and clearing the native header. It uses black native text without tint.
 Menu sample contrast passes at both resolutions; header/help sample minima can
 fall below 4.5:1. The artwork creator and redistribution license are unverified;
 the supplied file is not covered by the repository's code MIT license or the

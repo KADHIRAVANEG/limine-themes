@@ -47,3 +47,6 @@ unchanged at the owner's request.
 Zoro: user-supplied original PNG, 2026-12-06, retained byte-for-byte. Visible source
 credit OROJACKSON.COM preserved. Creator and redistribution license unverified.
 Do not attribute this attachment to KADHIRAVANEG or infer an artwork license.
+
+Zoro native-wallpaper.png is an AI-assisted quote-placement adaptation; its
+original background.png remains unchanged. Prompt: native-artwork-prompts.json.

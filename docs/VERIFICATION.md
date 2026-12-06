@@ -82,3 +82,9 @@ native branding/help; original composition is preserved and the limitation is
 recorded. Sample menu contrast passes; header/help minima remain flagged.
 117 browser assertions passed for22themes; complete snapshots exported at both
 resolutions. Source mark OROJACKSON.COM retained; creator/license unverified.
+
+Zoro quote fix: native-wallpaper.png moves the quote below the menu, lower left,
+using built-in imagegen. Original attachment remains byte-identical. All four
+QEMU pairs recaptured; full-size BIOS1080p and UEFIcompact inspected, confirming
+quote/header collision removed. Complete browser snapshots refreshed. Existing
+sample contrast warnings remain; no full readability certification claimed.

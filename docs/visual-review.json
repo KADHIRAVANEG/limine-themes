@@ -59,13 +59,13 @@
     },
     {
       "screenshot": "artifacts/qemu/zoro-bios-1920x1080.png",
-      "sha256": "8664f0e68daf9eeea9d241e4c8282b2ed0f16db4c55ecbfd26c80697bb79682c",
-      "finding": "Original attachment fills frame, black sample menu visible over green/white, no tint. Wallpaper quote overlaps native branding/help at top; this remains an explicit layout limitation. No installed OS boot tested."
+      "sha256": "b878c26f517d9a8b30c5317bf68fe0427e4b153caf776e1b9a4da64787711c0d",
+      "finding": "Quote relocated to lower-left and no longer collides with native branding/help. Black sample menu visible over green/white without tint. UEFI help crosses white silhouette but remains visible. Sample contrast warnings remain; no OS boot tested."
     },
     {
       "screenshot": "artifacts/qemu/zoro-uefi-1024x768.png",
-      "sha256": "21e1d7114f0deffbe77bc8f66008455d522e570f2eb03a6195088819aa162f40",
-      "finding": "Original attachment fills frame, black sample menu visible over green/white, no tint. Wallpaper quote overlaps native branding/help at top; this remains an explicit layout limitation. No installed OS boot tested."
+      "sha256": "2c8bd45f73ca1e62b73224406451b2c8981ba32eecc147bd1cd5be20ba67fb97",
+      "finding": "Quote relocated to lower-left and no longer collides with native branding/help. Black sample menu visible over green/white without tint. UEFI help crosses white silhouette but remains visible. Sample contrast warnings remain; no OS boot tested."
     }
   ],
   "contactSheets": []

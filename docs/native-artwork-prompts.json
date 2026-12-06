@@ -77,5 +77,12 @@
     "prompt": "Use case: precise-object-edit. Input is the original owner-provided artwork; create a SEPARATE native Limine background, landscape 16:9. Change only composition as necessary for readability. Preserve the original skeleton illustration, head, body, pink tones and pose. Move and scale the COMPLETE skeleton to far-RIGHT quarter x=75%..99%, y=25%..100%. Everything outside that quarter must be uniform original dark purple #24132c. No skull, hand or bone extends into center/top. Critical layout: the central vertical band x=28%..70% for ALL heights, and the ENTIRE top 20% across ALL widths, must remain completely plain, uniformly colored background. Real bootloader branding/help and LARGE 32-pixel menu text are drawn there later. No tint, no wash, no panel, no border, no menu, no OS text, no fake controls. Keep the subject in the specified peripheral region, at full original color/brightness. Do not place any decorations or writing in the reserved empty area. Preserve the source subject and visual identity; move it rather than cover it. Existing small labels on the subject may remain; do not invent text.",
     "placement": "right",
     "asset": "themes/thugs/native-wallpaper.png"
+  },
+  {
+    "slug": "zoro",
+    "tool": "built-in imagegen",
+    "prompt": "Precise layout edit to supplied Zoro green wallpaper. Keep exact green textured background and white swordsman silhouette, same colors and pose and size. Move ONLY the existing white quote from top to LOWER LEFT x5%-40%, y76%-90%, set it as clean readable four lines: \"BRING ON THE HARDSHIP...\" / \"IT'S PREFERRED IN A\" / \"PATH OF CARNAGE\" / \"RORONOA ZORO\". Keep the source credit WALLPAPER FROM OROJACKSON.COM at top right unchanged. Restore old quote area with matching green texture. Top area y4%-19% otherwise has no writing; real bootloader header appears there later. Do not draw any boot menu or instructions. Keep center x37%-62%,y40%-62% unchanged for native black menu. No tint, no panels, no redesign. Full landscape16:9.",
+    "asset": "themes/zoro/native-wallpaper.png",
+    "placement": "Quote below native menu, lower left"
   }
 ]

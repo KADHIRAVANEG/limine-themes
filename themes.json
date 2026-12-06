@@ -2381,8 +2381,8 @@
       "green"
     ],
     "layoutLabel": "Native centered terminal",
-    "background": "themes/zoro/background.png",
-    "backgroundSha256": "7096c54024ffd56ad19ab7f14e5f4ecba768acd8b5ec426a2b004310f51982cd",
+    "background": "themes/zoro/native-wallpaper.png",
+    "backgroundSha256": "05d84ed9a270968fd98beb2d13e9ca6eb30356274cdfd84e7af8cb0d1fa67107",
     "menu": {
       "entries": [
         "Arch Linux",
@@ -2404,6 +2404,13 @@
       "font": {
         "family": "Limine built-in 8x16",
         "notice": "themes/zoro/LIMINE-LICENSE"
+      },
+      "adaptation": {
+        "tool": "built-in imagegen",
+        "status": "AI-assisted quote placement",
+        "date": "2026-12-06",
+        "originalPreserved": true,
+        "promptRecord": "docs/native-artwork-prompts.json"
       }
     },
     "testing": {
@@ -2416,13 +2423,13 @@
           "status": "captured",
           "visualReview": true,
           "configFile": "themes/zoro/theme.conf",
-          "configSha256": "b04bf69e82c0a28997b8210e89bee631346ba269672d09775f82b2c62c03b10c",
+          "configSha256": "3dcbd5983af50af543d4e186189bfee2d0e60503128b7f68653b743fdcd5afd7",
           "screenshot": "artifacts/qemu/zoro-bios-1920x1080.png",
-          "sha256": "8664f0e68daf9eeea9d241e4c8282b2ed0f16db4c55ecbfd26c80697bb79682c",
-          "wallpaperSha256": "7096c54024ffd56ad19ab7f14e5f4ecba768acd8b5ec426a2b004310f51982cd",
-          "selectedSha256": "71f5819210ca4549b25b8783b01bb60346f2a1955f69a82a4d983639248ace02",
+          "sha256": "b878c26f517d9a8b30c5317bf68fe0427e4b153caf776e1b9a4da64787711c0d",
+          "wallpaperSha256": "05d84ed9a270968fd98beb2d13e9ca6eb30356274cdfd84e7af8cb0d1fa67107",
+          "selectedSha256": "fbd112512a03c65f5e689e8b80b097433927246638f947fdbab87ebdf337c42e",
           "visualFindings": [
-            "Original attachment fills frame, black sample menu visible over green/white, no tint. Wallpaper quote overlaps native branding/help at top; this remains an explicit layout limitation. No installed OS boot tested."
+            "Quote relocated to lower-left and no longer collides with native branding/help. Black sample menu visible over green/white without tint. UEFI help crosses white silhouette but remains visible. Sample contrast warnings remain; no OS boot tested."
           ],
           "reviewScope": "full-size screenshot"
         },
@@ -2434,11 +2441,11 @@
           "status": "captured",
           "visualReview": false,
           "configFile": "themes/zoro/theme.conf",
-          "configSha256": "b04bf69e82c0a28997b8210e89bee631346ba269672d09775f82b2c62c03b10c",
+          "configSha256": "3dcbd5983af50af543d4e186189bfee2d0e60503128b7f68653b743fdcd5afd7",
           "screenshot": "artifacts/qemu/zoro-uefi-1920x1080.png",
-          "sha256": "0e6ed112c929f3fc6d9cc0036aed3bccec94cac73d3584032d823fed08473dc7",
-          "wallpaperSha256": "7096c54024ffd56ad19ab7f14e5f4ecba768acd8b5ec426a2b004310f51982cd",
-          "selectedSha256": "0357f3acee0f9597b98d72cd20c0764b582746c55276c67077e257e64d718d04",
+          "sha256": "19656dd1d75e3b327224f8ee73d699f718738b1d72a70165af5cc22a31c087a3",
+          "wallpaperSha256": "05d84ed9a270968fd98beb2d13e9ca6eb30356274cdfd84e7af8cb0d1fa67107",
+          "selectedSha256": "bea3550fc8edb5a31f50ba2f7ad0728f8a037f5ae3cdbf3e0df16119ae507edf",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
@@ -2450,11 +2457,11 @@
           "status": "captured",
           "visualReview": false,
           "configFile": "themes/zoro/compact.conf",
-          "configSha256": "895096a319565f12562eca492ef39dd80398cde6d82231bf9b721a6df7d9d38f",
+          "configSha256": "7623ac527769adb8f94d81cfc7d1191c55aa04d72b20252ab061bc311fc0ad07",
           "screenshot": "artifacts/qemu/zoro-bios-1024x768.png",
-          "sha256": "32b1874f6ba47eb92ad28dc9a2a0867119dc1f864481c0b5d5b5e96d25a96ab7",
-          "wallpaperSha256": "7096c54024ffd56ad19ab7f14e5f4ecba768acd8b5ec426a2b004310f51982cd",
-          "selectedSha256": "68360cc2c304848743872db7110a98b90f72f683e50797bc4eafe500ae5646b9",
+          "sha256": "6ad94f4f5dc9b12a457599c47de50f7f239544cabe15bc6741f5b530a6cc231d",
+          "wallpaperSha256": "05d84ed9a270968fd98beb2d13e9ca6eb30356274cdfd84e7af8cb0d1fa67107",
+          "selectedSha256": "17097cad3f0954e80c25bcec9cd33bb6cef0f502004a9b25b61e55723ba79172",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
@@ -2466,18 +2473,20 @@
           "status": "captured",
           "visualReview": true,
           "configFile": "themes/zoro/compact.conf",
-          "configSha256": "895096a319565f12562eca492ef39dd80398cde6d82231bf9b721a6df7d9d38f",
+          "configSha256": "7623ac527769adb8f94d81cfc7d1191c55aa04d72b20252ab061bc311fc0ad07",
           "screenshot": "artifacts/qemu/zoro-uefi-1024x768.png",
-          "sha256": "21e1d7114f0deffbe77bc8f66008455d522e570f2eb03a6195088819aa162f40",
-          "wallpaperSha256": "7096c54024ffd56ad19ab7f14e5f4ecba768acd8b5ec426a2b004310f51982cd",
-          "selectedSha256": "57034d7a04ddcc9a93e585459c89b247387fedf4f8aadfc76ec6a81138fd84c3",
+          "sha256": "2c8bd45f73ca1e62b73224406451b2c8981ba32eecc147bd1cd5be20ba67fb97",
+          "wallpaperSha256": "05d84ed9a270968fd98beb2d13e9ca6eb30356274cdfd84e7af8cb0d1fa67107",
+          "selectedSha256": "8aad264301002acbe804c71ee9e044eb0a3fd432bf73a614831202082d9f75be",
           "visualFindings": [
-            "Original attachment fills frame, black sample menu visible over green/white, no tint. Wallpaper quote overlaps native branding/help at top; this remains an explicit layout limitation. No installed OS boot tested."
+            "Quote relocated to lower-left and no longer collides with native branding/help. Black sample menu visible over green/white without tint. UEFI help crosses white silhouette but remains visible. Sample contrast warnings remain; no OS boot tested."
           ],
           "reviewScope": "full-size screenshot"
         }
       ]
     },
-    "backgroundSource": "User attachment; unchanged original image."
+    "backgroundSource": "AI-assisted quote relocation; original attachment retained unchanged.",
+    "originalBackground": "themes/zoro/background.png",
+    "originalBackgroundSha256": "7096c54024ffd56ad19ab7f14e5f4ecba768acd8b5ec426a2b004310f51982cd"
   }
 ]
