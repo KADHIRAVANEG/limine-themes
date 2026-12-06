@@ -52,3 +52,22 @@ overflow found during testing was corrected before the successful runs.
 No native theme, installer or bootloader changes were made in this revision;
 QEMU was not rerun for this website-only change. Hosted CI remains unverified
 for this branch; the previously reported runner/Playwright mismatch is unchanged.
+
+## Blueprint alignment — 2026-12-06
+
+Blueprint's derived native-wallpaper.png was adjusted with built-in imagegen to
+align its empty CPU socket around Limine's captured five-entry menu. Original
+background.png and native menu positioning/configuration remain unchanged.
+Full prompts are recorded in blueprint-image-prompt.txt. Image URLs now include
+the manifest content hash to prevent stale browser artwork after updates.
+
+All four Blueprint BIOS/UEFI and 1080p/1024×768 framebuffer/selection pairs were
+recaptured. Full-size BIOS 1080p and UEFI compact screenshots were inspected:
+text stays inside the socket; 1080p alignment is visually centered, while native
+compact cell rounding leaves a small vertical offset. This layout is intended
+for the five sample entries; longer lists can extend outside the socket.
+Contrast checks remain clear for Blueprint. The full 88-pair evidence index,
+complete browser snapshots at both sizes, and bundled compact evidence image
+were refreshed. Static validation, 24 isolated installer tests and 114 browser
+assertions passed; site build passed. No real bootloader installation or OS boot
+was performed, and no changes were pushed, merged or published.

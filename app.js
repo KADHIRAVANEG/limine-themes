@@ -26,7 +26,7 @@ function actualPreviewHtml(theme, selected = theme.menu.selected, resolution = '
     const index = i+offset, top = y+i*ch;
     return `<g data-entry-index="${index}" style="cursor:pointer">${index===selected?`<rect x="${x}" y="${top}" width="${(entry.length+2)*cw}" height="${ch}" fill="${fg}"/>`:''}${text(x+cw,top+ch*.82,entry,index===selected?bg:fg)}</g>`;
   }).join('');
-  return `<div class="actual-screen" style="aspect-ratio:${width}/${height}"><img ${lazy?'loading="lazy"':''} src="./${theme.background}" alt=""/><svg viewBox="0 0 ${width} ${height}" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect x="${margin}" y="${margin}" width="${width-2*margin}" height="${height-2*margin}" fill="${bg}" opacity="${1-parseInt(c.term_background.slice(0,2),16)/255}"/><g font-family="monospace" font-size="${ch}" letter-spacing="${cw-ch*.6}">${text((width-c.interface_branding.length*cw)/2,margin+ch*1.82,c.interface_branding,accent)}${text(margin+4*cw,margin+ch*3.82,'ARROWS Select   ENTER Boot   E Edit',accent)}${text(width-margin-17*cw,margin+ch*3.82,'B Blank Entry',accent)}${entryRows}${offset?text(width/2,margin+ch*4.8,'↑↑↑',accent):''}${offset+capacity<entries.length?text(width/2,height-margin-ch*2,'↓↓↓',accent):''}</g></svg></div>`;
+  return `<div class="actual-screen" style="aspect-ratio:${width}/${height}"><img ${lazy?'loading="lazy"':''} src="./${theme.background}?v=${theme.backgroundSha256.slice(0,12)}" alt=""/><svg viewBox="0 0 ${width} ${height}" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect x="${margin}" y="${margin}" width="${width-2*margin}" height="${height-2*margin}" fill="${bg}" opacity="${1-parseInt(c.term_background.slice(0,2),16)/255}"/><g font-family="monospace" font-size="${ch}" letter-spacing="${cw-ch*.6}">${text((width-c.interface_branding.length*cw)/2,margin+ch*1.82,c.interface_branding,accent)}${text(margin+4*cw,margin+ch*3.82,'ARROWS Select   ENTER Boot   E Edit',accent)}${text(width-margin-17*cw,margin+ch*3.82,'B Blank Entry',accent)}${entryRows}${offset?text(width/2,margin+ch*4.8,'↑↑↑',accent):''}${offset+capacity<entries.length?text(width/2,height-margin-ch*2,'↓↓↓',accent):''}</g></svg></div>`;
 }
 function renderTags() {
   const tags = ['all',...new Set(state.themes.flatMap(t=>t.tags))];
@@ -48,7 +48,8 @@ function renderFeaturedTheme() {
   $('.featured-name').textContent = theme.title;
   $('#featured-description').textContent = theme.tagline.split(' Adapted from')[0];
   $('#featured-position').textContent = `${heroRotation.index+1} / ${state.themes.length}`;
-  const next=new Image();next.src='./'+state.themes[(heroRotation.index+1)%state.themes.length].background;
+  const nextTheme=state.themes[(heroRotation.index+1)%state.themes.length];
+  const next=new Image();next.src=`./${nextTheme.background}?v=${nextTheme.backgroundSha256.slice(0,12)}`;
 }
 function scheduleHeroRotation() {
   clearInterval(heroRotation.timer); heroRotation.timer = null;

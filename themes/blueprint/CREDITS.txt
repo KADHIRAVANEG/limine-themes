@@ -3,3 +3,4 @@ Original background bytes preserved from local grub-themes. Included with owner 
 Font: built-in Limine 10.8.5 terminal font; no GRUB PF2 files distributed.
 See LIMINE-LICENSE for upstream license.
 Native wallpaper: AI-assisted centered adaptation of the original owner-confirmed Blueprint artwork, generated with built-in imagegen on 2026-12-05. Original background.png retained unchanged. No standard artwork license added.
+Alignment revision: built-in imagegen, 2026-12-06; native socket placement adjusted against QEMU menu captures. See docs/blueprint-image-prompt.txt.

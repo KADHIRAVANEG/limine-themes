@@ -46,6 +46,16 @@
       "screenshot": "artifacts/qemu/nimbus-bios-1920x1080.png",
       "sha256": "8dc22c4fd4373cb9ee4885782ed98e26d30d23147cfcf6ca5e19539d358b347e",
       "finding": "Connected full-scene composition retained by owner; native sample menu sits in central dark window, no tint."
+    },
+    {
+      "screenshot": "artifacts/qemu/blueprint-bios-1920x1080.png",
+      "sha256": "6aa0bb01586b65ba4a098842b2f1937e3aef3298d4d1918e14cef3de1a21a603",
+      "finding": "Socket repositioned around native five-entry menu. Full-size review: labels remain inside the clear CPU pocket; 1080p alignment is visually centered, compact cell rounding leaves a small vertical offset. Header and selection remain visible; no tint."
+    },
+    {
+      "screenshot": "artifacts/qemu/blueprint-uefi-1024x768.png",
+      "sha256": "1bfd176d1daf50e47368d9bfffc30c3300c6c51a1e59ee87a9703992c33d4eb5",
+      "finding": "Socket repositioned around native five-entry menu. Full-size review: labels remain inside the clear CPU pocket; 1080p alignment is visually centered, compact cell rounding leaves a small vertical offset. Header and selection remain visible; no tint."
     }
   ],
   "contactSheets": []

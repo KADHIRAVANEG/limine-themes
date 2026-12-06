@@ -2306,7 +2306,7 @@ window.LIMINE_THEME_CATALOG = [
     ],
     "layoutLabel": "Native centered terminal",
     "background": "themes/blueprint/native-wallpaper.png",
-    "backgroundSha256": "fc046157fb300ce396befbca8be726d4a4334d2dc86ef78f233ab2a47db493e6",
+    "backgroundSha256": "a0350efbd91a2d3022eef884e8b63dcf98616abb0ac37200f43b84193ba62393",
     "menu": {
       "entries": [
         "Arch Linux",
@@ -2331,7 +2331,7 @@ window.LIMINE_THEME_CATALOG = [
       "adaptation": {
         "status": "AI-assisted composition",
         "tool": "built-in imagegen",
-        "date": "2026-12-05",
+        "date": "2026-12-06",
         "originalPreserved": true,
         "promptRecord": "docs/blueprint-image-prompt.txt"
       }
@@ -2344,15 +2344,17 @@ window.LIMINE_THEME_CATALOG = [
           "resolution": "1920x1080",
           "entries": 5,
           "status": "captured",
-          "visualReview": false,
+          "visualReview": true,
           "configFile": "themes/blueprint/theme.conf",
           "configSha256": "ac7996d0c03ac841758baf5dfa0f2ea77bb549998e08389b26c10e1318cb0cb5",
           "screenshot": "artifacts/qemu/blueprint-bios-1920x1080.png",
-          "sha256": "2bcfc94ca522eac3232be060c76b2d1036bf84fee7ba4333867549eedf943376",
-          "wallpaperSha256": "fc046157fb300ce396befbca8be726d4a4334d2dc86ef78f233ab2a47db493e6",
-          "selectedSha256": "4aa86c3f737e67a10f911229366e2333900b2a165b16df5dc2270a6d7106e9f9",
-          "visualFindings": [],
-          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+          "sha256": "6aa0bb01586b65ba4a098842b2f1937e3aef3298d4d1918e14cef3de1a21a603",
+          "wallpaperSha256": "a0350efbd91a2d3022eef884e8b63dcf98616abb0ac37200f43b84193ba62393",
+          "selectedSha256": "40d2f16072f9570a197bcaf5c7e7460c0207eb5d6bb9ccbc0e5585e4d4f71f96",
+          "visualFindings": [
+            "Socket repositioned around native five-entry menu. Full-size review: labels remain inside the clear CPU pocket; 1080p alignment is visually centered, compact cell rounding leaves a small vertical offset. Header and selection remain visible; no tint."
+          ],
+          "reviewScope": "full-size screenshot"
         },
         {
           "slug": "blueprint",
@@ -2364,9 +2366,9 @@ window.LIMINE_THEME_CATALOG = [
           "configFile": "themes/blueprint/theme.conf",
           "configSha256": "ac7996d0c03ac841758baf5dfa0f2ea77bb549998e08389b26c10e1318cb0cb5",
           "screenshot": "artifacts/qemu/blueprint-uefi-1920x1080.png",
-          "sha256": "94f0ccaacc5f4d6420a201fb67fabe440e9f10746135b26c9c14e2cfaf9156b8",
-          "wallpaperSha256": "fc046157fb300ce396befbca8be726d4a4334d2dc86ef78f233ab2a47db493e6",
-          "selectedSha256": "c2177dc54ade33d232479fd9c0f1cc92b4c920c0abaa6ae663596c0984d533fe",
+          "sha256": "edf8344d37d34aea02edf84fb8f19a61cf64fd84aac5e479f3a8722e050fed4e",
+          "wallpaperSha256": "a0350efbd91a2d3022eef884e8b63dcf98616abb0ac37200f43b84193ba62393",
+          "selectedSha256": "a0729c2bc364618399a62536b3d66238b581df5807c87352d23bd5e728af2010",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
@@ -2380,9 +2382,9 @@ window.LIMINE_THEME_CATALOG = [
           "configFile": "themes/blueprint/compact.conf",
           "configSha256": "7ab5f9f4536bf5fc2a9a668128cbfa79f68cb085c29ffd99779994a560960148",
           "screenshot": "artifacts/qemu/blueprint-bios-1024x768.png",
-          "sha256": "6a49a2e0c58332cecd86396e630a87599cb639549ffcce65c3b4472720fb6b6f",
-          "wallpaperSha256": "fc046157fb300ce396befbca8be726d4a4334d2dc86ef78f233ab2a47db493e6",
-          "selectedSha256": "561dcf5c16c1516a94ae51f53311eed42493fa15cb81a3e28ab8ff1fe95e8a5b",
+          "sha256": "d9ccf8267c4dd6fca34e3cea9dfad0ebed2110a3fb3646e25e0d19484242052d",
+          "wallpaperSha256": "a0350efbd91a2d3022eef884e8b63dcf98616abb0ac37200f43b84193ba62393",
+          "selectedSha256": "013e72dfb29de39487d37633de8575feef1045a4839f04a693c6998d0dc3e704",
           "visualFindings": [],
           "reviewScope": "captured; consult hash-matched contact-sheet review separately"
         },
@@ -2392,21 +2394,23 @@ window.LIMINE_THEME_CATALOG = [
           "resolution": "1024x768",
           "entries": 5,
           "status": "captured",
-          "visualReview": false,
+          "visualReview": true,
           "configFile": "themes/blueprint/compact.conf",
           "configSha256": "7ab5f9f4536bf5fc2a9a668128cbfa79f68cb085c29ffd99779994a560960148",
           "screenshot": "artifacts/qemu/blueprint-uefi-1024x768.png",
-          "sha256": "6fc4152b5cf5cd2480739e8f099d94b6a68d8fb9fc0a2450f082e6e27f29c9da",
-          "wallpaperSha256": "fc046157fb300ce396befbca8be726d4a4334d2dc86ef78f233ab2a47db493e6",
-          "selectedSha256": "b96a9629eaa5ced22e90316a5b7c180d13dee2f4707de6579b192de466018a68",
-          "visualFindings": [],
-          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+          "sha256": "1bfd176d1daf50e47368d9bfffc30c3300c6c51a1e59ee87a9703992c33d4eb5",
+          "wallpaperSha256": "a0350efbd91a2d3022eef884e8b63dcf98616abb0ac37200f43b84193ba62393",
+          "selectedSha256": "60b758498eea1f82b6ce8034f8e406b3f5885b3819f88efd200ec73e8a86f2f7",
+          "visualFindings": [
+            "Socket repositioned around native five-entry menu. Full-size review: labels remain inside the clear CPU pocket; 1080p alignment is visually centered, compact cell rounding leaves a small vertical offset. Header and selection remain visible; no tint."
+          ],
+          "reviewScope": "full-size screenshot"
         }
       ]
     },
     "originalBackground": "themes/blueprint/background.png",
     "originalBackgroundSha256": "c2f8573b3bd7dc7ca8d76348a501be002f89742e64f6e4fe4d8085428b09c4ba",
-    "backgroundSource": "Native centered adaptation generated with built-in imagegen from the owner-confirmed original; original retained unchanged.",
+    "backgroundSource": "AI-assisted native Blueprint composition aligned to captured Limine menu; original retained unchanged.",
     "configText": "# Limine 10.8.5 native global appearance options only.\nwallpaper: boot():/limine-themes/blueprint/native-wallpaper.png\nwallpaper_style: stretched\ninterface_branding: Blueprint / Limine\ninterface_branding_colour: 6\ninterface_help_colour: 6\nterm_foreground: ffffff\nterm_background: ff000000\nterm_foreground_bright: ffffff\nterm_background_bright: 000000\nterm_palette: 181818;ff8080;e8f2ff;ffe090;e8f2ff;d6a0ff;ffffff;eeeeee\nterm_palette_bright: 808080;ffaaaa;aaffcc;ffffaa;aaccff;eeaaff;aaffff;ffffff\nterm_font_scale: 2x2\nterm_font_spacing: 1\nterm_margin: 32\nterm_margin_gradient: 0\ninterface_resolution: 1920x1080\n",
     "compactConfigText": "# Limine 10.8.5 native global appearance options only.\nwallpaper: boot():/limine-themes/blueprint/native-wallpaper.png\nwallpaper_style: stretched\ninterface_branding: Blueprint / Limine\ninterface_branding_colour: 6\ninterface_help_colour: 6\nterm_foreground: ffffff\nterm_background: ff000000\nterm_foreground_bright: ffffff\nterm_background_bright: 000000\nterm_palette: 181818;ff8080;e8f2ff;ffe090;e8f2ff;d6a0ff;ffffff;eeeeee\nterm_palette_bright: 808080;ffaaaa;aaffcc;ffffaa;aaccff;eeaaff;aaffff;ffffff\nterm_font_scale: 1x1\nterm_font_spacing: 1\nterm_margin: 32\nterm_margin_gradient: 0\ninterface_resolution: 1024x768\n"
   }

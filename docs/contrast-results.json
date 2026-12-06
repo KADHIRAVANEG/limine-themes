@@ -590,12 +590,12 @@
     {
       "slug": "blueprint",
       "resolution": "1024x768",
-      "wallpaperSha256": "fc046157fb300ce396befbca8be726d4a4334d2dc86ef78f233ab2a47db493e6",
+      "wallpaperSha256": "a0350efbd91a2d3022eef884e8b63dcf98616abb0ac37200f43b84193ba62393",
       "configSha256": "7ab5f9f4536bf5fc2a9a668128cbfa79f68cb085c29ffd99779994a560960148",
       "minimumSampleRegionContrast": {
-        "menu": 10.29,
-        "help": 5.4,
-        "branding": 5.59
+        "menu": 10.5,
+        "help": 6.33,
+        "branding": 6.81
       },
       "regionsBelow4_5": [],
       "configuredReverseSelectionContrast": 21.0
@@ -603,12 +603,12 @@
     {
       "slug": "blueprint",
       "resolution": "1920x1080",
-      "wallpaperSha256": "fc046157fb300ce396befbca8be726d4a4334d2dc86ef78f233ab2a47db493e6",
+      "wallpaperSha256": "a0350efbd91a2d3022eef884e8b63dcf98616abb0ac37200f43b84193ba62393",
       "configSha256": "ac7996d0c03ac841758baf5dfa0f2ea77bb549998e08389b26c10e1318cb0cb5",
       "minimumSampleRegionContrast": {
-        "menu": 10.29,
-        "help": 4.98,
-        "branding": 5.45
+        "menu": 10.5,
+        "help": 5.6,
+        "branding": 6.45
       },
       "regionsBelow4_5": [],
       "configuredReverseSelectionContrast": 21.0
