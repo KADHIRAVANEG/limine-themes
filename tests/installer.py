@@ -187,7 +187,7 @@ class InstallerTests(unittest.TestCase):
 
     def test_retired_themes_are_not_installable(self):
         slugs=self.run_install('--list').stdout.splitlines()
-        self.assertEqual(len(slugs),21)
+        self.assertEqual(len(slugs),22)
         self.assertIn('blueprint',slugs)
         removed=json.loads((ROOT/'docs/collection-selection.json').read_text())['removed']
         for slug in removed:

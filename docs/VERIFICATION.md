@@ -71,3 +71,14 @@ complete browser snapshots at both sizes, and bundled compact evidence image
 were refreshed. Static validation, 24 isolated installer tests and 114 browser
 assertions passed; site build passed. No real bootloader installation or OS boot
 was performed, and no changes were pushed, merged or published.
+
+## Zoro addition — 2026-12-06
+
+Added theme zoro on feat/zoro-theme using the supplied PNG byte-for-byte.
+No generated artwork or tint. Black native text, 1080p32px and compact16px
+presets. Four BIOS/UEFI resolution/selection captures completed; full-size BIOS
+1080p and UEFI compact reviewed. Menu is visible, but the image's quote overlaps
+native branding/help; original composition is preserved and the limitation is
+recorded. Sample menu contrast passes; header/help minima remain flagged.
+117 browser assertions passed for22themes; complete snapshots exported at both
+resolutions. Source mark OROJACKSON.COM retained; creator/license unverified.

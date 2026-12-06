@@ -7,7 +7,8 @@
     "gas_station",
     "motorcycle",
     "spider",
-    "yorha"
+    "yorha",
+    "zoro"
   ],
   "meaning": "Conservative checks over entire sample text rectangles, including pixels between glyphs. These are not glyph-by-glyph native readability certification. Configured native tint is included in the sample calculation. Low values are warnings requiring visual review; subtle tint is not a readability guarantee.",
   "ownerPreference": "Five unchanged originals use approximately 15% native black tint; all other themes remain transparent. Original artwork can retain low-contrast areas.",
@@ -611,6 +612,38 @@
         "branding": 6.45
       },
       "regionsBelow4_5": [],
+      "configuredReverseSelectionContrast": 21.0
+    },
+    {
+      "slug": "zoro",
+      "resolution": "1024x768",
+      "wallpaperSha256": "7096c54024ffd56ad19ab7f14e5f4ecba768acd8b5ec426a2b004310f51982cd",
+      "configSha256": "895096a319565f12562eca492ef39dd80398cde6d82231bf9b721a6df7d9d38f",
+      "minimumSampleRegionContrast": {
+        "menu": 6.34,
+        "help": 4.0,
+        "branding": 4.41
+      },
+      "regionsBelow4_5": [
+        "help",
+        "branding"
+      ],
+      "configuredReverseSelectionContrast": 21.0
+    },
+    {
+      "slug": "zoro",
+      "resolution": "1920x1080",
+      "wallpaperSha256": "7096c54024ffd56ad19ab7f14e5f4ecba768acd8b5ec426a2b004310f51982cd",
+      "configSha256": "b04bf69e82c0a28997b8210e89bee631346ba269672d09775f82b2c62c03b10c",
+      "minimumSampleRegionContrast": {
+        "menu": 5.79,
+        "help": 4.0,
+        "branding": 4.49
+      },
+      "regionsBelow4_5": [
+        "help",
+        "branding"
+      ],
       "configuredReverseSelectionContrast": 21.0
     }
   ]

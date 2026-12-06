@@ -43,3 +43,7 @@ tint. Omnitrix and Celebrate remain unchanged. All source backgrounds remain
 byte-for-byte preserved. AI-assisted assets are separately identified; no standard
 artwork license is invented. Spider-Man and the two Batman originals remain
 unchanged at the owner's request.
+
+Zoro: user-supplied original PNG, 2026-12-06, retained byte-for-byte. Visible source
+credit OROJACKSON.COM preserved. Creator and redistribution license unverified.
+Do not attribute this attachment to KADHIRAVANEG or infer an artwork license.

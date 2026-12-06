@@ -13,4 +13,4 @@ for folder in sorted((ROOT/'themes').iterdir()):
         assert path.read_text()==compact,f'{folder.name}: compact preset stale'
     else:
         path.write_text(compact)
-print('VERDICT: PASS — compact native presets fresh' if '--check' in sys.argv else 'Generated 21 compact native presets')
+print('VERDICT: PASS — compact native presets fresh' if '--check' in sys.argv else 'Generated compact native presets')

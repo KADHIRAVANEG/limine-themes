@@ -11,7 +11,7 @@ ROOT=Path(__file__).resolve().parents[1]
 
 class ManifestTests(unittest.TestCase):
     def test_valid(self):
-        self.assertEqual(validate(json.loads((ROOT/'themes.json').read_text())),21)
+        self.assertEqual(validate(json.loads((ROOT/'themes.json').read_text())),22)
 
     def test_mutations_rejected(self):
         original=json.loads((ROOT/'themes.json').read_text())

@@ -2370,5 +2370,114 @@
     "originalBackground": "themes/blueprint/background.png",
     "originalBackgroundSha256": "c2f8573b3bd7dc7ca8d76348a501be002f89742e64f6e4fe4d8085428b09c4ba",
     "backgroundSource": "AI-assisted native Blueprint composition aligned to captured Limine menu; original retained unchanged."
+  },
+  {
+    "slug": "zoro",
+    "title": "Zoro",
+    "tagline": "A white swordsman silhouette on vivid green, using your original wallpaper.",
+    "tags": [
+      "anime",
+      "illustration",
+      "green"
+    ],
+    "layoutLabel": "Native centered terminal",
+    "background": "themes/zoro/background.png",
+    "backgroundSha256": "7096c54024ffd56ad19ab7f14e5f4ecba768acd8b5ec426a2b004310f51982cd",
+    "menu": {
+      "entries": [
+        "Arch Linux",
+        "Advanced options",
+        "Ubuntu 24.04 LTS",
+        "Windows Boot Manager",
+        "UEFI Firmware"
+      ],
+      "selected": 0
+    },
+    "attribution": {
+      "artwork": {
+        "author": "Unverified; visible source credit OROJACKSON.COM",
+        "status": "user-supplied-unverified",
+        "date": "2026-12-06",
+        "license": "Not specified; redistribution permission unverified.",
+        "sourceCredit": "OROJACKSON.COM"
+      },
+      "font": {
+        "family": "Limine built-in 8x16",
+        "notice": "themes/zoro/LIMINE-LICENSE"
+      }
+    },
+    "testing": {
+      "runs": [
+        {
+          "slug": "zoro",
+          "firmware": "bios",
+          "resolution": "1920x1080",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": true,
+          "configFile": "themes/zoro/theme.conf",
+          "configSha256": "b04bf69e82c0a28997b8210e89bee631346ba269672d09775f82b2c62c03b10c",
+          "screenshot": "artifacts/qemu/zoro-bios-1920x1080.png",
+          "sha256": "8664f0e68daf9eeea9d241e4c8282b2ed0f16db4c55ecbfd26c80697bb79682c",
+          "wallpaperSha256": "7096c54024ffd56ad19ab7f14e5f4ecba768acd8b5ec426a2b004310f51982cd",
+          "selectedSha256": "71f5819210ca4549b25b8783b01bb60346f2a1955f69a82a4d983639248ace02",
+          "visualFindings": [
+            "Original attachment fills frame, black sample menu visible over green/white, no tint. Wallpaper quote overlaps native branding/help at top; this remains an explicit layout limitation. No installed OS boot tested."
+          ],
+          "reviewScope": "full-size screenshot"
+        },
+        {
+          "slug": "zoro",
+          "firmware": "uefi",
+          "resolution": "1920x1080",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/zoro/theme.conf",
+          "configSha256": "b04bf69e82c0a28997b8210e89bee631346ba269672d09775f82b2c62c03b10c",
+          "screenshot": "artifacts/qemu/zoro-uefi-1920x1080.png",
+          "sha256": "0e6ed112c929f3fc6d9cc0036aed3bccec94cac73d3584032d823fed08473dc7",
+          "wallpaperSha256": "7096c54024ffd56ad19ab7f14e5f4ecba768acd8b5ec426a2b004310f51982cd",
+          "selectedSha256": "0357f3acee0f9597b98d72cd20c0764b582746c55276c67077e257e64d718d04",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        },
+        {
+          "slug": "zoro",
+          "firmware": "bios",
+          "resolution": "1024x768",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": false,
+          "configFile": "themes/zoro/compact.conf",
+          "configSha256": "895096a319565f12562eca492ef39dd80398cde6d82231bf9b721a6df7d9d38f",
+          "screenshot": "artifacts/qemu/zoro-bios-1024x768.png",
+          "sha256": "32b1874f6ba47eb92ad28dc9a2a0867119dc1f864481c0b5d5b5e96d25a96ab7",
+          "wallpaperSha256": "7096c54024ffd56ad19ab7f14e5f4ecba768acd8b5ec426a2b004310f51982cd",
+          "selectedSha256": "68360cc2c304848743872db7110a98b90f72f683e50797bc4eafe500ae5646b9",
+          "visualFindings": [],
+          "reviewScope": "captured; consult hash-matched contact-sheet review separately"
+        },
+        {
+          "slug": "zoro",
+          "firmware": "uefi",
+          "resolution": "1024x768",
+          "entries": 5,
+          "status": "captured",
+          "visualReview": true,
+          "configFile": "themes/zoro/compact.conf",
+          "configSha256": "895096a319565f12562eca492ef39dd80398cde6d82231bf9b721a6df7d9d38f",
+          "screenshot": "artifacts/qemu/zoro-uefi-1024x768.png",
+          "sha256": "21e1d7114f0deffbe77bc8f66008455d522e570f2eb03a6195088819aa162f40",
+          "wallpaperSha256": "7096c54024ffd56ad19ab7f14e5f4ecba768acd8b5ec426a2b004310f51982cd",
+          "selectedSha256": "57034d7a04ddcc9a93e585459c89b247387fedf4f8aadfc76ec6a81138fd84c3",
+          "visualFindings": [
+            "Original attachment fills frame, black sample menu visible over green/white, no tint. Wallpaper quote overlaps native branding/help at top; this remains an explicit layout limitation. No installed OS boot tested."
+          ],
+          "reviewScope": "full-size screenshot"
+        }
+      ]
+    },
+    "backgroundSource": "User attachment; unchanged original image."
   }
 ]

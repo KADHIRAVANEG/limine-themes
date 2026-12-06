@@ -56,6 +56,16 @@
       "screenshot": "artifacts/qemu/blueprint-uefi-1024x768.png",
       "sha256": "1bfd176d1daf50e47368d9bfffc30c3300c6c51a1e59ee87a9703992c33d4eb5",
       "finding": "Socket repositioned around native five-entry menu. Full-size review: labels remain inside the clear CPU pocket; 1080p alignment is visually centered, compact cell rounding leaves a small vertical offset. Header and selection remain visible; no tint."
+    },
+    {
+      "screenshot": "artifacts/qemu/zoro-bios-1920x1080.png",
+      "sha256": "8664f0e68daf9eeea9d241e4c8282b2ed0f16db4c55ecbfd26c80697bb79682c",
+      "finding": "Original attachment fills frame, black sample menu visible over green/white, no tint. Wallpaper quote overlaps native branding/help at top; this remains an explicit layout limitation. No installed OS boot tested."
+    },
+    {
+      "screenshot": "artifacts/qemu/zoro-uefi-1024x768.png",
+      "sha256": "21e1d7114f0deffbe77bc8f66008455d522e570f2eb03a6195088819aa162f40",
+      "finding": "Original attachment fills frame, black sample menu visible over green/white, no tint. Wallpaper quote overlaps native branding/help at top; this remains an explicit layout limitation. No installed OS boot tested."
     }
   ],
   "contactSheets": []

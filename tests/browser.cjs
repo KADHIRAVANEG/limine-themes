@@ -11,8 +11,8 @@ const {launch,repo}=require('../tools/browser.cjs');
   const errors=[];page.on('pageerror',e=>errors.push(e.message));
   await page.clock.install();
   const url=process.env.PREVIEW_URL||pathToFileURL(path.join(repo,'index.html')).href;
-  await page.goto(url);await page.waitForFunction(()=>state.themes.length===21);
-  check(await page.locator('.card').count(),21,'all cards');
+  await page.goto(url);await page.waitForFunction(()=>state.themes.length===22);
+  check(await page.locator('.card').count(),22,'all cards');
   check(await page.evaluate(()=>state.themes.every(t=>t.config.term_font_scale==='2x2'&&t.compactConfig.term_font_scale==='1x1')),true,'large and compact native fonts');
   check(await page.evaluate(()=>state.themes.every(t=>t.config.term_background===(['gas_station','bmw','motorcycle','bmw_gtr','yorha'].includes(t.slug)?'d9000000':t.config.term_background.startsWith('ff')?t.config.term_background:''))),true,'native tint matches owner choices');
   check(await page.locator('.card .actual-screen svg > rect').evaluateAll(rects=>rects.filter(rect=>Number(rect.getAttribute('opacity'))>0).length),5,'only five previews have subtle tint');
@@ -28,13 +28,13 @@ const {launch,repo}=require('../tools/browser.cjs');
   await page.clock.pauseAt(new Date('2030-01-01T00:00:00Z'));
   await page.evaluate(()=>{heroRotation.index=0;heroRotation.paused=false;renderFeaturedTheme();scheduleHeroRotation();});
   const seen=[];
-  for(let i=0;i<21;i++){
+  for(let i=0;i<22;i++){
    seen.push(await page.locator('.featured-name').textContent());
    const before=await page.locator('#featured-position').textContent();
    await page.clock.runFor(9999);check(await page.locator('#featured-position').textContent(),before,'no early rotation');
    await page.clock.runFor(1);
   }
-  check(new Set(seen).size,21,'all themes visited');
+  check(new Set(seen).size,22,'all themes visited');
   check(await page.locator('.featured-name').textContent(),seen[0],'full loop');
   await page.getByRole('button',{name:'Pause slideshow'}).click();
   const paused=await page.locator('.featured-name').textContent();
@@ -126,12 +126,12 @@ const {launch,repo}=require('../tools/browser.cjs');
   const storage=await browser.newContext({colorScheme:'dark',reducedMotion:'reduce'});
   await storage.addInitScript(()=>{Object.defineProperty(window,'localStorage',{get(){throw Error('blocked');}});});
   const offline=await storage.newPage();await offline.goto(pathToFileURL(path.join(repo,'index.html')).href);
-  check(await offline.locator('.card').count(),21,'file offline catalog');
+  check(await offline.locator('.card').count(),22,'file offline catalog');
   check(await offline.locator('html').getAttribute('data-color-mode'),'dark','system mode without storage');
   check(await offline.evaluate(()=>heroRotation.paused),true,'reduced motion pauses autoplay');
   await offline.getByRole('button',{name:'Switch to light mode'}).click();
   check(await offline.locator('html').getAttribute('data-color-mode'),'light','toggle without storage');
   await storage.close();
-  console.log(`VERDICT: PASS — ${checks} browser assertions; 21 themes, slideshow, simulator, modes, mobile and file://`);
+  console.log(`VERDICT: PASS — ${checks} browser assertions; 22 themes, slideshow, simulator, modes, mobile and file://`);
  }finally{await browser.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;});

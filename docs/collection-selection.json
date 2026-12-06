@@ -1,5 +1,5 @@
 {
-  "themeCount": 21,
+  "themeCount": 22,
   "removed": [
     "brutalist",
     "wiz",
@@ -32,5 +32,8 @@
     "ben",
     "street",
     "nimbus"
+  ],
+  "originalArtworkContrastWarnings": [
+    "zoro"
   ]
 }

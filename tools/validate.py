@@ -24,7 +24,7 @@ def contrast(a,b):
 
 
 def validate(themes, root=ROOT):
-    assert isinstance(themes,list) and len(themes)==21, 'Expected 21 themes'
+    assert isinstance(themes,list) and len(themes)==22, 'Expected 22 themes'
     seen=set()
     for theme in themes:
         slug=theme['slug']
@@ -94,7 +94,10 @@ def validate(themes, root=ROOT):
             assert len(config['interface_branding'])<=cols,f'{slug}: branding clipped'
             assert cols>=80 and rows-8>=5,f'{slug}: help/menu clipped'
         artwork=theme['attribution']['artwork']
-        assert artwork['author']=='KADHIRAVANEG' and artwork['status']=='owner-confirmed'
+        if slug=='zoro':
+            assert artwork['status']=='user-supplied-unverified' and artwork.get('sourceCredit')=='OROJACKSON.COM'
+        else:
+            assert artwork['author']=='KADHIRAVANEG' and artwork['status']=='owner-confirmed'
         assert (folder/'CREDITS.txt').is_file()
         notice=root/theme['attribution']['font']['notice']
         assert notice.parent==folder and notice.is_file(),f'{slug}: font notice missing'

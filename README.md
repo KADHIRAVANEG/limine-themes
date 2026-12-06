@@ -1,6 +1,6 @@
 # Limine Themes
 
-21 native themes for **Limine 10.8.5**, with a lightweight gallery, interactive
+22 native themes for **Limine 10.8.5**, with a lightweight gallery, interactive
 browser approximations, transactional appearance installer, and isolated QEMU
 evidence. Original artwork by **KADHIRAVANEG**, preserved unchanged. Street and Nimbus keep their full-scene native adaptations. Gas Station, BMW, Road King, BMW GTR and YoRHa use the unchanged original images with approximately 15% native black tint. Other themes retain their existing compositions.
 
@@ -150,3 +150,12 @@ Native font is provided by Limine, with upstream notices copied into each theme.
 Website Space Grotesk uses SIL OFL 1.1 with bundled notice. See
 [credits](docs/ASSET-CREDITS.md); do not treat the project MIT license as a separate
 artwork license.
+
+## Zoro
+
+The Zoro theme uses the supplied green silhouette wallpaper unchanged, including
+its quote and OROJACKSON.COM source mark. It uses black native text without tint.
+Menu sample contrast passes at both resolutions; header/help sample minima can
+fall below 4.5:1. The artwork creator and redistribution license are unverified;
+the supplied file is not covered by the repository's code MIT license or the
+owner-confirmed attribution for the earlier collection.
