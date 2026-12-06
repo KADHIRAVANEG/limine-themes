@@ -4,10 +4,10 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Limine Themes</title>
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230a0d14'/%3E%3Crect x='6' y='7' width='4' height='18' rx='1' fill='%23ff7a18'/%3E%3Cpath d='M15 21h11v3H15z' fill='%23e6ecf3'/%3E%3C/svg%3E" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%23354eb3'/%3E%3Cpath d='M7 5v22h20M14 5v15h13' fill='none' stroke='white' stroke-width='3'/%3E%3C/svg%3E" />
   <meta name="description" content="A curated collection of Limine configurations and themes for Linux. Pick one, copy a single command, reboot beautifully." />
   <meta property="og:title" content="Limine Themes" />
-  <meta property="og:description" content="Hand-crafted Limine boot menu themes with a transactional theme installer." />
+  <meta property="og:description" content="Native Limine boot menus. Explore the artwork, preview a theme and install it on your existing setup." />
   <script>
     (() => {
       let mode;
@@ -16,17 +16,17 @@
         ? mode : (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
     })();
   </script>
-  <link rel="stylesheet" href="./styles.css?v=19" />
+  <link rel="stylesheet" href="./styles.css?v=20" />
 </head>
 <body>
   <a class="skip-link" href="#themes">Skip to themes</a>
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="brand" href="#top" id="top">
-        <span class="brand-symbol" aria-hidden="true">l<span>_</span></span>
+        <span class="brand-symbol" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M7 5v22h20M14 5v15h13"/></svg></span>
         <span class="brand-stack">
           <span class="brand-name">Limine Themes</span>
-          <span class="brand-sub">Boot with character.</span>
+          <span class="brand-sub">The native theme library.</span>
         </span>
       </a>
       <nav class="site-nav">
@@ -39,29 +39,26 @@
   </header>
 
   <main>
-    <section class="hero">
-      <div class="wrap hero-layout">
-        <div class="hero-copy">
-          <p class="hero-intro"><span class="status-dot" aria-hidden="true"></span> A little personality, before the OS.</p>
-          <h1 class="hero-title">Your machine.<br>Your first<br>impression.</h1>
-          <p class="lede">A collection of boot screens for people who make Linux their own. Find your style. Take it for a test drive.</p>
-          <div class="cta">
-            <a class="btn btn-primary" href="#themes"><span id="cta-count">Browse</span> themes <span aria-hidden="true">↗</span></a>
-            <a class="hero-install-link" href="#install">Installation guide</a>
-          </div>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap">
+        <div class="hero-heading">
+          <h1 id="hero-title">Before the<br>desktop.</h1>
+          <div class="hero-copy"><p>Make your first screen your own.<br>21 themes for the Limine bootloader.</p><a class="btn btn-primary" href="#themes"><span id="cta-count">Browse</span> themes</a></div>
         </div>
         <figure class="hero-display">
-          <div class="monitor-shell"><div class="monitor-bar"><span></span><span></span><span></span><span class="monitor-title">A different kind of startup screen</span></div><button type="button" id="hero-theme-preview" class="hero-theme-preview" aria-label="Open featured theme preview"></button><div class="monitor-chin"><span></span></div></div>
-          <div class="monitor-stand" aria-hidden="true"></div>
-          <figcaption><span class="featured-name">Nimbus</span><span class="featured-controls"><span id="featured-position"></span><button type="button" id="hero-autoplay-toggle">Pause slideshow</button></span></figcaption>
+          <button type="button" id="hero-theme-preview" class="hero-theme-preview" aria-label="Open featured theme preview"></button>
+          <figcaption class="featured-info">
+            <div><span class="feature-label">On the screen</span><h2 class="featured-name">Nimbus</h2><p id="featured-description">Explore the native menu.</p></div>
+            <div class="feature-actions"><button type="button" class="btn btn-primary" id="featured-open">Explore this theme</button><span class="preview-note">Interactive browser approximation</span></div>
+            <div class="featured-controls"><span id="featured-position"></span><button type="button" id="hero-autoplay-toggle">Pause slideshow</button></div>
+          </figcaption>
         </figure>
+        <div class="collection-note"><span>Made for Limine <strong>10.8.5</strong></span><span>BIOS + UEFI</span><a href="./docs/NATIVE-LIMINE.md">About native previews</a></div>
       </div>
     </section>
-    <div class="collection-note wrap"><span>Small change. A much better boot.</span><p>Native Limine menus <span aria-hidden="true">/</span> 21 wallpapers <span aria-hidden="true">/</span> Open source</p></div>
-
     <section id="themes" class="themes">
       <div class="wrap">
-        <div class="collection-heading"><div><h2>The collection</h2><p>Pick a screen that feels like you.</p></div><a href="#install">New to Limine? Start here <span aria-hidden="true">↗</span></a></div>
+        <div class="collection-heading"><div><h2>Find your first screen.</h2><p>Browse the artwork. Try the menu. Choose your theme.</p></div><a href="#install">Installing a theme</a></div>
         <div class="filter-bar">
           <div class="search-control"><label for="search">Find a theme</label>
           <input id="search" type="search" class="search" placeholder="Name, style, or color… ( / to search )" autocomplete="off" /></div>
@@ -77,15 +74,15 @@
     </section>
 
     <section id="install" class="install">
-      <div class="wrap">
-        <h2>A fresh start.<br>Three commands away.</h2>
+      <div class="wrap install-layout">
+        <div class="install-copy"><h2>Give your boot menu<br>a new look.</h2>
         <p class="section-sub">Native Limine 10.8.5 themes for an existing installation. Browser previews approximate the native terminal menu. Review QEMU evidence before installing. Your boot entries and original backup are preserved.</p>
-        <pre class="block"><code>git clone https://github.com/KADHIRAVANEG/limine-themes
+        </div><div class="install-commands"><pre class="block"><code>git clone https://github.com/KADHIRAVANEG/limine-themes
 cd limine-themes
 sudo ./install.sh miku
 sudo ./install.sh --restore
 sudo ./install.sh --uninstall</code></pre>
-        <p>Read <a href="./docs/INSTALLER.md">installation and recovery instructions</a>. Installation changes appearance options and copies assets; it never installs bootloader binaries or changes firmware.</p>
+        <p>Read <a href="./docs/INSTALLER.md">installation and recovery instructions</a>. Installation changes appearance options and copies assets; it never installs bootloader binaries or changes firmware.</p></div>
       </div>
     </section>
   </main>
@@ -93,7 +90,7 @@ sudo ./install.sh --uninstall</code></pre>
   <footer class="site-footer">
     <div class="wrap footer-inner">
       <span>Code: MIT · artwork: KADHIRAVANEG</span>
-      <span>made for the linux community</span>
+      <span>Native Limine themes by KADHIRAVANEG</span>
     </div>
   </footer>
 
@@ -131,7 +128,7 @@ sudo ./install.sh --uninstall</code></pre>
     </article>
   </dialog>
 
-  <script src="./catalog.generated.js?v=19"></script>
-  <script src="./app.js?v=19"></script>
+  <script src="./catalog.generated.js?v=20"></script>
+  <script src="./app.js?v=20"></script>
 </body>
 </html>

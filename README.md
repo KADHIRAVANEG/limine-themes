@@ -6,8 +6,9 @@ evidence. Original artwork by **KADHIRAVANEG**, preserved unchanged. Street and 
 
 **For reference, look at [grub-themes](https://github.com/KADHIRAVANEG/grub-themes).**
 This collection retains 21 themes from its local main checkout, including
-improvements not yet published there. Its split hero, monitor frame, artwork
-cards and preview workflow are the design reference. At the owner’s request, Brutalist through Neo-Brutal were removed, except Blueprint,
+improvements not yet published there. The website now has its own Limine design: a wide native preview with a theme
+information sidebar, larger two-column artwork library, and responsive mobile
+layout. Search, style filters, slideshow and interactive previews remain. At the owner’s request, Brutalist through Neo-Brutal were removed, except Blueprint,
 which has a centered composition. Gas Station, Street and Omnitrix use clean
 originals without baked-in GRUB panels. Native Limine menus replace
 GRUB widgets/PF2 typography; see [capabilities and differences](docs/NATIVE-LIMINE.md).

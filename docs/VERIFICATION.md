@@ -32,3 +32,23 @@ Website: http://127.0.0.1:8000/ (local only).
 Native screenshots, logs and contact sheets remain in artifacts/qemu.
 Built-in imagegen prompt records for retained adaptations are in
 native-artwork-prompts.json; active five restored originals have no AI edits.
+
+## Website redesign — 2026-12-06
+
+A new Limine website shell replaces the inherited GRUB monitor layout: a large
+masthead, wide preview with theme-information sidebar, and two-column library.
+Blueprint is the initial featured theme; the 10-second full-collection loop
+continues from there. Light mode uses a cool paper/cobalt palette; dark mode
+retains neutral #242424, #2e2e2e and #383838 surfaces. Native artwork colors and
+tint choices are unaffected.
+
+114 browser assertions passed against file:// and the staged site over HTTP,
+including the new sidebar preview button, existing simulator/keyboard controls,
+full slideshow loop, theme-pixel equality between modes and no overflow at
+1440, 768, 390 and 320 pixels. Static validation and site build passed.
+Desktop and mobile screenshots in both modes, plus library and dialog views,
+were inspected locally in artifacts/redesign-*.png. A 320px installation-column
+overflow found during testing was corrected before the successful runs.
+No native theme, installer or bootloader changes were made in this revision;
+QEMU was not rerun for this website-only change. Hosted CI remains unverified
+for this branch; the previously reported runner/Playwright mismatch is unchanged.

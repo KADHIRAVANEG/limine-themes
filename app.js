@@ -39,13 +39,14 @@ function renderGrid() {
   const q = state.query.toLowerCase().trim();
   const themes = state.themes.filter(t=>(state.filter==='all'||t.tags.includes(state.filter)) && [t.title,t.tagline,...t.tags].join(' ').toLowerCase().includes(q));
   $('#result-count').textContent = `${themes.length} of ${state.themes.length} themes`;
-  $('#theme-grid').innerHTML = themes.length ? themes.map(t=>`<article class="card" data-slug="${t.slug}"><button class="card-preview" aria-label="Preview ${escapeHtml(t.title)} theme">${actualPreviewHtml(t,t.menu.selected,'1920x1080',true)}<span class="card-preview-hint">Try the preview ↗</span></button><div class="card-head"><h3>${escapeHtml(t.title)}</h3><span class="engine-label">Limine</span></div><div class="card-meta">${t.layoutLabel}</div><p class="card-description">${escapeHtml(t.tagline)}</p><code class="card-command">sudo ./install.sh ${t.slug}</code></article>`).join('') : '<div class="empty-state">No themes match. <button class="btn" id="btn-clear-filters">Clear filters</button></div>';
+  $('#theme-grid').innerHTML = themes.length ? themes.map(t=>`<article class="card" data-slug="${t.slug}"><button class="card-preview" aria-label="Preview ${escapeHtml(t.title)} theme">${actualPreviewHtml(t,t.menu.selected,'1920x1080',true)}<span class="card-preview-hint">Open preview</span></button><div class="card-head"><h3>${escapeHtml(t.title)}</h3><span class="engine-label">theme.conf</span></div><div class="card-meta">${t.layoutLabel}</div><p class="card-description">${escapeHtml(t.tagline.split(' Adapted from')[0])}</p><code class="card-command">sudo ./install.sh ${t.slug}</code></article>`).join('') : '<div class="empty-state">No themes match. <button class="btn" id="btn-clear-filters">Clear filters</button></div>';
 }
 function renderFeaturedTheme() {
   const theme = state.themes[heroRotation.index];
   $('#hero-theme-preview').innerHTML = actualPreviewHtml(theme);
   $('#hero-theme-preview').setAttribute('aria-label',`Open ${theme.title} preview`);
   $('.featured-name').textContent = theme.title;
+  $('#featured-description').textContent = theme.tagline.split(' Adapted from')[0];
   $('#featured-position').textContent = `${heroRotation.index+1} / ${state.themes.length}`;
   const next=new Image();next.src='./'+state.themes[(heroRotation.index+1)%state.themes.length].background;
 }
@@ -172,12 +173,14 @@ function wireColorMode() {
     if (!Array.isArray(window.LIMINE_THEME_CATALOG)) throw Error('Catalog unavailable. Run npm run catalog and reload.');
     state.themes=window.LIMINE_THEME_CATALOG;
     for (const theme of state.themes) {theme.config=parseConfig(theme.configText);theme.compactConfig=parseConfig(theme.compactConfigText);}
+    heroRotation.index=Math.max(0,state.themes.findIndex(theme=>theme.slug==='blueprint'));
     renderTags();renderGrid();renderFeaturedTheme();scheduleHeroRotation();
     $('#cta-count').textContent=`Explore ${state.themes.length}`;
     $('#tags').onclick=e=>{const button=e.target.closest('[data-tag]');if(button){state.filter=button.dataset.tag;renderTags();renderGrid();}};
     $('#search').oninput=e=>{state.query=e.target.value;renderGrid();};
     $('#theme-grid').onclick=e=>{const card=e.target.closest('.card');if(card)openModal(card.dataset.slug);if(e.target.id==='btn-clear-filters'){state.query='';state.filter='all';$('#search').value='';renderTags();renderGrid();}};
     $('#hero-theme-preview').onclick=()=>openModal(state.themes[heroRotation.index].slug);
+    $('#featured-open').onclick=()=>openModal(state.themes[heroRotation.index].slug);
     $('#hero-autoplay-toggle').onclick=()=>{heroRotation.paused=!heroRotation.paused;scheduleHeroRotation();};
     document.addEventListener('visibilitychange',scheduleHeroRotation);
     document.addEventListener('keydown',e=>{if(e.key==='/'&&!$('#theme-modal').open&&!['INPUT','TEXTAREA','SELECT'].includes(e.target.tagName)){e.preventDefault();$('#search').focus();}});
